@@ -2,12 +2,8 @@
 
 VS Code is a free code editor that is optimized for building and debugging code. Its debugging console can be a helpful tool for refining and changing old scripts or developing new ones. VS Code also has the ability to ssh into an MSI terminal, making it incredibly easy for you to work on scripts on MSI. This page will document how to connect to MSI, how to use the debug console, and other important information to allow you to work with scripts.
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        VSCode version 1.87 introduced an issue with connecting to MSI. To solve this while the problem is being fixed, revert your VS Code version to 1.86. You might also need to revert the version of Remote-SSH to be able to connect. VSCode will display a warning about connecting to an outdated OS, click Allow.
-    </p>
-</div>
+!!! warning "VS Code 1.87 connection issue"
+    VS Code version 1.87 introduced an issue with connecting to MSI. To solve this, revert your VS Code version to 1.86. You might also need to revert the version of Remote-SSH. VS Code will display a warning about connecting to an outdated OS — click Allow.
 
 
 ## Connecting to MSI with VS Code

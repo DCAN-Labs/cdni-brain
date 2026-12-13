@@ -11,7 +11,7 @@ CuBIDS is used to check BIDS validity and inspect whether acquisition parameters
 
 For larger datasets or other compute-intensive CuBIDS workflows, run the commands on an MSI compute node rather than directly on a login node. For current guidance on interactive jobs and batch jobs, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html) and [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-14. Here's how to load the CuBIDS environment: 
+1. Here's how to load the CuBIDS environment: 
 
     - Load lab-wide miniconda3 environment: 
 
@@ -25,7 +25,7 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
 
     - If this method did not work, see CuBIDS documentation [here](https://cubids.readthedocs.io/en/latest/installation.html).
 
-1. Run CuBIDS on your dataset:
+2. Run CuBIDS on your dataset:
 
     - Validation: `cubids-validate --sequential /bids/directory/path/ /output/path/with-prefix-at-the-end`
 
