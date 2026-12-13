@@ -41,7 +41,7 @@ If one wishes to use the age-specific templates instead, use the following flag 
 **Other** \
 The template folders also contain `standard_mesh_atlases` and `91282_Greyordinates` subfolders
 
-Some templates are referenced from &lt;stage>/scripts, using HCPPIPEDIR_Templates, rather than being passed in from the &lt;stage> top-level script. Notes about how these templates are referenced:
+Some templates are referenced from <stage>/scripts, using HCPPIPEDIR_Templates, rather than being passed in from the <stage> top-level script. Notes about how these templates are referenced:
 
 * means_RB_all*: used in FreeSurfer/scripts. Don’t move or rename without changing hypernormalize.sh.
 * InfMNI_2AdultMNI_Step2.mat: used in fMRISurface/scripts. Don’t move or rename without changing SubcorticalAlign*.sh
