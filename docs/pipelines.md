@@ -84,29 +84,19 @@ ${singularity} run --cleanenv \
 NiBabies is a robust pre-processing MRI and fMRI workflow that is also a part of the NiPreps family. NiBabies is designed and optimized for human infants between 0-2 years old. For in-depth usage information, see the [Nibabies usage page](https://nibabies.readthedocs.io/en/latest/usage.html).
 
 
-1. Preferred flags:
+1. CDNI-recommended settings — for full flag reference, see the [NiBabies usage page](https://nibabies.readthedocs.io/en/latest/usage.html):
 
-    * `--participant-label` : a space delimited list of participant identifiers or a single identifier (the sub- prefix can be removed)
-    
-    * `--age-months`: used to specify the age in months of the participant that is being processed. (NOTE: this option is planned to be made deprecated; the recommended method to specify age is with a [BIDS sessions or participants file](https://nibabies.readthedocs.io/en/latest/usage.html#participant-ages))
+    | Flag | CDNI Default | Notes |
+    |------|-------------|-------|
+    | `--derivatives` | `/derivatives` | Pass precomputed BIBSnet segmentation |
+    | `--cifti-output` | `91k` | CDNI standard; 2mm grayordinate resolution |
+    | `--output-spaces` | `MNI152NLin6Asym:res-2` | CDNI standard template space |
+    | `--omp-nthreads` | `3` | Use `1` for deterministic outputs (see below) |
+    | `--age-months` | Participant’s age | Planned deprecation — prefer a [BIDS sessions or participants file](https://nibabies.readthedocs.io/en/latest/usage.html#participant-ages) |
+    | `--norm-csf` | enabled | CDNI default for infant data |
+    | `--multi-step-reg` | enabled | CDNI default for infant data |
 
-    * `--session-id`: when running a subject with multiple sessions, need to specify which session is being processed as well as the age 
-    
-    * `--derivatives /derivatives` : NiBabies will use a segmentation from the segmentation pipeline (pre-postBIBSnet). This flag is used to clarify that the precomputed segmentation directory is being utilized. 
-    
-    * `--cifti-output 91k` : Possible choices: 91k, 170k. Output preprocessed BOLD as a CIFTI-dense time series. Optionally, the number of grayordinates can be specified (default is 91k, which equates to 2mm resolution in volumes, ~2mm vertex spacing in surfaces). Default: False
-    
-    * `--output-spaces MNI152NLin6Asym:res-2` : Produce volume derivatives in MNI152NLin6Asym 2mm template space
-    
-    * `-vv` : level 2 verbose log output, useful for troubleshooting
-    
-    * `--nprocs 32` : maximum number of threads across all processes
-    
-    * `--omp-nthreads 3` : maximum number of threads per-process (use `1` instead of `3` for deterministic outputs; see (1a) below)
-    
-    * `-w /work` : used to specify a working directory within the container’s filesystem, named _/work_.
-  
-    1a. If outputs need to be deterministic (i.e., identical when the same input data is rerun with the same configuration), use `--omp-nthreads 1`, `--skull-strip-fixed-seed`, and `--random-seed <seed value>`
+    For deterministic outputs (identical results when rerun with same configuration), use `--omp-nthreads 1`, `--skull-strip-fixed-seed`, and `--random-seed <seed value>`.
 
 2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 

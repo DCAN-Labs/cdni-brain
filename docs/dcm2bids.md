@@ -1,11 +1,7 @@
 # DICOM to BIDS Conversion (Dcm2bids)
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Please note that this page has been mostly updated to describe the conversion process using dcm2bids3. It is highly recommended to update your workflow to use this dcm2bids version. 
-    </p>
-</div>
+!!! note "dcm2bids3"
+    This page describes the conversion process using dcm2bids3. It is highly recommended to update your workflow to use this dcm2bids version.
 
 Read: [Dcm2bids 3 documentation page](https://unfmontreal.github.io/Dcm2Bids/latest/)
 
@@ -49,12 +45,8 @@ Watch: [Dcm2bids CDNI tutorial recording](https://drive.google.com/drive/folders
     
 Kimberly Weldon has developed a set of scripts to streamline the conversion process. These scripts will automatically create the config file and run the conversion. Please note that these scripts are intended to be run on a terminal connected to MSI. If you do not have access to the `faird` share and are a member of CDNI, please ask Kim to add you. 
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Please note that this new conversion workflow is still being tested to ensure generalizability. If you run into any unexpected outcomes, please talk with Kim.
-    </p>
-</div>
+!!! warning "Scripts under active development"
+    This conversion workflow is still being tested to ensure generalizability. If you run into any unexpected outcomes, please talk with Kim.
 
 The needed scripts are all found in `/projects/standard/faird/shared/code/internal/utilities/cdniproc_v2.0/` 
 
