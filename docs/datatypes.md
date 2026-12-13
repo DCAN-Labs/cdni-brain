@@ -12,7 +12,9 @@ These raw files take up tons of space and are complicated to work with, as a sin
 
 ## NIfTI
 
-NIfTI is the standard file format for working with MRI data. Another fun fact, NIfTI stands for Neuroimaging Informatics Technology Initiative. This format compiles all of the DICOMs from a run into one file and significantly decreases the size of the data by storing it more efficiently. NIfTIs store volumetric data. These files have a `.nii` or `.nii.gz` ending. 
+NIfTI is the standard file format for working with MRI data. Another fun fact, NIfTI stands for Neuroimaging Informatics Technology Initiative. This format compiles all of the DICOMs from a run into one file and significantly decreases the size of the data by storing it more efficiently. NIfTIs store volumetric data. These files have a `.nii` or `.nii.gz` ending.
+
+Each NIfTI in a BIDS dataset has an accompanying `.json` sidecar file that stores the scan parameters (TR, TE, slice timing, phase encoding direction, etc.) extracted from the DICOM headers during conversion. These sidecars are required for BIDS validation and are used by pipelines like fMRIPrep to configure processing steps correctly. 
 
 ## GIFTI
 
@@ -40,7 +42,7 @@ You can read more about CIFTI files (and how to work with them in R) in this [ci
 
 [BIDS](https://bids-specification.readthedocs.io/en/stable/introduction.html) is a standard directory structure and filenaming convention used in MRI research. It stands for Brain Imaging Data Structure. The BIDS standard allows researchers and practitioners to easily navigate and understand the contents of the dataset by providing a consistent organization of the data. When we [convert DICOMs to NIfTIs](dcm2bids.md), we also rename the files to be in the BIDS standard, as this is what most pipelines and tools will expect. When we have converted a subjects raw data to NIfTIs in this format, we will refer to that data as the BIDS data. Processing pipeline outputs are also BIDS valid, although we normally just refer to them as derivatives. 
 
-Below is an examples of a BIDS directory structure for a participant of the ABCD study.
+Below is an example BIDS directory structure for a participant in the ABCD study. Your dataset's structure may differ depending on the modalities collected and the naming conventions used during conversion.
 
 ```
 |--dataset_description.json
