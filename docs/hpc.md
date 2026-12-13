@@ -6,13 +6,8 @@ MSI provides high-performance computing resources for storing and accessing rese
 
 For an overview of MSI's current computing resources and documentation, see the [MSI User Documentation](https://userdocs.msi.umn.edu/).
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-    !!! warning
-    MSI typically undergoes scheduled maintenance on the first Wednesday of each month. Jobs may remain pending if their requested runtime would overlap the upcoming maintenance period. Check the [MSI status page](https://status.msi.umn.edu/) for current maintenance notices and service updates.    
-    </p>
-</div>
+!!! warning "Monthly Maintenance"
+    MSI typically undergoes scheduled maintenance on the first Wednesday of each month. Jobs may remain pending if their requested runtime would overlap the upcoming maintenance period. Check the [MSI status page](https://status.msi.umn.edu/) for current maintenance notices and service updates.
 
 
 ## Open OnDemand
@@ -45,7 +40,7 @@ For CDNI-specific Slurm examples and recommendations, see our [SLURM Jobs page](
 
 For current MSI guidance on writing, submitting, monitoring, and canceling Slurm jobs, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-For CDNI-specific examples and recommendations, see our [SBATCH page](sbatch.md).
+For CDNI-specific examples and recommendations, see our [Slurm Jobs page](slurm-params.md).
 
 ## Jupyter Notebooks
 
@@ -64,7 +59,7 @@ For current Tier 1 allocations, quotas, paths, snapshots, and storage policies, 
 
 Within CDNI, it is especially important to keep the `faird` share organized because it is commonly used by new users and outside collaborators.
 
-The only data stored on Tier 1 should generally be data that is actively being used. If you want to store more than 1 TB of data, or more than 500 GB of data on `faird`, please fill out [this storage request form](YOUR_EXISTING_LINK_HERE).
+The only data stored on Tier 1 should generally be data that is actively being used. If you want to store more than 1 TB of data, or more than 500 GB of data on `faird`, please fill out [this storage request form](https://docs.google.com/forms/d/e/1FAIpQLSd1QI_Hmi3khwITVctnaDJYY2M1NegsAWYPR6AXoodUCrrpZw/viewform?usp=sf_link).
 
 CDNI researchers may have access to different MSI project groups depending on their PI and project. Slurm scheduling priority can also be influenced by resource availability and group fairshare.
 For general information about MSI job scheduling and resource availability, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).

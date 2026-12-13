@@ -41,20 +41,8 @@ Common Slurm resource options include:
 
 For current Slurm job-script examples and submission guidance, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-**"Partition name"** (`-p=name`) specifies the string for the partition. You can list multiple partitions. 
+For full definitions of each partition resource column (cores per node, memory, walltime, local scratch, GPU types, node sharing), see the [MSI Shared Partitions documentation](https://userdocs.msi.umn.edu/compute/shared_partitions.html).
 
-**“Node sharing?”** specifies whether a partition allows for multiple jobs to be allocated on the same node across resources. The `--exclusive` flag will prevent the node from being shared with other jobs/users. 
-
-**“Cores per node”** (`--ntasks=N`) specifies the range of core processors that may be allocated for one job per node. 
-
-**“Walltime limit”** (`--time=hrs:min:sec`) specifies the maximum amount of time that is allocated for a job to use resources. 
-
-**“Total node memory”** (`--mem=NG`) is the range of memory allocated for each node (in GB). 
-
-**“Advised memory per core”** (`--mem-per-cpu=NG`) is effectively the amount of [RAM (Random Access Memory)](https://www.howtogeek.com/697659/what-is-ram-everything-you-need-to-know/) allocated to a given [CPU (Central Processing Unit)](https://www.freecodecamp.org/news/what-is-cpu-meaning-definition-and-what-cpu-stands-for/). 
-
-**“Local scratch per node”** (`--tmp`) is the total amount of temporary storage that you can specify for that partition. 
-
-**“Maximum nodes per job”** (`--nodes=N`) is the highest number of nodes one may be allocated for each job.
+For CDNI-specific guidance on choosing resource values, see [Resource Optimization](slurm-params.md#resource-optimization).
 
 For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

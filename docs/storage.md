@@ -45,12 +45,8 @@ For current allocations, paths, quotas, snapshot availability, retention policie
 
 For CDNI-specific Tier 2 and S3 workflows, see our [S3 documentation](s3.md).
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Outputs using ABCD/ABCC data CANNOT BE STORED ON TIER 1. These spaces are not under control of the UMN ABCD designated user credentials (DUC), which is required to access ABCD data. All ABCD outputs should either be stored on the `cdni-nih-bdc` share, or processed in tmp space and synced to the S3.
-    </p>
-</div>
+!!! warning "ABCD/ABCC Data — Do Not Store on Tier 1"
+    Outputs using ABCD/ABCC data **cannot be stored on Tier 1**. These spaces are not under the UMN ABCD designated user credentials (DUC), which is required to access ABCD data. All ABCD outputs must either be stored on the `cdni-nih-bdc` share, or processed in `tmp` space and synced to S3.
 
 ## Data Tracking 
 

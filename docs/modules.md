@@ -51,16 +51,17 @@ To request the inclusion of a new module within MSI's infrastructure, follow the
 
 Use the provided email structure below as a template:
 
+```
 Subject: Module Support Request: [Module Name] for [Description]
 
 Hi,
 
-I am reaching out to request support for the module [Module Name] to be integrated into MSI's 
-infrastructure for [brief description of module purpose on MSI]. 
+I am reaching out to request support for the module [Module Name] to be integrated into MSI's
+infrastructure for [brief description of module purpose on MSI].
 
-The PI groups faird, feczk001, miran045, smnelson, btervocl, bart, and rando149 would 
-be actively using this module. [Include any other relavant information such as examples 
-of the work, study or project it is going to be used for.]
+The PI groups faird, feczk001, miran045, smnelson, btervocl, bart, and rando149 would
+be actively using this module. [Include any other relevant information such as examples
+of the work, study, or project it is going to be used for.]
 
 Link to module: [Insert Module Link]
 
@@ -68,7 +69,7 @@ Thanks,
 [Your Name]
 ```
 
-Emphasize the active involvement of all the [PI groups](hcp.md#tier-1-storage) and the relevant work that utilizes this module. It is important to list all the PI groups everytime even if some of them wont be using the module right away or at all.
+Emphasize the active involvement of all the [PI groups](hpc.md#tier-1-storage) and the relevant work that utilizes this module. It is important to list all the PI groups everytime even if some of them wont be using the module right away or at all.
 
 If available, provide a direct link to the module for easy reference by the support team.
 Send it to help@msi.umn.edu.
