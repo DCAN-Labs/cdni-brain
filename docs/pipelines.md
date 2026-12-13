@@ -2,82 +2,28 @@
 
 This page has the recommended flags and resources for the major pipelines we use for data processing as well as example commands. To determine the exact resources needed to run each pipeline, see [the optimizing resources page](optimizing.md). Below is a table outlining the recommended pipeline combinations. 
 
-<table>
-  <tr>
-   <td>
-<strong>Infants</strong>
-   </td>
-   <td>infant-fMRIprep (NiBabies) -> XCP-D
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Children (≥4 years) and Adults</strong>
-   </td>
-   <td>fMRIPrep -> XCP-D
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Legacy Data</strong>
-   </td>
-   <td>ABCD-BIDS (abcd-hcp-pipeline) -> XCP-D
-   </td>
-  </tr>
-</table>
+| Population | Pipeline | Post-processing |
+|---|---|---|
+| **Infants** | NiBabies (infant-fMRIPrep) | XCP-D |
+| **Children (≥4 yr) and adults** | fMRIPrep | XCP-D |
+| **Legacy data** | ABCD-BIDS (abcd-hcp-pipeline) | XCP-D |
 
 Note: the cutoff age for using an adult pipeline depends on the scope of the project. 
   
 
-Recommended sbatch parameters per 1 subject 1 session process:
+Recommended sbatch parameters per 1 subject / 1 session:
 
-<table>
-<tr>
-<td>
-<strong>Pipeline</strong>
-</td>
-<td><strong>Recommended SBATCH Parameters </strong>
-</td>
-</tr>
-<tr>
-<td>fMRIprep
-</td>
-<td>24 hours, 32 cpus, with 240gb of total memory. 
-<p>
-</td>
-</tr>
-<tr>
-<td>infant-fMRIprep
-</td>
-<td>24 hours, 32 cpus, with 240gb of total memory. 
-<p>
-<em>May need increased resources for data without precomputed derivatives for segmentation (if JLF segmentation is enabled with `--segmentation-atlases-dir` )</em>
-</td>
-</tr>
-<tr>
-<td>abcd-bids-pipeline
-</td>
-<td> 48 hours, 8 cpus, 80gb of memory, 100gb of temporary storage.
-</td>
-</tr>
-<tr>
-<td>XCP-D
-</td>
-<td>3 hours, 8 cpus, and 96gb of memory.
-</td>
-</tr>
-<tr>
-<td>nhp-10.5T-abcd-bids-pipeline
-</td>
-<td>48 hours minimum, up to 96 hours if session length is long (more than an hour of functional data). <br /> At least 8 cpus, max amount is twice the number of functional runs. <br /> 10gb memory per CPU recommended.
-<p>
-</td>
-</tr>
-<tr>
-<td>dcan-infant
-</td>
-<td>72 hours, 8 cpus, 80gb of memory and 100gb of temporary storage. Consider increasing memory to 20gb per cpu or more if functional run lengths are long (more than 10 minutes).
-</td>
-</tr>
-</table>
+| Pipeline | Time | CPUs | Memory | Tmp |
+|---|---|---|---|---|
+| fMRIPrep | 24 hr | 32 | 240 GB | — |
+| NiBabies (infant-fMRIPrep) | 24 hr | 32 | 240 GB | — |
+| ABCD-BIDS | 48 hr | 8 | 80 GB | 100 GB |
+| XCP-D | 3 hr | 8 | 96 GB | — |
+| NHP 10.5T | 48–96 hr | 8+ | 10 GB/CPU | — |
+| DCAN Infant | 72 hr | 8 | 80 GB | 100 GB |
+
+!!! note
+    NiBabies may need increased resources when JLF segmentation is enabled (`--segmentation-atlases-dir`). NHP walltime should be extended for sessions with more than 1 hour of functional data; max CPUs = 2× the number of functional runs. DCAN Infant consider 20 GB/CPU for functional runs longer than 10 minutes.
 
 See [MSI partitions](partitions.md) to choose the appropriate partition based on your data and parameters. 
 
@@ -115,12 +61,8 @@ A NiPreps (NeuroImaging PREProcessing toolS) application for the preprocessing o
 
 2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Please note that versions of fMRIprep < 25.2.4 that are run with the `--subject-anatonical-reference sessionwise` option have a bug where distortion correction will not be applied to each session. 
-    </p>
-</div>
+!!! warning "fMRIPrep < 25.2.4 distortion correction bug"
+    Versions of fMRIPrep < 25.2.4 run with `--subject-anatomical-reference sessionwise` have a bug where distortion correction will not be applied to each session.
 
 3. Example command:
 
@@ -207,12 +149,8 @@ ${singularity} run --cleanenv \
 
 ## 3. ABCD-BIDS (abcd-hcp-pipeline)
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        ABCD-BIDS should only be used as a preprocessing pipeline when wanting to compare your dataset with other legacy data that was processed that way (i.e. ABCD and HCP). Any newly collected datasets should be processed with fMRIprep and XCP-D.
-    </p>
-</div>
+!!! warning "Use ABCD-BIDS for legacy data only"
+    ABCD-BIDS should only be used when comparing against legacy data processed with that pipeline (e.g., ABCD, HCP). All newly collected datasets should be processed with fMRIPrep and XCP-D.
 
 [abcd-hcp-pipeline ReadTheDocs](https://abcd-hcp-pipeline.readthedocs.io/en/latest/)
 
@@ -261,12 +199,8 @@ ${singularity} run --cleanenv --no-home \
 
 The XCP-D workflow takes fMRIPRep, NiBabies, DCAN and HCP outputs in the form of BIDS derivatives. The inputs are required to include at least anatomical and functional preprocessed outputs with at least one preprocessed BOLD image. For further information, see the [XCP-D usage page](https://xcp-d.readthedocs.io/en/latest/usage.html). 
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Please note that XCP-D performs smoothing with a 6mm kernal as the default value but will output both the unsmoothed and smoothed data. IT IS HIGHLY RECOMMENDED TO <strong>NOT</strong> USE THE SMOOTHED DATA TO PERFORM SUBSEQUENT ANAYLSES.
-    </p>
-</div>
+!!! warning "Do not use XCP-D smoothed outputs for analysis"
+    XCP-D applies 6mm smoothing by default and outputs both smoothed and unsmoothed data. Use the **unsmoothed** outputs (`desc-denoised`) for all subsequent analyses.
 
 XCP-D versions 0.8.0 and above have a new required `mode` flag that will set several defaults. The preferred mode to use for processing adult data within the center is the `abcd` mode, which sets the default flags explained below. Any of these inputs can be overridden if necessary, but give careful thought as to why they would need to be different for your dataset. For processing infant data preprocessed with infant-fMRIPrep/NiBabies, the preferred mode is `hbcd` which has the same defaults except for the input-type. 
 
@@ -324,20 +258,16 @@ XCP-D versions 0.8.0 and above have a new required `mode` flag that will set sev
 
 4. Example command: 
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        Please note that versions of XCP-D < 0.11.0 have a bug where the fsLR32k surface resampling doesn't use the MSMsulc sphere when available, which causes mismatches with the surface data provided by fMRIprep versions >= 23.2.0 and < 25.1.3. It is highly recommended to update any processing with fMRIprep > 25 and XCP-D > 0.11.0.
-    </p>
-</div>
+!!! warning "XCP-D < 0.11.0 surface resampling bug"
+    XCP-D < 0.11.0 has a bug where fsLR32k surface resampling doesn't use the MSMsulc sphere when available, causing mismatches with fMRIPrep >= 23.2.0 and < 25.1.3. Use fMRIPrep ≥ 25 with XCP-D ≥ 0.11.0.
 
 * Check this path for the most up to date version of XCP-D `/projects/standard/faird/shared/code/external/pipelines/xcp_d`
 
 ```
 module load singularity
-singularity= 'which singularity'
+singularity='which singularity'
 
-${singularity} run –cleanenv \
+${singularity} run --cleanenv \
 -B /projects/standard/faird/shared/code/external/utilities/freesurfer_license/license.txt:/opt/freesurfer/license.txt \ 
 -B ${fmriprep_dir}/processed/fmriprep/sub-${subj_id}_ses-${ses_id}:/fmriprep_out \
 -B ${xcpd_dir}/processed/sub-${subj_id}_ses-${ses_id}:/xcpd_out \
@@ -500,7 +430,8 @@ Example command:
 ```
 
 
- _NOTE: IT IS NOT RECOMMENDED TO RUN BIBSnet OUTSIDE OF THE CONTAINER._
+!!! warning
+    Do not run BIBSnet outside of the container.
 
 
 For troubleshooting information, see [the Testing BIBSnet page.](bibsnet-testing.md)
