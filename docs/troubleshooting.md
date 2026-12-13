@@ -1,6 +1,12 @@
 # Troubleshooting and Image Viewing
 
-For any processing failures, we triage what happened. Most troubleshooting processes will be needed for infant data, as their processing jobs are more prone to errors. When encountering a processing failure, first check to see if it is already documented in the following pipeline dependent links. It is also necessary and efficient to post your error and run command in #questions or the relevant channel on Slack. If you are unsure what your “relevant channel” is on Slack, ask your supervisor or just default to posting in #questions. 
+For any processing failures, we triage what happened. Most troubleshooting processes will be needed for infant data, as their processing jobs are more prone to errors. When encountering a processing failure, first check to see if it is already documented below, then post your error and run command in the relevant Slack channel.
+
+| Issue type | Slack channel |
+|---|---|
+| MSI, computing, coding | `#help-computing` |
+| Data processing pipelines | `#help-processing` |
+| Scanner acquisition | `#help-acquisition` |
 
 Image viewing is a necessary process to conclude if a pipeline job finished successfully, but it also may be necessary when a processing error has been encountered. There are a few different options for viewing anatomical images. It may be most efficient to first download the images locally and then use ITKsnap to view them. However, when working on MSI, applications such as `fslview_deprecated` or `fsleyes` can be used. For viewing functional images, `wb_view` is ideal (make sure to `module load fsl` or `module load workbench` before using these applications). For more information on NIfTI and CIFTI files (image file types), refer to the video sessions in the subfolders of [this google drive folder](https://drive.google.com/drive/u/0/folders/1yc3w2zNYVZQvTcCgxKk_j6ecZLoyWiCM).
 
@@ -8,7 +14,7 @@ Image viewing is a necessary process to conclude if a pipeline job finished succ
 ## Inspecting SLURM output logs
 Slurm logs are the stdout and stderr files from a Slurm job. The first thing to do when a job no longer is running is check the Slurm logs. Each job will have an output (`.out`) and error (`.err`) Slurm log. You define where these output logs go with the `#SBATCH -o /path/to/output.out` and `#SBATCH -e /path/to/errors.err` flags in your [SBATCH script](slurm-params.md#sbatch). It is recommended to provide the absolute path to the output_logs folder so it doesn't accidentally end up somewhere unexpected.
 
-Type `scontrol show jobid -dd &lt;job id num> | grep Std` to see the paths for StdErr, StdIn (usually /dev/null), and StdOut for any SLURM job currently in the queue.
+Type `scontrol show jobid -dd <job id num> | grep Std` to see the paths for StdErr, StdIn (usually /dev/null), and StdOut for any SLURM job currently in the queue.
 
 Common errors include:
 
@@ -47,7 +53,7 @@ Look higher in the output log to find the last stage that was started. Copy the 
 
 #### Job Exception During Stage
 
-If the job failed but did not time out, the Slurm error log will usually have a line that says `Exception: error caught during stage:` followed by the name of the stage. Note the stage name. That's the stage to start from when you resubmit, _after _you figure out why it failed and fix the problem. This usually requires looking at the pipeline logs. To find them, look at the bottom of the Slurm output log for the string `COPY PROCESSED DATA TO` to find the path to the data for that study. Go to that path and then into the tree for `&lt;subject>/&lt;session>/logs/&lt;stage>`.
+If the job failed but did not time out, the Slurm error log will usually have a line that says `Exception: error caught during stage:` followed by the name of the stage. Note the stage name. That's the stage to start from when you resubmit, _after _you figure out why it failed and fix the problem. This usually requires looking at the pipeline logs. To find them, look at the bottom of the Slurm output log for the string `COPY PROCESSED DATA TO` to find the path to the data for that study. Go to that path and then into the tree for `<subject>/<session>/logs/<stage>`.
 
 When using pipeline logs, remember: cascading errors are of no use to you; you only care about the _first _error that happened in the stage. See following sections for how to troubleshoot errors in various stages of the pipeline with the pipeline logs.
 
@@ -67,7 +73,7 @@ If the first error was before JLF, or if you run this multiple times and JLF fai
 
 #### FreeSurfer failed in mri_normalize
 
-In both of FreeSurfer's logs you will find the string `ERROR: After mri_normalize, &lt;subject id>/mri/T1.mgz does not exist.` In the error file, you will also find the string `Segmentation fault`. This usually occurs when FreeSurfer doesn't like the aseg file.
+In both of FreeSurfer's logs you will find the string `ERROR: After mri_normalize, <subject id>/mri/T1.mgz does not exist.` In the error file, you will also find the string `Segmentation fault`. This usually occurs when FreeSurfer doesn't like the aseg file.
 
 Note: the use of the word "segmentation" in this case is coincidence. A segmentation fault is a runtime error in the code, for example, trying to divide by 0 will throw a segmentation fault. It just so happens that the segmentation fault can happen in mri_normalize when there is a problem with the aseg file. But it can also happen if there is a problem with the mask. So do not assume that a segmentation fault always refers to the segmentation file. This is one reason I often refer to the segmentation file as the aseg.
 
@@ -87,7 +93,7 @@ Another way to check which step failed is: type `tail *.err` which will show the
 
 The most common error in FMRIVolume occurs when a Scout file cannot be created. In the current version, you will find `Too few frames...Exiting`.
 
-We try to use the 17th frame in the file to make the Scout file because the babies have settled a little bit by then. We can use a different frame, but, if there are &lt; 17 frames, the data is not much use. The fix is to remove that file from your `func `directory so that the pipeline will not try to process it. You can restart at FMRIVolume, since no `func `files will have been used before this stage.
+We try to use the 17th frame in the file to make the Scout file because the babies have settled a little bit by then. We can use a different frame, but, if there are < 17 frames, the data is not much use. The fix is to remove that file from your `func `directory so that the pipeline will not try to process it. You can restart at FMRIVolume, since no `func `files will have been used before this stage.
 
 #### FMRISurface Did Not Find All ROIs
 
@@ -101,7 +107,7 @@ Which subcortical was missing may not matter to you. The message means the run c
 
 From the message you can find:
 
-* The working directory. Since the job was probably run using Docker, the path to the working directory cannot be used “as is”. Your data will have been mounted to `/output`, so you would substitute the appropriate path for `/output`. Hint: the working directory will always be `files/MNINonLinear/ROIs/&lt;frminame>`. 
+* The working directory. Since the job was probably run using Docker, the path to the working directory cannot be used “as is”. Your data will have been mounted to `/output`, so you would substitute the appropriate path for `/output`. Hint: the working directory will always be `files/MNINonLinear/ROIs/<frminame>`. 
 * The first ROI for which no data was found. In our example, ROI0008. Since the ROI files are made using `wb_command -volume-all-labels-to-rois`, the ROI numbering starts at 0. That is, ROI0000 is the name used for the 1st ROI. So ROI0008 represents the 9th ROI. 
 
 Go to the working directory (it will not have been removed since there were errors), andl find a file named `labelfile.txt`. The file has 2 lines per ROI, so, for the 9th ROI, you want to look at lines 17 and 18:
