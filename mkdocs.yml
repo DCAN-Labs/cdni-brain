@@ -1,7 +1,7 @@
 site_name: CDNI's Brain
 
-theme: 
-  name: readthedocs
+theme:
+  name: material
   features:
     - toc.integrate
     - navigation.expand
@@ -9,10 +9,19 @@ theme:
     - navigation.sections
     - header.autohide
     - content.code.annotate
+    - navigation.top
+    - search.highlight
 
 markdown_extensions:
   - toc:
-      permalink: '🔗'
+      permalink: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - tables
 
 extra_css:
   - css/custom.css
@@ -23,16 +32,16 @@ plugins:
 docs_dir: docs
 
 nav:
-  - Overview: 
-      - Table of Contents: index.md
+  - Overview:
+      - Home: index.md
       - About: about.md
-  - MSI: 
+  - MSI:
       - Getting Started: msi-login.md
-      - Tier 1 (High-Performance Computing): hpc.md
-      - Tier 2 (S3): s3.md
+      - High-Performance Computing: hpc.md
+      - S3 Storage: s3.md
       - Nodes and Partitions: partitions.md
       - Modules: modules.md
-      - CDNI Data Storage & Tracking Policy: storage.md
+      - Data Storage & Tracking Policy: storage.md
       - Tips & Tricks: roadblocks.md
   - SLURM:
       - Slurm Commands: slurm.md
@@ -40,7 +49,7 @@ nav:
       - Cronjobs: scron.md
       - Resource Optimization: optimizing.md
   - Software:
-      - VS Code: vscode.md 
+      - VS Code: vscode.md
       - Miniconda Environments: miniconda.md
       - Software Versioning: versioning.md
       - Containers: containers.md
@@ -54,23 +63,23 @@ nav:
       - History Scrub: github-scrub.md
   - Neuroimaging Data:
       - Datatypes: datatypes.md
-      - DICOM to BIDS conversion: dcm2bids.md
+      - DICOM to BIDS Conversion: dcm2bids.md
       - BIDS Validation: bids.md
-  - Before processing:
+  - Before Processing:
       - NORDIC Denoising: nordic.md
       - Infant Preprocessing QA: infant-preproc.md
-      - MRI Image De-Identification: deidentification.md
+      - MRI De-Identification: deidentification.md
       - Preparing for NHP Processing: preprocessing.md
       - Respiration Rate Settings: resp-rate.md
   - Processing:
       - Pipelines: pipelines.md
       - S3 Pipeline Wrappers: wrappers.md
-      - Infant Pipeline Documentation: infant-doc.md
-      - DCAN-infant Templates/Atlases: dcan-infant-templates.md
+      - Infant Pipeline: infant-doc.md
+      - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
       - Best Practices: processing-sop.md
-  - After processing:
-      - file-mapper: filemapper.md    
-      - ABCD-BIDS Processing Status: status.md
+  - After Processing:
+      - File Mapper: filemapper.md
+      - Processing Status: status.md
       - Error Query: error_query.md
       - Infant Quality Assessment: infant-qa.md
       - Analyzing Motion Regressors: motion-regressor.md
@@ -82,33 +91,31 @@ nav:
       - BrainSwipes: brainswipes.md
   - Analysis Tools:
       - Dconn Shrinker: dconn-shrinker.md
-      - Cifti Conn Matrix: cifti-matrix.md
-      - Seed Map Parcellation Wrapper: seed-map.md
+      - Cifti Connectivity Matrix: cifti-matrix.md
+      - Seed Map Parcellation: seed-map.md
       - Template Matching: template-matching.md
       - Precision Mapping: precision.md
       - F Conn Regression: f-conn.md
       - BWAS: bwas.md
-      - Calculating Rest Minutes Pre- and Post-Motion Correction: rest_minutes_motion_correction_calculation.md
-  - Data Uploads and Transfer:
+      - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
+  - Data Uploads & Transfer:
       - Data Transfer: uploads.md
   - Plotting Tools:
       - Figure Maker: figure-maker.md
       - Connectivity Matrices: matrices.md
       - Skinny Plot: skinny-plot.md
   - Segmentation Model:
-      - Seg-Model-Creation-GUI: automation_training_interface.md
-      - Model Training Outside of the GUI: training-nnunet.md
-      - Running Inference Only: nnunet.md
-  - MR Image:
-      - MR-Image-Translation: mr-image-translation.md
+      - GUI Training: automation_training_interface.md
+      - CLI Training: training-nnunet.md
+      - Running Inference: nnunet.md
+  - Synthetic MRI:
+      - MR Image Translation: mr-image-translation.md
   - Lab Resources:
       - Basecamp: basecamp.md
       - Recorded Presentations: presentations.md
       - UMN Recommended Courses: courses.md
       - UMN Computer Installs: installs.md
-      - ZENODO: zenodo.md
-      - A Quick Guide on Protected Health Information (PHI): phi-quick-guide.md
+      - Zenodo: zenodo.md
+      - PHI Quick Guide: phi-quick-guide.md
   - Contributions:
       - Contributors and Papers: contributions.md
-  - THANK YOU FOR USING THE BRAIN:
-      - _____: blank.md

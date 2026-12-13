@@ -2,144 +2,43 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8161443.svg)](https://doi.org/10.5281/zenodo.8161443)
 
-## Table of Contents
+This handbook documents tools, workflows, and resources used by the **Center for Developmental NeuroImaging (CDNI)**. It covers CDNI-specific MSI workflows, data processing pipelines, coding practices, analysis tools, and lab resources.
 
-<div class="admonition attention">
-    <p class="first admonition-title">Attention</p>
-    <p class="last">
-        The Brain is currently under construction. Sections are being reorganized and expanded. Please be patient as we try to improve this handbook.
-    </p>
-</div>
+For general MSI access, storage, and software, refer to the [MSI User Documentation](https://userdocs.msi.umn.edu/). The MSI pages here focus on CDNI-specific practices only.
 
-This handbook outlines key tools, workflows, and resources used by the Center for Developmental NeuroImaging (CDNI). Topics range from CDNI-specific MSI workflows to processing pipelines, coding practices, analysis tools, and Basecamp tips.
+## Getting Started
 
-For general MSI access, compute, storage, software, and system usage, refer to the [MSI User Documentation](https://userdocs.msi.umn.edu/). The MSI-related pages in this handbook focus primarily on CDNI-specific workflows and recommendations.
+**New to the lab?** Start here:
 
-For a full list of topics, see the menu to the left. The broad categories are defined as follows:
+1. [MSI Login and Access](msi-login.md) — get onto the supercomputer
+2. [Data Storage & Tracking Policy](storage.md) — where data lives and how it's tracked
+3. [GitHub Beginner's Guide](github-quick-guide.md) — set up version control
+4. [Software Setup](vscode.md) — configure your development environment
+5. [Neuroimaging Data Types](datatypes.md) — understand MRI data formats
 
-<table>
-  <tr>
-   <td>
-<strong>Section</strong>
-   </td>
-   <td><strong>Content</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Overview  
-   </td>
-   <td>Defining the purpose of this documentation and the labs' goals
-   </td>
-  </tr>
-  <tr>
-   <td>MSI
-   </td>
-   <td> CDNI-specific MSI workflows and recommendations; see the [MSI User Documentation](https://userdocs.msi.umn.edu/) for general MSI usage
-   </td>
-  </tr>
-  <tr>
-   <td>SLURM
-   </td>
-   <td> CDNI-specific Slurm workflows, resource recommendations, and job-management tips
-   </td>
-  </tr>
-  <tr>
-   <td>Software
-   </td>
-   <td>Software/coding tools and how to use them
-   </td>
-  </tr>
-  <tr>
-   <td>Coding Standards
-   </td>
-   <td>Best practices for codebase maintenance within the lab
-   </td>
-  </tr>
-  <tr>
-   <td>GitHub
-   </td>
-   <td>GitHub setup, tips, and tricks
-   </td>
-  </tr>
-  <tr>
-   <td>Neuroimaging Data
-   </td>
-   <td>Types of MRI data and BIDS conversion/validation 
-   </td>
-  </tr>
-  <tr>
-   <td>Before Processing
-   </td>
-   <td>Any steps the center performs before running processing pipelines (Defacing, NORDIC, motion filtering, etc)
-   </td>
-  </tr>
-  <tr>
-   <td>Processing
-   </td>
-   <td>Running data processing pipelines on MSI (ABCD-BIDS, fMRIPrep, NiBabies, etc)
-   </td>
-  </tr>
-  <tr>
-   <td>After Processing
-   </td>
-   <td>Any steps the lab does after running processing (filemapper, error query, QA, etc)
-   </td>
-  </tr>
-  <tr>
-   <td>Troubleshooting
-   </td>
-   <td>Notes on troubleshooting the center's codebases
-   </td>
-  </tr>
-  <tr>
-   <td>Quality Control
-   </td>
-   <td>Quality control methods within the lab
-   </td>
-  </tr>
-  <tr>
-   <td>Analysis Tools
-   </td>
-   <td>Tools used by the lab to perform various analyses
-   </td>
-  </tr>
-    <tr>
-   <td>Data Uploads and Transfers
-   </td>
-   <td>Moving data within and outside of MSI
-   </td>
-  </tr>
-      <tr>
-   <td>Plotting Tools
-   </td>
-   <td>Tools used by the lab to create various figures
-   </td>
-  </tr>
-      <tr>
-   <td>Segmentation Model
-   </td>
-   <td>How to train nnUNet
-   </td>
-  </tr>
-      <tr>
-   <td>MR Image
-   </td>
-   <td>How to create synthetic images
-   </td>
-  </tr>
-    <tr>
-   <td>Lab Resources
-   </td>
-   <td>Lab recommendations and software used outside of MSI
-   </td>
-  </tr>
-    <tr>
-   <td>Contributions
-   </td>
-   <td>Authors of this documentation and CDNI papers
-   </td>
-  </tr>
-</table>
+**Running a pipeline?** Go to [Processing](pipelines.md).
 
+**Something broke?** See [Troubleshooting](troubleshooting.md).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+## What's in This Handbook
+
+| Section | Description |
+|---|---|
+| [MSI](msi-login.md) | CDNI-specific MSI workflows and storage |
+| [SLURM](slurm.md) | Job scheduling and resource optimization |
+| [Software](vscode.md) | Dev tools, environments, and containers |
+| [GitHub](github-quick-guide.md) | Version control setup and best practices |
+| [Neuroimaging Data](datatypes.md) | MRI data types, DICOM to BIDS conversion |
+| [Before Processing](nordic.md) | Denoising, de-identification, NHP prep |
+| [Processing](pipelines.md) | fMRIPrep, NiBabies, ABCD-BIDS, XCP-D |
+| [After Processing](filemapper.md) | File mapping, error queries, QA |
+| [Troubleshooting](troubleshooting.md) | Pipeline debugging and support |
+| [Quality Control](brainswipes.md) | BrainSwipes and QC workflows |
+| [Analysis Tools](bwas.md) | BWAS, seed maps, f-conn, and more |
+| [Data Uploads & Transfer](uploads.md) | Moving data within and outside MSI |
+| [Plotting Tools](figure-maker.md) | Figure maker, connectivity matrices |
+| [Segmentation Model](nnunet.md) | nnUNet training and inference |
+| [Synthetic MRI](mr-image-translation.md) | MR image translation |
+| [Lab Resources](basecamp.md) | Basecamp, courses, PHI guidance |
+
+For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
