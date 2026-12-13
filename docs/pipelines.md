@@ -193,70 +193,39 @@ ${singularity} run --cleanenv --no-home \
 
 ## 4. XCP-D
 
-[XCP-D ReadTheDocs](https://xcp-d.readthedocs.io/en/stable/)
+- [XCP-D ReadTheDocs](https://xcp-d.readthedocs.io/en/stable/) — full flag reference, pipeline details, outputs
+- [XCP-D GitHub](https://github.com/PennLINC/xcp_d)
 
-[XCP-D Github](https://github.com/PennLINC/xcp_d)
-
-The XCP-D workflow takes fMRIPRep, NiBabies, DCAN and HCP outputs in the form of BIDS derivatives. The inputs are required to include at least anatomical and functional preprocessed outputs with at least one preprocessed BOLD image. For further information, see the [XCP-D usage page](https://xcp-d.readthedocs.io/en/latest/usage.html). 
+XCP-D post-processes fMRIPrep, NiBabies, DCAN, and HCP outputs into denoised BOLD images, parcellated time series, and functional connectivity matrices. For general usage, see the [XCP-D usage page](https://xcp-d.readthedocs.io/en/latest/usage.html).
 
 !!! warning "Do not use XCP-D smoothed outputs for analysis"
     XCP-D applies 6mm smoothing by default and outputs both smoothed and unsmoothed data. Use the **unsmoothed** outputs (`desc-denoised`) for all subsequent analyses.
 
-XCP-D versions 0.8.0 and above have a new required `mode` flag that will set several defaults. The preferred mode to use for processing adult data within the center is the `abcd` mode, which sets the default flags explained below. Any of these inputs can be overridden if necessary, but give careful thought as to why they would need to be different for your dataset. For processing infant data preprocessed with infant-fMRIPrep/NiBabies, the preferred mode is `hbcd` which has the same defaults except for the input-type. 
+### Mode selection
 
-1. Default flags included in the `abcd` / `hbcd` modes:
-    
-    * `--fd-thresh/-f 0.3` : framewise displacement threshold for censoring.
-    
-    * `--file-format cifti` : postprocess cifti instead of NIfTI; this is set default for dcan and hcp input
-    
-    * `--warp-surfaces-native2std` : resample surfaces to fsLR space, 32k density, and apply the transform from native T1w to MNI152NLin6Asym space output by fMRIPrep / NiBabies
-    
-    * `--abcc-qc` to output an Executive Summary and HDF5 file containing motion levels at different thresholds
+XCP-D ≥ 0.8.0 requires a `--mode` flag that sets sensible defaults. Use:
 
-    * `--linc-qc` to output QC metrics from the LINC pipeline
+| Data type | Mode |
+|---|---|
+| Adults / children (fMRIPrep inputs) | `--mode abcd` |
+| Infants (NiBabies inputs) | `--mode hbcd` |
+| ABCD-BIDS outputs | `--mode abcd` with `--input-type dcan` |
 
-    * `-m`/`--combine-runs` : add concatenated outputs for functional derivatives
+For the full list of flags each mode sets, see the [XCP-D modes documentation](https://xcp-d.readthedocs.io/en/latest/usage.html).
 
-    * `--despike` : despike the NIfTI/cifti before postprocessing
+### CDNI-recommended flags
 
-    * `--input-type fmriprep` : automatically assumes inputs are from fMRIprep (or nibabies for `hbcd` mode)
-        
-        * Other options are `dcan` for ABCD-BIDS, `hcp` for WashU HCPPipelines, `nibabies` for infant-fMRIPrep / NiBabies, and `ukb` for UK Biobank
+Add these beyond the mode defaults:
 
-        * For ABCD-BIDS outputs, XCP-D continues from DCANBOLDProc and maps the necessary files into the fMRIprep naming style. It ingests the non-denoised dtseries, the movement regressor text files, the csf and white matter masks in MNI space, the T1w image, the brain and cortical ribbon masks, and the fsLR 23k surfaces and morphometrics.  
+- `--smoothing 0` — disable smoothing to avoid confusion about which outputs to use
+- `--min-time 0` — set minimum good-frame seconds to 0 (default is 240 s / 4 min)
+- `--lower-bpf 0.009` — match the DCANBOLDProc default bandpass lower cutoff
+- `--motion-filter-type notch` with `--band-stop-min` and `--band-stop-max` — use notch filtering; calculate your dataset’s respiratory artifact with [these tools](resp-rate.md) or use [estimated bandstop values](https://xcp-d.readthedocs.io/en/0.9.1/workflows.html#motion-parameter-filtering-optional) based on age range
+- `-r 35-45` — infant head radius for FD computation (NiBabies inputs only; adult default is 50)
 
-    * `-p`/`--nuisance-regressors` : default is "auto" which means 36P is selected 
+If an error is encountered, check the [troubleshooting page](troubleshooting.md#xcp-d).
 
-    * `--motion-filter-type` : required parameter to filter to apply to the motion parameters. Recommended to use the notch option.
-
-        * `--band-stop-min` : Required for "notch" or "lp" choice 
-
-        * `--band-stop-max`: Required for "notch" choice
-
-        * `--motion-filter-order`: Required for "notch" or "lp" choice
-
-        * General guidelines are to use "notch" filtering and to calculate the respiratory artifact for your dataset [using these tools](resp-rate.md) or using the [estimated bandstop values](https://xcp-d.readthedocs.io/en/0.9.1/workflows.html#motion-parameter-filtering-optional) based on the age range of your dataset. 
-
-2. Preferred additional flags 
-    
-    * `--participant-label` : used to specify the specific participant being processed 
-    
-    * `--omp-threads 3` : maximum number of threads per-process
-    
-    * `-w /work` :  used to specify a working directory within the container’s filesystem, named _/work_.
-
-    * `--smoothing 0` : disable any smoothing, recommended to minimze confusion about which outputs to use
-
-    * `--min-time 0` : set the minimum seconds of good frames to 0 (instead of the default of 240 seconds/4 min)
-
-    * `--lower-bpf 0.009` : set the lower cut-off frequency for the Butterworth bandpass filter to match the DCANBOLDProc default
-    
-    * `-r <radius>` : head radius for computing FD in mm, default 50 is suitable for adult, typically 35-45 for infant. This is only recommended when running XCP-D on infants using nibabies outputs.  
-
-3. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#xcp-d) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
-
-4. Example command: 
+### Example command
 
 !!! warning "XCP-D < 0.11.0 surface resampling bug"
     XCP-D < 0.11.0 has a bug where fsLR32k surface resampling doesn't use the MSMsulc sphere when available, causing mismatches with fMRIPrep >= 23.2.0 and < 25.1.3. Use fMRIPrep ≥ 25 with XCP-D ≥ 0.11.0.
