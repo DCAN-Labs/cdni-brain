@@ -22,4 +22,4 @@ File mapper maps processed outputs into the BIDS format for the abcd-hcp-pipelin
 2. See the Example 2 [here](https://github.com/DCAN-Labs/file-mapper) for a more in-depth explanation.
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

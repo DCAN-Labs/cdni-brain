@@ -71,4 +71,4 @@ For current transfer methods and step-by-step instructions, see [Transferring Da
 For Globus-specific setup and sharing guidance, see the [MSI Globus documentation](https://userdocs.msi.umn.edu/storage/globus.html).
 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

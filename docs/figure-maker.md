@@ -44,4 +44,4 @@ python3 ./figure_maker_wrapper.py --subject-scalar ./group1_dscalar_AVG.dlabel.n
 For more advanced arguments, see the README in `/projects/standard/faird/shared/code/internal/utilities/figure_maker`
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

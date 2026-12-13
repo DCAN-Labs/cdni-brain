@@ -120,4 +120,4 @@ On GitHub navigate to your repository. Go to the "Pull Requests" tab. Select the
 More information on GitHub can be found on [Git Documentation website.](https://git-scm.com/doc)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

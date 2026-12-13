@@ -6,4 +6,4 @@ Documentation can be found [here.](https://polyneuro-risk-score.readthedocs.io/e
 
 Version-controlled code can be found on [GitHub](https://github.com/DCAN-Labs/BWAS)
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

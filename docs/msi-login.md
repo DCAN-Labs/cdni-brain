@@ -79,4 +79,4 @@ To gain access to `faird`, ask Kim or Luci to add you to that share. This is the
 
 If you are looking for access to an s3 bucket, you will need to have logged into MSI at least once. 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -72,4 +72,4 @@ For this pipeline, the data first needs to be converted and properly orientated 
 1. Now you are ready to run the pipeline (see [pipelines](pipelines.md) for the command)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

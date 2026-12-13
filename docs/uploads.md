@@ -8,7 +8,7 @@ The data transfer method will depend on how much data you are transferring (numb
 
 1. If the data is being sent to a collaborator at another institution, make sure you know who the collaborator is and what method is being used to share the data. Some of DCAN Labs' more frequent collaborators include DEAP, INDI, and UPenn.
 
-2. If you are trying to upload a small testing dataset (less than 10 subject-session pairs), you will most likely be uploading to Box. Box is a HIPPA compliant secure storage service that is available across many institutions. Make sure you have already clarified where the data is going on Box. Box is **not recommended** for large amounts of data. UMN has a [set of Box guides.](https://it.umn.edu/services-technologies/self-help-guides/box-secure-storage-work-files-folders)
+2. If you are trying to upload a small testing dataset (less than 10 subject-session pairs), you will most likely be uploading to Box. Box is a HIPAA compliant secure storage service that is available across many institutions. Make sure you have already clarified where the data is going on Box. Box is **not recommended** for large amounts of data. UMN has a [set of Box guides.](https://it.umn.edu/services-technologies/self-help-guides/box-secure-storage-work-files-folders)
 
 3. Use services like s3 sync, rsync, and Globus to sync data / upload data to the appropriate, specified locations. 
 
@@ -55,4 +55,4 @@ For current instructions on using Globus with MSI, including transfers between a
 For guidance on choosing between Globus, SFTP, `rclone`, and other MSI-supported transfer methods, see [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html).
 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

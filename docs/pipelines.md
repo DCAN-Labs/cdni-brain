@@ -113,7 +113,7 @@ A NiPreps (NeuroImaging PREProcessing toolS) application for the preprocessing o
   
     1a. If outputs need to be deterministic (i.e., identical when the same input data is rerun with the same configuration), use `--omp-nthreads 1`, `--skull-strip-fixed-seed`, and `--random-seed <seed value>`
 
-2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/DCAN-Labs/cdni-brain/issues) or adding it yourself if your error is not there.
+2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 
 <div class="admonition attention">
     <p class="first admonition-title">Attention</p>
@@ -177,7 +177,7 @@ NiBabies is a robust pre-processing MRI and fMRI workflow that is also a part of
   
     1a. If outputs need to be deterministic (i.e., identical when the same input data is rerun with the same configuration), use `--omp-nthreads 1`, `--skull-strip-fixed-seed`, and `--random-seed <seed value>`
 
-2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/DCAN-Labs/cdni-brain/issues) or adding it yourself if your error is not there.
+2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 
 3. Example command:
 
@@ -234,7 +234,7 @@ This pipeline provides an interface for processing BIDS-formatted MRI datasets u
     
     * `--bandstop` : Parameters for motion regressor band-stop filter. It is recommended for the boundaries to match the inter-quartile range for participant group respiratory rate (breaths per minute), or to match [BIDS physio data directly](https://www.biorxiv.org/content/10.1101/337360v1). These parameters are highly recommended for data acquired with a frequency of greater than 1 Hz (TR less than 1 second). Default is no filter. Suggested filter ranges can also be found in [this table](https://xcp-d.readthedocs.io/en/latest/generalworkflow.html#id3).
 
-2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#abcd-bids) and consider creating a [Github issue](https://github.com/DCAN-Labs/cdni-brain/issues) or adding it yourself if your error is not there.
+2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#abcd-bids) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 
 3. Example command:
 
@@ -320,7 +320,7 @@ XCP-D versions 0.8.0 and above have a new required `mode` flag that will set sev
     
     * `-r <radius>` : head radius for computing FD in mm, default 50 is suitable for adult, typically 35-45 for infant. This is only recommended when running XCP-D on infants using nibabies outputs.  
 
-3. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#xcp-d) and consider creating a [Github issue](https://github.com/DCAN-Labs/cdni-brain/issues) or adding it yourself if your error is not there.
+3. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#xcp-d) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
 
 4. Example command: 
 
@@ -534,4 +534,4 @@ You will need to construct a parameter JSON file to tell CABINET how to run your
 For examples see the [CABINET repository on GitHub](https://github.com/DCAN-Labs/CABINET)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

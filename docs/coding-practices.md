@@ -50,17 +50,17 @@ The powerpoint also includes information on services they provide in the event t
 >
 > **Preferred**: [GNU General Public License version 3](https://www.gnu.org/licenses/gpl-3.0.en.html)
 > 
->  - See [TR;DL Legal](https://tldrlegal.com/) for a summary of the GPL v3.0 license
+>  - See [TL;DR Legal](https://tldrlegal.com/) for a summary of the GPL v3.0 license
 >
 > **Acceptable:** [MIT License](https://opensource.org/licenses/MIT), [BSD License](https://opensource.org/licenses/BSD-3-Clause), [Apache 2.0 License](https://opensource.org/licenses/Apache-2.0), [LGPL v3.0 License](https://opensource.org/licenses/LGPL-3.0)
 > 
-> - See TR;DL Legal for a summary of the:
+> - See TL;DR Legal for a summary of the:
 > [MIT License](https://tldrlegal.com/license/mit-license)
 > [BSD License](https://tldrlegal.com/license/bsd-3-clause-license-(revised))
 > [Apache 2.0 License](https://tldrlegal.com/license/apache-license-2.0-(apache-2.0))
 > [LGPL v3.0 License](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-(lgpl-3))
 
-[TR;DL Legal](https://www.tldrlegal.com/) is a site that breaks down differences between license as simply as possible
+[TL;DR Legal](https://www.tldrlegal.com/) is a site that breaks down differences between license as simply as possible
 
 **Additional resources:**
 - [Express License Self-Service Licensing Platform](https://drive.google.com/file/d/1ycKBGFGf-H9BFDdM3k1tfh_XMCOdGtYV/view)
@@ -148,4 +148,4 @@ tier1_path = data['tier1_path']
 
 This way, instead of having the file path visible in the code, you are pulling it from a config file that isn't public for others to see.
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

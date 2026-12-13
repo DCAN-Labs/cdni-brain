@@ -113,4 +113,4 @@ Global Scratch is MSI's temporary high-performance storage space for short-lived
 Data in Global Scratch that is older than 30 days is automatically deleted, and Global Scratch is not protected by snapshots or backups.
 For current paths, quotas, retention policies, and recommended usage, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html).
 
-For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

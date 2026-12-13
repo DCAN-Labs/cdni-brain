@@ -5,9 +5,9 @@ Slurm is MSI's job scheduling and resource management system. Within CDNI, most 
 For current MSI guidance on writing job scripts, submitting jobs, monitoring jobs, and managing resources, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
 Also see:
-(https://userdocs.msi.umn.edu/compute/slurm_job_submission.html)
-* [Slurm official site](https://slurm.schedmd.com/documentation.html)
-* [Slurm commands cheat sheet](https://slurm.schedmd.com/pdfs/summary.pdf)
+
+- [Slurm official site](https://slurm.schedmd.com/documentation.html)
+- [Slurm commands cheat sheet](https://slurm.schedmd.com/pdfs/summary.pdf)
 
 For interactive sessions using `srun`, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
 
@@ -63,51 +63,24 @@ For general information about writing job scripts, requesting resources, submitt
 
 For current MSI guidance on checking completed jobs and job history, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-## Interactive Jobs
+## Modifying Submitted Jobs
 
 `scontrol` can be used to inspect or modify certain properties of pending or running Slurm jobs.
 
-Examples include:
-
 ```bash
-scontrol update JobId=#### Account=new_group
-scontrol update JobId=#### Partition=new_partition
-scontrol show JobId=####
+# Show job details including time information
+scontrol show JobId=<job_id>
 
+# Change the account (useful when working across multiple PI groups)
+scontrol update JobId=<job_id> Account=<group>
 
-`scontrol show JobId=####`: find time information for a job
+# Change the partition
+scontrol update JobId=<job_id> Partition=<partition>
+```
 
 Some job properties can be modified with `scontrol`, but walltime changes may be restricted depending on the job state and MSI scheduling policy.
 
 For current guidance on walltime and modifying jobs, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
-
-` scontrol update JobId=<job_id> Account=<group> `
-
-This can be useful when working across multiple PI or group accounts.
-
-For general information about Slurm scheduling and Fairshare, see the [MSI Slurm documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
-
-## Useful Queue Commands
-
-Count your pending and running jobs:
-
-` squeue -u <x500> -h -t pending,running -r | wc -l `
-
-You can also view active jobs using the [MSI Open OnDemand Jobs Dashboard](https://ondemand.msi.umn.edu/pun/sys/dashboard/activejobs).
-
-For general `squeue`, `sacct`, and `scancel` usage, refer to the [MSI Slurm documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
-
-## Changing a Submitted Job
-
-Change the account:
-
-` scontrol update JobId=<job_id> Account=<group> `
-
-Change the partition:
-
-` scontrol update JobId=<job_id> Partition=<partition> `
-
-Refer to MSI documentation for current partition and resource information.
 
 ## Releasing Held Jobs
 
@@ -119,4 +92,4 @@ To release multiple pending jobs for an account:
 
 ` for job in $(squeue -u <x500> -A <group> --state=PD --Format=JobID --noheader); do scontrol release $job; done `
 
-For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

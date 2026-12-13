@@ -51,4 +51,4 @@ More info on sg here: https://linux.die.net/man/1/sg
 If jobs remain pending rather than failing, check the reason reported by `squeue`. MSI documents common pending reasons and job states in the [Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

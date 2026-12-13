@@ -57,4 +57,4 @@ For current Slurm job-script examples and submission guidance, see the [MSI Slur
 
 **“Maximum nodes per job”** (`--nodes=N`) is the highest number of nodes one may be allocated for each job.
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -51,4 +51,4 @@ _Notes:_
 **(TBA - FC reliability matrix, dense FC curve, dense FC matrix)**
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

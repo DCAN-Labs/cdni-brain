@@ -231,4 +231,4 @@ At the left of your screen, you should see all of the variables and their values
 ![Image of Debug Session](img/debug_session_example.png)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

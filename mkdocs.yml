@@ -35,6 +35,8 @@ nav:
   - Overview:
       - Home: index.md
       - About: about.md
+  - Getting Started:
+      - Workshop Guide: getting-started.md
   - MSI:
       - Getting Started: msi-login.md
       - High-Performance Computing: hpc.md

@@ -22,4 +22,4 @@ The CDNI installation of this code is available on MSI at:
 /projects/standard/faird/shared/code/internal/utilities/dconn_shrinker
 ```
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

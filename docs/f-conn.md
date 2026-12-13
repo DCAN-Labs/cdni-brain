@@ -13,4 +13,4 @@ Documentation can be found [here](https://fconn-anova.readthedocs.io/en/latest/)
 Version-controlled code can be found on [Gitlab](https://gitlab.com/Fair_lab/fconn_stats.git)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).

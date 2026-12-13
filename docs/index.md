@@ -8,13 +8,7 @@ For general MSI access, storage, and software, refer to the [MSI User Documentat
 
 ## Getting Started
 
-**New to the lab?** Start here:
-
-1. [MSI Login and Access](msi-login.md) — get onto the supercomputer
-2. [Data Storage & Tracking Policy](storage.md) — where data lives and how it's tracked
-3. [GitHub Beginner's Guide](github-quick-guide.md) — set up version control
-4. [Software Setup](vscode.md) — configure your development environment
-5. [Neuroimaging Data Types](datatypes.md) — understand MRI data formats
+**New to the lab?** Follow the [Workshop Guide](getting-started.md) — a structured 3-week curriculum covering MSI setup, BIDS conversion, and preprocessing pipelines. No prerequisites required.
 
 **Running a pipeline?** Go to [Processing](pipelines.md).
 

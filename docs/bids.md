@@ -81,4 +81,4 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
         
     - For more information on the BIDS specification, see this [link](https://github.com/PennLINC/CuBIDS)
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
