@@ -37,29 +37,18 @@ See [MSI partitions](partitions.md) to choose the appropriate partition based on
 
 [fMRIPrep Github](https://github.com/nipreps/fmriprep)
 
-A NiPreps (NeuroImaging PREProcessing toolS) application for the preprocessing of task-based and resting-state functional MRI (fMRI). For usage information, see the [fMRIprep usage page](https://fmriprep.org/en/stable/usage.html).
+For general usage, see the [fMRIPrep usage page](https://fmriprep.org/en/stable/usage.html).
 
-1. Preferred flags:
+### CDNI-recommended flags
 
-    * `--participant-label` : a space delimited list of participant identifiers or a single identifier (the sub- prefix can be removed)
-    
-    * `--cifti-output 91k` : Possible choices: 91k, 170k. Output preprocessed BOLD as a CIFTI-dense time series. Optionally, the number of grayordinates can be specified (default is 91k, which equates to 2mm resolution in volumes, ~2mm vertex spacing in surfaces). Default: False
-  
-    * `--output-spaces MNI152NLin6Asym:res-2` : Output volume derivatives in MNI152NLin6Asym 2mm template space
-    
-    * `--nprocs 32` : maximum number of threads across all processes **(if used, this should match the number of cpus allotted for your sbatch job)**
-    
-    * `--omp-nthreads 3` : maximum number of threads per-process (use `1` instead of `3` for deterministic outputs; see (1a) below)
-    
-    * `--project-goodvoxels` : prevent high variance voxels from being projected to the surface 
-    
-    * `-vv` : level 2 verbose log output, useful for troubleshooting
-    
-    * `-w /work` : used to specify a working directory within the same path as the sbatch, named _/work_.
-  
-    1a. If outputs need to be deterministic (i.e., identical when the same input data is rerun with the same configuration), use `--omp-nthreads 1`, `--skull-strip-fixed-seed`, and `--random-seed <seed value>`
+- `--cifti-output 91k` — CDNI standard output resolution
+- `--output-spaces MNI152NLin6Asym:res-2` — CDNI standard volume template space
+- `--nprocs 32` — set to match the number of CPUs in your sbatch job
+- `--omp-nthreads 3` — CDNI default; use `1` for deterministic outputs (also add `--skull-strip-fixed-seed` and `--random-seed <value>`)
+- `--project-goodvoxels` — prevent high-variance voxels from being projected to the surface
+- `-vv` — verbose logging, useful for troubleshooting
 
-2. If an error is encountered, check for a solution on the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep) and consider creating a [Github issue](https://github.com/kweldon1/cdni-brain/issues) or adding it yourself if your error is not there.
+If an error is encountered, check the [troubleshooting page](troubleshooting.md#nibabies-and-fmriprep).
 
 !!! warning "fMRIPrep < 25.2.4 distortion correction bug"
     Versions of fMRIPrep < 25.2.4 run with `--subject-anatomical-reference sessionwise` have a bug where distortion correction will not be applied to each session.
