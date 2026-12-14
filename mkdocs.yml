@@ -45,6 +45,7 @@ nav:
   - MSI for CDNI:
       - High-Performance Computing: hpc.md
       - S3 Storage: s3.md
+      - Buckets: buckets.md
       - s5cmd: s5cmd.md
       - Nodes and Partitions: partitions.md
       - Modules: modules.md
