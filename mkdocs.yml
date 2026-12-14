@@ -39,6 +39,7 @@ nav:
       - Workshop Guide: getting-started.md
   - Getting Connected:
       - Getting Started: msi-login.md
+      - Bashrc: bashrc.md
       - Data Storage & Tracking Policy: storage.md
       - Tips & Tricks: roadblocks.md
   - MSI for CDNI:
