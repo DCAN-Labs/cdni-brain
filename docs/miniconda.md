@@ -7,7 +7,7 @@ For general MSI guidance on creating and managing Conda environments, installing
 The sections below describe CDNI-specific shared environments and conventions.
 
 
-**IMPORTANT**:  Environments and installed packages within the lab-wide environment **must** have group read and write permissions open to ensure access for all group users! Visit the [directory and file permissions section](msi-login.md#directory-and-file-permissions) for info on using a umask to set your default permissions to be group-accessible. If you need to fix the permissions of an existing environment and/or package in the lab-wide environment, those can be found at `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/envs/` and `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/pkgs/`.
+**IMPORTANT**:  Environments and installed packages within the lab-wide environment **must** have group read and write permissions open to ensure access for all group users! Visit the [directory and file permissions section](connect.md#directory-and-file-permissions) for info on using a umask to set your default permissions to be group-accessible. If you need to fix the permissions of an existing environment and/or package in the lab-wide environment, those can be found at `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/envs/` and `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/pkgs/`.
 
 ## Conda Usage 
 

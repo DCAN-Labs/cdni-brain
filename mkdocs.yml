@@ -38,7 +38,7 @@ nav:
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
   - Getting Started:
-      - Getting Connected: msi-login.md
+      - Getting Connected: connect.md
       - Bashrc: bashrc.md
       - Data Storage & Tracking Policy: storage.md
       - Common Problems: roadblocks.md

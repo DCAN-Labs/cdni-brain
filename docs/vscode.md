@@ -22,7 +22,7 @@ There are several recommended extensions to download through the Extensions Mark
 
 - Jupyter
 
-If you are not connected to the university network, [connect to a VPN](msi-login.md#connecting-to-the-umn-vpn)
+If you are not connected to the university network, [connect to a VPN](connect.md#connecting-to-the-umn-vpn)
 
 Next you will need to setup SSH keys that will allow you to connect to MSI.
 
@@ -36,7 +36,7 @@ Next you will need to setup SSH keys that will allow you to connect to MSI.
 
 - Run `chmod 600 ~/.ssh/authorized_keys` after you add the key. This will ensure that the ssh server will see this file
 
-- See [this page](msi-login.md#gaining-access) for more information about SSH keys
+- See [this page](connect.md#gaining-access) for more information about SSH keys
 
 Now you need to edit the ssh config file on your local computer to be able to connect to MSI servers.
 
