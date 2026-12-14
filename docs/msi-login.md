@@ -4,13 +4,17 @@ The pages here focus on CDNI-specific practices only. Refer to MSI's official [M
 
 ## Duo 2-Factor Authentication
 
-You must set up Duo 2 Factor Authentification in order any internal UMN resource like MSI. UMN provides a [Duo Guide](https://it.umn.edu/services-technologies/self-help-guides/duo-set-use-duo-security) which provides instructions for how to register and use Duo.
+You must set up Duo 2 Factor Authentification in order any internal UMN resource like MSI. 
 
-## Connecting to the UMN VPN
+Instructions: [Duo Guide](https://it.umn.edu/services-technologies/self-help-guides/duo-set-use-duo-security) 
 
-Access to MSI requires a connection to the UMN network. When on campus, you can connect through `eduroam` or the campus network. When working off campus, connect to the UMN VPN before accessing MSI.
+## UMN VPN
 
-For MSI-specific network requirements, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html). For VPN installation and connection instructions, see the [UMN VPN guide](https://it.umn.edu/services-technologies/virtual-private-network-vpn).
+On campus: No VPN needed for MSI access when connected to `eduroam` WIFI network. 
+
+Off campus: VPN required. Typically, we use Split Tunnel. A CMRR-specific VPN is required for access to CMRR servers. 
+
+For UMN VPN installation and connection instructions, see the [UMN VPN guide](https://it.umn.edu/services-technologies/virtual-private-network-vpn).
 
 ## Connecting to MSI
 
@@ -18,15 +22,21 @@ For MSI-specific network requirements, see the [MSI Interactive HPC documentatio
 
 Visit  [Eligibility & Access Instructions](https://www.msi.umn.edu/content/eligibility-getting-access) for more detailed guidelines on eligibility and access requirements. 
 
+To gain access to `faird`, ask Kim or Luci to add you to that share. This is the default share that most new people or outside collaborators are added to. This is where most of the commonly used scripts/pipelines are stored so it is important to have access to this share if you will be working with CDNI softwares.
+
+If you are looking for access to an s3 bucket, you will need to have logged into MSI at least once. 
+
 **Remote Desktop**
 
-MSI's Open OnDemand service provides browser-based access to interactive desktops, files, terminal sessions, jobs, and applications running on MSI resources. For current instructions on accessing and using Open OnDemand, see the [MSI Open OnDemand documentation](https://userdocs.msi.umn.edu/compute/open-ondemand-support.html).
+[Open OnDemand Dashboard](https://ondemand.msi.umn.edu/pun/sys/dashboard)
+
+MSI's Open OnDemand service provides browser-based access to interactive desktops, files, terminal sessions, jobs, and applications running on MSI resources. See the [MSI Open OnDemand documentation](https://userdocs.msi.umn.edu/compute/open-ondemand-support.html).
 
 For information about interactive compute sessions and when to use Open OnDemand versus the command line, see [Interactive HPC](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
 
 **Local Terminal**
 
-MSI can also be accessed through SSH from a terminal on your local computer. MSI maintains the current SSH configuration and key setup instructions, including directions for macOS, Linux, and Windows.
+MSI can also be accessed through SSH from a terminal on your local computer. 
 
 Follow the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.html) to configure SSH access.
 
@@ -75,8 +85,5 @@ export PATH="/projects/standard/faird/shared/code/internal/utilities/s3policy_bi
 # module load
 ```
 
-To gain access to `faird`, ask Kim or Luci to add you to that share. This is the default share that most new people or outside collaborators are added to. This is where most of the commonly used scripts/pipelines are stored so it is important to have access to this share if you will be working with CDNI softwares.
-
-If you are looking for access to an s3 bucket, you will need to have logged into MSI at least once. 
 
 For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
