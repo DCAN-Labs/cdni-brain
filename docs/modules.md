@@ -30,6 +30,9 @@ Some other helpful modules include:
 * cubids
     - Alternative option instead of loading the cubids miniconda environment
 
+* dcmtk
+    - Provides `dcmdump` for viewing DICOM file metadata (useful during BIDS conversion)
+
 * singularity
     - For building/accessing singularity (/ Apptainer) images 
 
