@@ -1,12 +1,10 @@
-# Getting Started with Minnesota Supercomputing Institute (MSI)
+# Getting Started
 
-If you are going to be processing, analyzing, or otherwise interacting with MRI data, you will need to have access to MSI. Visit  [Eligibility & Access Instructions](https://www.msi.umn.edu/content/eligibility-getting-access) for more detailed guidelines on eligibility and access requirements. This page outlines the steps needed to access MSI. 
+The pages here focus on CDNI-specific practices only. Refer to MSI's official [MSI User Documentation](https://userdocs.msi.umn.edu/) for more detailed general information. 
 
 ## Duo 2-Factor Authentication
 
-You must set up Duo 2 Factor Authentification in order to use MSI and any internal UMN site. This provides an added layer of security. UMN provides a [Duo Guide](https://it.umn.edu/services-technologies/self-help-guides/duo-set-use-duo-security) which provides instructions for how to register and use Duo.
-
-When connecting to MSI through SSH, you will be prompted to complete Duo authentication. See the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.html) for the current SSH authentication and connection process.
+You must set up Duo 2 Factor Authentification in order any internal UMN resource like MSI. UMN provides a [Duo Guide](https://it.umn.edu/services-technologies/self-help-guides/duo-set-use-duo-security) which provides instructions for how to register and use Duo.
 
 ## Connecting to the UMN VPN
 
@@ -15,6 +13,10 @@ Access to MSI requires a connection to the UMN network. When on campus, you can 
 For MSI-specific network requirements, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html). For VPN installation and connection instructions, see the [UMN VPN guide](https://it.umn.edu/services-technologies/virtual-private-network-vpn).
 
 ## Connecting to MSI
+
+**MSI Access**
+
+Visit  [Eligibility & Access Instructions](https://www.msi.umn.edu/content/eligibility-getting-access) for more detailed guidelines on eligibility and access requirements. 
 
 **Remote Desktop**
 
@@ -28,11 +30,9 @@ MSI can also be accessed through SSH from a terminal on your local computer. MSI
 
 Follow the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.html) to configure SSH access.
 
-For information about login nodes, compute nodes, and appropriate usage of each, see [MSI Compute Need to Know](https://userdocs.msi.umn.edu/compute/cluster_info.html). For interactive command-line jobs using `srun`, see [Interactive HPC](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
-
 **VS Code**
 
-MSI supports connecting to compute resources through Visual Studio Code using SSH. See [MSI's Connecting to Compute documentation](https://userdocs.msi.umn.edu/connect/connect_compute.html#connect-from-visual-studio-code-vscode) for MSI-specific connection guidance.
+MSI supports connecting to compute resources through Visual Studio Code using SSH. See [MSI's Connecting to Compute documentation](https://userdocs.msi.umn.edu/connect/connect_compute.html#connect-from-visual-studio-code-vscode) for more.
 
 For CDNI-specific VS Code configuration and workflows, see our [VS Code page](vscode.md).
 
