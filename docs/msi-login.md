@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Connected
 
 The pages here focus on CDNI-specific practices only. Refer to MSI's official [MSI User Documentation](https://userdocs.msi.umn.edu/) for more detailed general information. 
 

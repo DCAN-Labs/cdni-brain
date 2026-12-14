@@ -14,6 +14,16 @@ The data transfer method will depend on how much data you are transferring (numb
 
 For information on how to use MSI to transfer/track data, see [the Data Storage page.](storage.md)
 
+## Transferring Data Between MSI and Local Storage
+
+MSI supports several methods for transferring data between local computers and MSI storage.
+
+For Tier 1, common options include SFTP and Globus. For larger or long-running transfers, Globus is generally preferred because it can manage retries and continue transfers without requiring an active browser session.
+
+For current transfer methods and step-by-step instructions, see [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html).
+
+For Globus-specific setup and sharing guidance, see the [MSI Globus documentation](https://userdocs.msi.umn.edu/storage/globus.html).
+
 ## S3 Transfers
 
 For current MSI guidance on Tier 2 storage and S3 access methods, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html) and [Tier 2 Data Management](https://userdocs.msi.umn.edu/storage/tier-2-data-management.html).

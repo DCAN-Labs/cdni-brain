@@ -37,11 +37,11 @@ nav:
       - About: about.md
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
-  - Getting Connected:
-      - Getting Started: msi-login.md
+  - Getting Started:
+      - Getting Connected: msi-login.md
       - Bashrc: bashrc.md
       - Data Storage & Tracking Policy: storage.md
-      - Tips & Tricks: roadblocks.md
+      - Common Problems: roadblocks.md
   - MSI for CDNI:
       - High-Performance Computing: hpc.md
       - S3 Storage: s3.md
