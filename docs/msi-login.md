@@ -16,15 +16,15 @@ Off campus: VPN required. Typically, we use Split Tunnel. A CMRR-specific VPN is
 
 For UMN VPN installation and connection instructions, see the [UMN VPN guide](https://it.umn.edu/services-technologies/virtual-private-network-vpn).
 
-## Connecting to MSI
-
-**MSI Access**
+## MSI Eligibility
 
 Visit  [Eligibility & Access Instructions](https://www.msi.umn.edu/content/eligibility-getting-access) for more detailed guidelines on eligibility and access requirements. 
 
 To gain access to `faird`, ask Kim or Luci to add you to that share. This is the default share that most new people or outside collaborators are added to. This is where most of the commonly used scripts/pipelines are stored so it is important to have access to this share if you will be working with CDNI softwares.
 
 If you are looking for access to an s3 bucket, you will need to have logged into MSI at least once. 
+
+## Getting on MSI
 
 **Remote Desktop**
 
@@ -45,12 +45,5 @@ Follow the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.ht
 MSI supports connecting to compute resources through Visual Studio Code using SSH. See [MSI's Connecting to Compute documentation](https://userdocs.msi.umn.edu/connect/connect_compute.html#connect-from-visual-studio-code-vscode) for more.
 
 For CDNI-specific VS Code configuration and workflows, see our [VS Code page](vscode.md).
-
-## Permissions and Share Access
-
-To ensure that data and code created within CDNI projects can be appropriately shared with collaborators, configure your `.bashrc` as described on the [Bashrc page](bashrc.md). This only needs to be completed once.
-
-For general information about MSI project and shared storage locations, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html).
-
 
 For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
