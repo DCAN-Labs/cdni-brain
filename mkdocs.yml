@@ -35,16 +35,17 @@ nav:
   - Overview:
       - Home: index.md
       - About: about.md
-  - Getting Started:
+  - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
-  - MSI:
+  - Getting Connected:
       - Getting Started: msi-login.md
+      - Data Storage & Tracking Policy: storage.md
+      - Tips & Tricks: roadblocks.md
+  - MSI for CDNI:
       - High-Performance Computing: hpc.md
       - S3 Storage: s3.md
       - Nodes and Partitions: partitions.md
       - Modules: modules.md
-      - Data Storage & Tracking Policy: storage.md
-      - Tips & Tricks: roadblocks.md
   - SLURM:
       - Slurm Commands: slurm.md
       - Slurm Jobs: slurm-params.md
@@ -65,9 +66,9 @@ nav:
       - History Scrub: github-scrub.md
   - Neuroimaging Data:
       - Datatypes: datatypes.md
+  - Preprocessing:
       - DICOM to BIDS Conversion: dcm2bids.md
       - BIDS Validation: bids.md
-  - Before Processing:
       - NORDIC Denoising: nordic.md
       - Infant Preprocessing QA: infant-preproc.md
       - MRI De-Identification: deidentification.md
@@ -79,18 +80,17 @@ nav:
       - Infant Pipeline: infant-doc.md
       - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
       - Best Practices: processing-sop.md
-  - After Processing:
+  - Postprocessing and QC:
       - File Mapper: filemapper.md
       - Processing Status: status.md
       - Error Query: error_query.md
       - Infant Quality Assessment: infant-qa.md
       - Analyzing Motion Regressors: motion-regressor.md
+      - BrainSwipes: brainswipes.md
   - Troubleshooting:
       - Troubleshooting Pipelines: troubleshooting.md
       - Testing BIBSnet: bibsnet-testing.md
       - Requests and Questions: requests.md
-  - Quality Control:
-      - BrainSwipes: brainswipes.md
   - Analysis Tools:
       - Dconn Shrinker: dconn-shrinker.md
       - Cifti Connectivity Matrix: cifti-matrix.md
@@ -102,6 +102,8 @@ nav:
       - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
   - Data Uploads & Transfer:
       - Data Transfer: uploads.md
+      - Globus: globus.md
+      - Naxos: naxos.md
   - Plotting Tools:
       - Figure Maker: figure-maker.md
       - Connectivity Matrices: matrices.md
