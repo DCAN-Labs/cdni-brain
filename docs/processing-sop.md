@@ -6,7 +6,7 @@ Below are steps that should be followed in order to ensure your processing effor
 
 1. Determine where your data is and if you need to transfer it to a new location.
     - If your data is large on the MSI, it should be stored on the [s3](s3.md). To make this determination, see [here](storage.md).
-    - If your data is on another system (not MSI), you will need to transfer it. See [here](uploads.md) to determine the best method for your dataset.
+    - If your data is on another system (not MSI), you will need to transfer it. See [here](transfer.md) to determine the best method for your dataset.
 
 2. Once your data is on the MSI, determine if has been (properly) converted to BIDS.
     - Even if the person that provided the data to you says it has been successfully converted to BIDS, you should run [CuBIDS](bids.md) on the dataset.

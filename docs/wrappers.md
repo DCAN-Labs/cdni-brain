@@ -40,7 +40,7 @@ If there is not a pre-existing wrapper for your process, you can use the `wrappe
 
     * Note that you may need to grab a compute node first to run this script if you have a large number of subjects.
 
-    * Before moving on to the submission step, if you are transferring the data via globus, make sure to properly set up the endpoints. See [the section on globus transfers](uploads.md#Globus) for more information.
+    * Before moving on to the submission step, if you are transferring the data via globus, make sure to properly set up the endpoints. See [the section on globus transfers](transfer.md#Globus) for more information.
 
 3. Update the resources file for your email, desired group, and computing resources. For peace of mind, it is recommended to provide the full path to the output logs folder.
 

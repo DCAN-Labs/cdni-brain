@@ -103,7 +103,7 @@ nav:
       - BWAS: bwas.md
       - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
   - Data Uploads & Transfer:
-      - Data Transfer: uploads.md
+      - Data Transfer: transfer.md
       - Globus: globus.md
       - Naxos: naxos.md
   - Plotting Tools:

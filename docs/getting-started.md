@@ -52,7 +52,7 @@ Submit and manage jobs on the cluster.
 
 Move data from the scanner to MSI.
 
-- [Data Uploads & Transfer](uploads.md) — `scp`, Globus, S3 sync; transferring from NAXOS/Concierge
+- [Data Uploads & Transfer](transfer.md) — `scp`, Globus, S3 sync; transferring from NAXOS/Concierge
 - [Datatypes](datatypes.md) — understanding the MRI data journey (DICOM → NIfTI → BIDS → derivatives)
 
 **Goals:** Transfer DICOM data from NAXOS to Tier 1 and S3, visualize a DICOM file, read DICOM header info.
