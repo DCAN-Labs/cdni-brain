@@ -64,7 +64,7 @@ nav:
       - Beginner's Guide: github-quick-guide.md
       - Common Git Commands: git-commands.md
       - GitHub Tips and Tricks: github-tips.md
-  - Neuroimaging Data:
+  - Intro to Neuroimaging Data:
       - Datatypes: datatypes.md
       - DICOM to BIDS Conversion: dcm2bids.md
       - BIDS Validation: bids.md
