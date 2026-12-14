@@ -1,4 +1,6 @@
-## Protected Health Information (PHI): A Quick Guide
+# PHI Quick Guide
+
+## Protected Health Information (PHI)
 
 ### What is PHI?
 
