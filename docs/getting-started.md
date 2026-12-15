@@ -12,8 +12,9 @@ This guide follows the CDNI MRI Data Handling and Preprocessing Workshop curricu
 
 Get onto MSI and understand how it's organized.
 
-- [MSI Login and Access](connect.md) — VPN, Duo, logging in, directory structure, file permissions, `.bashrc`
-- [Modules](modules.md) — loading and managing software modules
+- [MSI Login and Access](connect.md) — VPN, Duo, logging in, directory structure, file permissions
+- [Setting Your Bashrc](bashrc.md) — configure your `.bashrc` for CDNI workflows (umask, s3policy_bin path)
+- [Modules](modules.md) — loading and managing software modules on MSI
 
 **Goals:** Enable Duo, connect via VPN, log in to MSI, explore the directory structure, set your `.bashrc`, load a module.
 
