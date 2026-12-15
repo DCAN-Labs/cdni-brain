@@ -1,4 +1,4 @@
-# MSI Tips and Tricks
+# Common MSI Problems
 
 This page will detail some tips for working on MSI, common roadblocks encountered on MSI, and how to fix them. 
 
