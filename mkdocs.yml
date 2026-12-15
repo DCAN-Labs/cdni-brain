@@ -107,9 +107,10 @@ nav:
       - Virtual Machine: vm.md
       - Neuroimaging Software: workbench.md
       - Coding Standards: coding-practices.md
-      - Beginner's Guide: github-quick-guide.md
-      - Common Git Commands: git-commands.md
-      - GitHub Tips and Tricks: github-tips.md
+      - Git & GitHub:
+          - GitHub for Beginners: github-quick-guide.md
+          - Git Common Commands: git-commands.md
+          - GitHub Tips and Tricks: github-tips.md
   - Specialized Tools:
       - GUI Training: automation_training_interface.md
       - CLI Training: training-nnunet.md
