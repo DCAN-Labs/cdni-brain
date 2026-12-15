@@ -38,10 +38,10 @@ nav:
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
   - Getting Started:
-      - Getting Connected: connect.md
       - Bashrc: bashrc.md
       - Common Problems: roadblocks.md
   - MSI Resources:
+      - Getting Connected: connect.md
       - High-Performance Computing: hpc.md
       - Data Storage:
           - Tier 1: storage.md
