@@ -44,5 +44,9 @@ The shared base environment may include commonly used Python packages, but its c
 
 Before relying on a package being present, activate the environment and check the installed packages directly. If a workflow requires stable or reproducible package versions, use a dedicated Conda environment rather than depending on the shared base environment.
 
+## NiBabel
+
+[NiBabel](https://nipy.org/nibabel/) is a Python package used for working with neuroimaging data in Python. It is one of the packages installed in the lab-wide miniconda environment and within several conda environments. It supports reading and writing a wide range of neuroimaging file formats including NIfTI, GIFTI, and CIFTI.
+
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

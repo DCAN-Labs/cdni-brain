@@ -62,6 +62,7 @@ nav:
       - cdniproc: cdniproc.md
   - Preprocessing:
       - NORDIC Denoising: nordic.md
+      - ANTS: ants.md
       - Infant Preprocessing QA: infant-preproc.md
       - MRI De-Identification: deidentification.md
       - Preparing for NHP Processing: preprocessing.md
@@ -105,7 +106,10 @@ nav:
       - Software Versioning: versioning.md
       - Containers: containers.md
       - Virtual Machine: vm.md
-      - Neuroimaging Software: workbench.md
+      - Data Visualization Tools:
+          - Connectome Workbench: workbench.md
+          - NIfTI Viewers: nifti_viewers.md
+          - DICOM Viewers: dicom_viewers.md
       - Coding Standards: coding-practices.md
       - Git & GitHub:
           - GitHub for Beginners: github-quick-guide.md
