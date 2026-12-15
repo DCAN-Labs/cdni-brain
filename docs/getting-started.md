@@ -135,9 +135,9 @@ Segmentation and preprocessing for infant data.
 
 ---
 
-## After Processing
+### Module 12: QC and Troubleshooting
 
-Once pipelines have finished, the following steps are typically performed:
+Review pipeline outputs and assess data quality.
 
 - [File Mapper](filemapper.md) — reorganize pipeline outputs
 - [Processing Status](status.md) — track which subjects have completed processing
@@ -145,6 +145,8 @@ Once pipelines have finished, the following steps are typically performed:
 - [BrainSwipes](brainswipes.md) — visual quality control
 - [Infant Quality Assessment](infant-qa.md) — QC for infant outputs
 - [Analyzing Motion Regressors](motion-regressor.md)
+
+**Goals:** Run File Mapper, check processing status, query errors, complete a BrainSwipes session.
 
 ---
 
