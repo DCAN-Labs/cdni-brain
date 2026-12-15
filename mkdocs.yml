@@ -54,17 +54,6 @@ nav:
       - Slurm Jobs: slurm-params.md
       - Cronjobs: scron.md
       - Resource Optimization: optimizing.md
-  - Development Tools:
-      - VS Code: vscode.md
-      - Miniconda Environments: miniconda.md
-      - Software Versioning: versioning.md
-      - Containers: containers.md
-      - Virtual Machine: vm.md
-      - Neuroimaging Software: workbench.md
-      - Coding Standards: coding-practices.md
-      - Beginner's Guide: github-quick-guide.md
-      - Common Git Commands: git-commands.md
-      - GitHub Tips and Tricks: github-tips.md
   - Intro to Neuroimaging Data:
       - Neuroimaging Data Terminology and Basics: data_terms.md
       - The MRI Data Journey: data_journey.md
@@ -110,6 +99,17 @@ nav:
       - Data Transfer: transfer.md
       - Globus: globus.md
       - Naxos: naxos.md
+  - Development Tools:
+      - VS Code: vscode.md
+      - Miniconda Environments: miniconda.md
+      - Software Versioning: versioning.md
+      - Containers: containers.md
+      - Virtual Machine: vm.md
+      - Neuroimaging Software: workbench.md
+      - Coding Standards: coding-practices.md
+      - Beginner's Guide: github-quick-guide.md
+      - Common Git Commands: git-commands.md
+      - GitHub Tips and Tricks: github-tips.md
   - Specialized Tools:
       - GUI Training: automation_training_interface.md
       - CLI Training: training-nnunet.md
