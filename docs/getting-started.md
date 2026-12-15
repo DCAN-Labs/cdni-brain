@@ -72,17 +72,17 @@ Convert raw data to the community standard format.
 - [BIDS Standard](bids.md) — BIDS specification, validation
 - [DICOM to NIfTI](dcm2bids.md#dcm2niix) — dcm2niix conversion
 - [dcm2bids](dcm2bids.md#dcm2bids) — usage and config files
-- [cdniproc](cdniproc.md) — automating DICOM to BIDS conversion
-
-**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, inspect a JSON sidecar, recognize common errors.
-
-### Module 7: BIDS Validation
-
-Ensure your dataset conforms to the BIDS specification.
-
 - [BIDS Validation](bids.md) — `cubids-validate`, `cubids-group`, fixing errors, config parameters
 
-**Goals:** Validate a BIDS dataset, interpret and fix errors, group acquisitions with cuBIDS.
+**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, inspect a JSON sidecar, validate a BIDS dataset, interpret and fix errors.
+
+### Module 7: cdniproc
+
+Automate DICOM to BIDS conversion using CDNI's in-house tool.
+
+- [cdniproc](cdniproc.md) — automating DICOM to BIDS conversion
+
+**Goals:** Run cdniproc on a dataset, review outputs.
 
 ### Module 8: Data Visualization
 
