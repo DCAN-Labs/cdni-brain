@@ -41,22 +41,6 @@ nav:
       - Getting Connected: connect.md
       - Bashrc: bashrc.md
       - Common Problems: roadblocks.md
-  - MSI Resources:
-      - High-Performance Computing: hpc.md
-      - Data Storage:
-          - Tier 1: storage.md
-          - Directory Structure: directory-structure.md
-          - S3 (Tier 2): s3.md
-          - Buckets: buckets.md
-          - s5cmd: s5cmd.md
-      - Modules: modules.md
-      - SLURM Scheduler:
-          - Nodes and Partitions: partitions.md
-          - Slurm Commands: slurm.md
-          - Slurm Jobs: slurm-params.md
-          - Bash Scripting: bash_scripting.md
-          - Cronjobs: scron.md
-          - Resource Optimization: optimizing.md
   - Intro to Neuroimaging Data:
       - Neuroimaging Data Terminology and Basics: data_terms.md
       - The MRI Data Journey: data_journey.md
@@ -103,6 +87,22 @@ nav:
       - Data Transfer: transfer.md
       - Globus: globus.md
       - Naxos: naxos.md
+  - MSI Resources:
+      - High-Performance Computing: hpc.md
+      - Data Storage:
+          - Tier 1: storage.md
+          - Directory Structure: directory-structure.md
+          - S3 (Tier 2): s3.md
+          - Buckets: buckets.md
+          - s5cmd: s5cmd.md
+      - Modules: modules.md
+      - SLURM Scheduler:
+          - Nodes and Partitions: partitions.md
+          - Slurm Commands: slurm.md
+          - Slurm Jobs: slurm-params.md
+          - Bash Scripting: bash_scripting.md
+          - Cronjobs: scron.md
+          - Resource Optimization: optimizing.md
   - Development Tools:
       - VS Code: vscode.md
       - Miniconda Environments: miniconda.md
