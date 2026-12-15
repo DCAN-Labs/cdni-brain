@@ -1,6 +1,21 @@
-# BIDS Validation
+# BIDS 
 
+We encourage all CDNI users to implement BIDS standard in their neuroimaging data. Read more about the BIDS standard [here](https://bids.neuroimaging.io/getting_started/index.html). 
 
+## BIDS Validation 
+
+Use this [BIDS Validator](https://bids-standard.github.io/bids-validator/) to quickly check a dataset. 
+
+## Common reasons why BIDS validation fails
+
+        - `IntendedFor` sidecar JSON fields missing
+
+        - BIDS flags out of order in the file names
+
+        - Missing parameters in sidecar jsons
+
+        - Subject session directories have a different naming scheme than the files
+        
 ## CuBIDS (Curation of BIDS)
 
 [CuBIDS](https://cubids.readthedocs.io/) is "a workflow and software package designed to facilitate reproducible curation of neuroimaging [BIDS](https://bids-specification.readthedocs.io/) datasets." 
@@ -50,35 +65,5 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
     - Note: `/output/path/with-prefix-at-the-end` can be any path that already exists that you want CuBIDS to output it’s findings to. You need to make sure this directory exists prior to running CuBIDS. You can also specify any prefix you want to identify that specific run of `cubids-validate` or `cubids-group`. Ex: `2022-10-04` (CuBIDS automatically adds a separating character.
 
     - For more information on CuBIDs and running it, see the documentation [here](https://cubids.readthedocs.io/en/latest/index.html).
-
-## Additional BIDS Validation 
-
-1. Process a subject with the chosen pipeline to see if it fails right away. 
-
-    - This will tell you if there are any “flaws” in your data that would cause the specific pipeline you are trying to run to fail. Examples:
-
-        - A field is missing in your sidecar JSONs
-
-        - The pipeline you are running requires something specific
-
-2. Use bash or python commands to modify the data if it ends up not being BIDS compatible and/or the pipeline you are running is unable to run successfully.
-
-    - Examples: `rename`, `cp`, `mv`
-
-        - For how to use, `insert_command --help` or `man insert_command` 
-
-    - CuBIDS output and pipeline `.err` / `.out` files can help identify data issues that need to be corrected. A dataset may pass general BIDS validation but still fail a specific pipeline if that pipeline has additional input requirements.
-
-    - Common errors: 
-
-        - `IntendedFor` sidecar JSON fields missing
-
-        - BIDS flags out of order in the file names
-
-        - Missing parameters in sidecar jsons
-
-        - Subject session directories have a different naming scheme than the files
-        
-    - For more information on the BIDS specification, see this [link](https://github.com/PennLINC/CuBIDS)
 
 For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
