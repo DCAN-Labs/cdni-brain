@@ -23,6 +23,7 @@ Get onto MSI and understand how it's organized.
 Navigate and manage files from the terminal.
 
 - [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch, S3)
+- [Miniconda Environments](miniconda.md) — activating and managing conda environments
 - [MSI Tips & Tricks](roadblocks.md) — common command-line patterns used in CDNI
 
 **Goals:** Explore your home directory, understand shared project/group structure, create/read/edit/delete files.
@@ -44,7 +45,6 @@ Submit and manage jobs on the cluster.
 - [Slurm Commands](slurm.md) — `sbatch`, `srun`, `squeue`, `scancel`, `scontrol`
 - [Slurm Jobs](slurm-params.md) — job parameters, resource requests
 - [Nodes and Partitions](partitions.md) — choosing the right partition
-- [Miniconda Environments](miniconda.md) — activating and managing conda environments
 
 **Goals:** Submit a batch job, activate a conda environment, grab an interactive session, understand partitions.
 
