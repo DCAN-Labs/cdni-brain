@@ -134,8 +134,9 @@ These are some helpful variables/alias' to add to your `.bashrc`. Read more abou
 - `get_access="/projects/standard/faird/shared/code/internal/utilities/MSI-utilities/s3_get_x500/get_x500.sh"`
 - `wb='wb_command'`
 - `scue='squeue -al --me'`
-
-You can also have modules automatically loaded, although MSI recommends not to have too many (more than ~5) loaded by default as it might cause conflicts with other scripts/environments/etc. The modules you load by default will depend on the type of work you do. You can read more about some commonly helpful modules on [the module page](modules.md).
+- 
+### Modules
+You can have modules automatically loaded by editing your bashrc (e.g. module load matlab), although MSI recommends not to have too many (more than ~5) loaded by default as it might cause conflicts with other scripts/environments/etc. The modules you load by default will depend on the type of work you do. You can read more about commonly used modules on [the module page](modules.md).
 
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
