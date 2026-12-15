@@ -43,4 +43,5 @@ For current MSI guidance on Tier 2 storage and S3 access methods, see the [MSI F
 `s3cmd put path/to/file s3://path/to/where/you/want/file/` - place a single file into bucket
 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

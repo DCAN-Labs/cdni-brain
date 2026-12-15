@@ -66,4 +66,5 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
 
     - For more information on CuBIDs and running it, see the documentation [here](https://cubids.readthedocs.io/en/latest/index.html).
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -63,4 +63,5 @@ For current job-count limits and partition restrictions, see the [MSI Shared Par
 
 If jobs remain pending, check the reason shown in `squeue` before changing their configuration. Common causes include unavailable resources, requests exceeding partition limits, user or group limits, fairshare, or MSI maintenance.
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -68,4 +68,5 @@ If you like to use basecamp to track your tasks, here is a recommendated workflo
 
 3. If you add more datasets to the s3, please make sure to update the [tracking sheet.](https://docs.google.com/spreadsheets/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit#gid=0)
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

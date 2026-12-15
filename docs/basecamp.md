@@ -69,4 +69,5 @@ If you do not have a personal board, you can create one for yourself following t
 - Notes for your 1:1 Check-ins
 - Personal tracking documents
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

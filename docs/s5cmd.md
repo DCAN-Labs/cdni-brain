@@ -39,4 +39,5 @@ export AWS_SECRET_ACCESS_KEY=$(s3info | grep Secret | awk '{ print $NF }' )
 export AWS_ACCESS_KEY_ID=$(s3info | grep Access | awk '{ print $NF }' )
 ```
 
-For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

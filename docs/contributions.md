@@ -25,4 +25,5 @@ Community MRI Collection and Utilities." Developmental Cognitive Neuroscience 32
 
 Oscar Esteban, Christopher J. Markiewicz, Ross W. Blair, Craig A. Moodie, A. Ilkay Isik, Asier Erramuzpe, James D. Kent, et al. 2019. "fMRIPrep: a robust preprocessing pipeline for functional MRI." Nature Methods 16: 111-116.
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

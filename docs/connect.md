@@ -46,4 +46,5 @@ MSI supports connecting to compute resources through Visual Studio Code using SS
 
 For CDNI-specific VS Code configuration and workflows, see our [VS Code page](vscode.md).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

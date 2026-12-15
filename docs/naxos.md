@@ -34,4 +34,5 @@ To transfer the data to MSI, you can run this command:
 
 For general MSI guidance on transferring files into Tier 1 storage, including home and project space, see [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html).
 
-For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

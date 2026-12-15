@@ -109,4 +109,5 @@ For Open OnDemand sessions, use MSI's [Open OnDemand Support](https://userdocs.m
 
 After submitting a large workflow, check that jobs are not immediately failing because of permissions, job configuration, or data issues.
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -245,4 +245,5 @@ If chromium fails to launch with a profile lock error (or fails to launch with n
 * Run this command to remove the lock files: `rm -rf ~/.config/chromium/Singleton*` 
 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

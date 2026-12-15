@@ -51,4 +51,5 @@ This policy aims to create a robust framework for PHI management at CMRR, ensuri
 For further details regarding the terms and conditions of accessing and utilizing research data, including the NIMH Data Archive Data Use Certification, visit [this pdf document](https://nda.nih.gov/ndapublicweb/Documents/NDA+Data+Access+Request+DUC+FINAL.pdf).  While not directly addressing PHI, these stringent rules underscore the importance of responsible data use, confidentiality, and privacy, which align with the principles upheld in safeguarding Protected Health Information (PHI).
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

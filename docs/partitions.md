@@ -59,4 +59,5 @@ Adjust `--ntasks-per-node`, `--mem`, and `-t` to match your needs. Use the `inte
 
 For full guidance on interactive compute, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

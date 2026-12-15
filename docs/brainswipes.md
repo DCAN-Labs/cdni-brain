@@ -21,4 +21,5 @@ We also have weekly office hours, hosted on Zoom and in person at MIDB, where pe
 
 For information regarding BrainSwipes development/maintenance please visit the [BrainSwipes readthedocs](https://brainswipes.readthedocs.io/).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

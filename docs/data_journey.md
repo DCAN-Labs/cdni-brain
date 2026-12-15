@@ -11,4 +11,5 @@ MRI data needs to be processed for a variety of reasons. First of all, the data 
 
 This is only a brief overview of the general steps of MRI data processing. We have dedicated pages to almost each of these steps to explain in further detail how to do each step, including a [processing workflow section](processing-sop.md#processing-workflow) to explain how to process data on MSI.
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

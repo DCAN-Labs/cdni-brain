@@ -68,4 +68,5 @@ Below is an example BIDS directory structure for a participant in the ABCD study
          |--sub-SUBID_ses-SESID_task-(MID|nback|rest|SST)_run-0#_bold.nii.gz
 ```
 
-For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

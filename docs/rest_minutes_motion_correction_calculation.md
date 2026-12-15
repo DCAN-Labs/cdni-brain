@@ -11,4 +11,5 @@ This command lists motion.mat files and directs the output to motion.conc. Adjus
 Next, prepare input files by generating a conc file listing motion.mat files. Execute the script in MATLAB, inputting the conc file when prompted. Upon completion, the script outputs total minutes of rest pre- and post-motion correction. Compare these results to assess data quality.
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

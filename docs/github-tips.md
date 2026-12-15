@@ -83,4 +83,5 @@ In order to set this, type either of the following:
 Note: A lot of people feel very passionate about always rebasing online, because intertwined commits are confusing.
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

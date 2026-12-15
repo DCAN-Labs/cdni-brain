@@ -92,4 +92,5 @@ To release multiple pending jobs for an account:
 
 ` for job in $(squeue -u <x500> -A <group> --state=PD --Format=JobID --noheader); do scontrol release $job; done `
 
-For questions, suggestions, or to note any errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

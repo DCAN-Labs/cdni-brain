@@ -94,4 +94,5 @@ The code can be found on MSI at `/projects/standard/faird/shared/code/internal/a
 
 One of the biggest differences in how the python version is run is that it assumes you've already made the dconn from the subjects' dtseries. This version also doesn't do any motion censoring, so if that is needed for your data, you need to scrub the dconn yourself. 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

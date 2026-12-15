@@ -6,4 +6,5 @@ Before processing infant data, the structural input data needs to be checked to 
 
 ![Structural Infant QC](img/structural_infant-qc.jpeg)
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

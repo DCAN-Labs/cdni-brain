@@ -44,4 +44,5 @@ echo $all_x500s
 
 For most CDNI workflows, `set_s3policy` should be sufficient. More advanced permissions can be configured through S3 bucket policies. Before manually modifying a Tier 2 bucket policy, review MSI's current bucket-access workflow in [Reducing Tier 1 Footprint at MSI](https://userdocs.msi.umn.edu/storage/archiving_data.html).
 
-For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

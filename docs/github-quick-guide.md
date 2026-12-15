@@ -52,4 +52,5 @@ git checkout -b <branch-name>     # create and switch to a new branch
 
 For more GitHub workflows used in the lab, see [Tips and Tricks](github-tips.md).
 
-For questions, suggestions, or to note any errors, post an issue on our [GitHub](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

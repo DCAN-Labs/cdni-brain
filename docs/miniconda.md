@@ -44,4 +44,5 @@ The shared base environment may include commonly used Python packages, but its c
 
 Before relying on a package being present, activate the environment and check the installed packages directly. If a workflow requires stable or reproducible package versions, use a dedicated Conda environment rather than depending on the shared base environment.
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/kweldon1/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
