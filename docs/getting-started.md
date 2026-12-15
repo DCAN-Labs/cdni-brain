@@ -16,17 +16,17 @@ Get onto MSI and understand how it's organized.
 - [Setting Your Bashrc](bashrc.md) — configure your `.bashrc` for CDNI workflows (umask, s3policy_bin path, file permissions)
 - [Modules](modules.md) — loading and managing software modules on MSI
 
-**Goals:** Enable Duo, connect via VPN, log in to MSI, explore the directory structure, set your `.bashrc`, load a module.
+**Goals:** Enable Duo, connect via VPN, log in to MSI, set your `.bashrc`, load a module.
 
 ### Module 2: Command Line Basics
 
-Navigate and manage files from the terminal.
+Navigate and manage files from the terminal. New to the command line? Start with [Andy's Brain Book Unix Tutorial](https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html).
 
 - [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch, S3)
 - [Miniconda Environments](miniconda.md) — activating and managing conda environments
 - [MSI Tips & Tricks](roadblocks.md) — common command-line patterns used in CDNI
 
-**Goals:** Explore your home directory, understand shared project/group structure, create/read/edit/delete files.
+**Goals:** Explore your home directory, explore the directory structure, understand shared project/group structure, create/read/edit/delete files.
 
 ### Module 3: S3 (Tier 2 Storage)
 
