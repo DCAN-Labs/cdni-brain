@@ -11,8 +11,6 @@ MSI provides several storage options that serve different purposes:
 
 For details and recommended uses for each storage type, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html).
 
-For CDNI-specific Tier 2 and S3 workflows, see our [S3 documentation](s3.md).
-
 !!! warning "ABCD/ABCC Data — Do Not Store on Tier 1"
     Outputs using ABCD/ABCC data **cannot be stored on Tier 1**. These spaces are not under the UMN ABCD designated user credentials (DUC), which is required to access ABCD data. All ABCD outputs must either be stored on the `cdni-nih-bdc` share, or processed in `tmp` space and synced to S3.
     
@@ -30,20 +28,23 @@ Query Tier 1 quota usage for a group with:
 groupquota -g <groupname>
 ```
 
-Query Global Scratch quota usage for a group with:
-
-```bash
-groupquota -r -g <groupname>
-```
 Query your Tier 2 user storage quota for a group with:
 
 ```bash
 s3info
 ```
 
+Query Global Scratch quota usage for a group with:
+
+```bash
+groupquota -r -g <groupname>
+```
+
 ## Shared Data
 
-CDNI data are often used by multiple researchers and analysts. Please [document data locations](https://docs.google.com/spreadsheets/u/0/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit) to prevent 'double dipping' on storage space, especially when your work requires more than 1TB of space. 
+CDNI data are often used by multiple researchers and analysts. 
+
+Please check [document data locations](https://docs.google.com/spreadsheets/u/0/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit) to see if the data you are interested in is already in a bucket that you can request access to! 
 
 For Tier 1 use, submit a storage [request form](https://docs.google.com/forms/d/e/1FAIpQLSd1QI_Hmi3khwITVctnaDJYY2M1NegsAWYPR6AXoodUCrrpZw/viewform?usp=sf_link) about what kinds of data you will be putting onto Tier 1 storage and why Tier 1 is needed, specifically.
 
