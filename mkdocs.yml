@@ -39,8 +39,9 @@ nav:
       - Workshop Guide: getting-started.md
   - Getting Started:
       - Getting Connected: connect.md
+      - Directory Structure: directory-structure.md
       - Bashrc: bashrc.md
-      - Data Storage & Tracking Policy: storage.md
+      - Data Storage & Tracking: storage.md
       - Common Problems: roadblocks.md
   - MSI Resources:
       - High-Performance Computing: hpc.md
