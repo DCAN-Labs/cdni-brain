@@ -31,7 +31,9 @@ Navigate and manage files from the terminal.
 
 Work with MSI's object storage system.
 
-- [S3 Storage](s3.md) — buckets, credentials, uploading, granting access, s3cmd basics
+- [S3 Basics](s3.md) — what S3 is, credentials, key prefix logic
+- [Buckets](buckets.md) — creating buckets, granting access with `set_s3policy`
+- [s3cmd Commands](transfer.md#syncing-data-to-and-from-s3-buckets) — sync, get, put
 
 **Goals:** Find your S3 credentials, create a bucket, upload a file, grant access to a collaborator, sync data between Tier 1 and S3.
 
