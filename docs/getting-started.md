@@ -13,7 +13,6 @@ This guide follows the CDNI MRI Data Handling and Preprocessing Workshop curricu
 Get onto MSI and understand how it's organized.
 
 - [MSI Login and Access](connect.md) — VPN, Duo, logging in
-- [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch, S3)
 - [Setting Your Bashrc](bashrc.md) — configure your `.bashrc` for CDNI workflows (umask, s3policy_bin path, file permissions)
 - [Modules](modules.md) — loading and managing software modules on MSI
 
@@ -23,6 +22,7 @@ Get onto MSI and understand how it's organized.
 
 Navigate and manage files from the terminal.
 
+- [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch, S3)
 - [MSI Tips & Tricks](roadblocks.md) — common command-line patterns used in CDNI
 
 **Goals:** Explore your home directory, understand shared project/group structure, create/read/edit/delete files.
