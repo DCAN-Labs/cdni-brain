@@ -45,4 +45,18 @@ For full definitions of each partition resource column (cores per node, memory, 
 
 For CDNI-specific guidance on choosing resource values, see [Resource Optimization](slurm-params.md#resource-optimization).
 
+## Interactive Sessions
+
+Interactive sessions allow you to work directly on a compute node in real time. This is useful for testing commands, debugging scripts, or running short tasks that need more resources than the login node allows.
+
+Use `srun` to request an interactive session:
+
+```bash
+srun -N 1 --ntasks-per-node=4 --mem=16gb -t 2:00:00 -p interactive --pty bash
+```
+
+Adjust `--ntasks-per-node`, `--mem`, and `-t` to match your needs. Use the `interactive` partition for short sessions; for longer or heavier work, choose an appropriate partition from the [MSI Shared Partitions documentation](https://userdocs.msi.umn.edu/compute/shared_partitions.html).
+
+For full guidance on interactive compute, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
+
 For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).

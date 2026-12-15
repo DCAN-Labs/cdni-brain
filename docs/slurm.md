@@ -9,7 +9,7 @@ Also see:
 - [Slurm official site](https://slurm.schedmd.com/documentation.html)
 - [Slurm commands cheat sheet](https://slurm.schedmd.com/pdfs/summary.pdf)
 
-For interactive sessions using `srun`, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
+For interactive sessions using `srun`, see [Interactive Sessions](partitions.md#interactive-sessions).
 
 For information about login nodes versus compute nodes, see our [Nodes and Partitions page](partitions.md).
 

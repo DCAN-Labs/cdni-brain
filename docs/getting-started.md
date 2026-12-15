@@ -22,7 +22,8 @@ Get onto MSI and understand how it's organized.
 
 Navigate and manage files from the terminal. New to the command line? Start with [Andy's Brain Book Unix Tutorial](https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html).
 
-- [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch, S3)
+- [Tier 1 Project Space](storage.md) — access, quotas, best practices
+- [Directory Structure](directory-structure.md) — how MSI storage is organized (home, project, scratch)
 - [Miniconda Environments](miniconda.md) — activating and managing conda environments
 - [MSI Tips & Tricks](roadblocks.md) — common command-line patterns used in CDNI
 
@@ -32,20 +33,20 @@ Navigate and manage files from the terminal. New to the command line? Start with
 
 Work with MSI's object storage system.
 
-- [S3 Basics](s3.md) — what S3 is, credentials, key prefix logic
-- [Buckets](buckets.md) — creating buckets, granting access with `set_s3policy`
-- [s3cmd Commands](transfer.md#syncing-data-to-and-from-s3-buckets) — sync, get, put
+- [S3 Basics](s3.md) — navigating and interacting with S3, reset S3 credentials
+- [Buckets](buckets.md) — quotas, creating buckets, S3 policies, access
+- [s3cmd Commands](transfer.md#syncing-data-to-and-from-s3-buckets) — common commands and usage
 
-**Goals:** Find your S3 credentials, create a bucket, upload a file, grant access to a collaborator, sync data between Tier 1 and S3.
+**Goals:** Find your S3 credentials, create a bucket, upload a file, grant access to a collaborator.
 
 ### Module 4: SLURM and Computing Environments
 
 Submit and manage jobs on the cluster.
 
-- [Slurm Commands](slurm.md) — `sbatch`, `srun`, `squeue`, `scancel`, `scontrol`
-- [Slurm Jobs](slurm-params.md) — job parameters, resource requests
-- [Nodes and Partitions](partitions.md) — choosing the right partition
+- [Nodes and Partitions](partitions.md) — choosing the right partition, interactive sessions (`srun`)
 - [Resource Optimization](optimizing.md) — fairshare, rightsizing jobs
+- [Slurm Commands](slurm.md) — `sbatch`, `squeue`, `scancel`, `scontrol`
+- [Slurm Jobs](slurm-params.md) — job parameters, resource requests
 
 **Goals:** Submit a batch job, grab an interactive session, understand partitions, check fairshare.
 
