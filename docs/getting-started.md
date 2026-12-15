@@ -58,8 +58,10 @@ Submit and manage jobs on the cluster.
 
 Move data from the scanner to MSI.
 
-- [Data Uploads & Transfer](transfer.md) — `scp`, Globus, S3 sync; transferring from NAXOS/Concierge
-- [Datatypes](datatypes.md) — understanding the MRI data journey (DICOM → NIfTI → BIDS → derivatives)
+- [The MRI Data Journey](data_journey.md) — an overview of the MRI data journey (DICOM → NIfTI → BIDS)
+- [Neuroimaging Data Terminology and Basics](data_terms.md)
+- [CMRR Servers](naxos.md) — CMRR VPN, navigating CMRR servers, finding scan data on NAXOS
+- [Data Transfer](transfer.md) — transferring data to Tier 1 and S3
 
 **Goals:** Transfer DICOM data from NAXOS to Tier 1 and S3, visualize a DICOM file, read DICOM header info.
 
