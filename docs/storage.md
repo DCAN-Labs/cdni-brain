@@ -1,13 +1,24 @@
 
 # Data Storage and Tracking
 
-## Best Practices
+## Data Storage Options
 
-MSI provides multiple storage locations for different stages of research workflows, including home directories, project space, Global Scratch, and Tier 2 storage. Because available space and policies can change, use MSI's current storage documentation when deciding where data should live.
+MSI provides several storage options that serve different purposes:
 
-See the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html) for current storage types, allocations, retention policies, and recommended use cases.
+- **Tier 1** is intended for active research data that needs high-performance filesystem access.
+- **Tier 2** is intended for large-scale shared storage, inactive data, and S3-compatible workflows.
+- **Global Scratch** is intended for temporary job data, staging, and intermediate outputs.
 
-When planning a CDNI processing workflow, it is still useful to estimate the total storage impact of your inputs and outputs before processing a full dataset. You can check the size of an input or output directory with:
+For details and recommended uses for each storage type, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html).
+
+For CDNI-specific Tier 2 and S3 workflows, see our [S3 documentation](s3.md).
+
+!!! warning "ABCD/ABCC Data — Do Not Store on Tier 1"
+    Outputs using ABCD/ABCC data **cannot be stored on Tier 1**. These spaces are not under the UMN ABCD designated user credentials (DUC), which is required to access ABCD data. All ABCD outputs must either be stored on the `cdni-nih-bdc` share, or processed in `tmp` space and synced to S3.
+    
+## Quotas & Data Size
+
+When planning a CDNI processing workflow, it is useful to estimate the total storage impact of your inputs and outputs before processing a full dataset. You can check the size of an input or output directory with:
 
 ```bash
 du -sh --total /input/or/output/path
@@ -30,23 +41,11 @@ Query your Tier 2 user storage quota for a group with:
 s3info
 ```
 
+## Shared Data
 
-CDNI data are often used by multiple researchers and analysts. Please [document data locations](https://docs.google.com/spreadsheets/u/0/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit) to prevent 'double dipping' on storage space, especially when your work requires more than 1TB of space. For Tier 1 use, submit a storage [request form](https://docs.google.com/forms/d/e/1FAIpQLSd1QI_Hmi3khwITVctnaDJYY2M1NegsAWYPR6AXoodUCrrpZw/viewform?usp=sf_link) about what kinds of data you will be putting onto Tier 1 storage and why Tier 1 is needed, specifically.
+CDNI data are often used by multiple researchers and analysts. Please [document data locations](https://docs.google.com/spreadsheets/u/0/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit) to prevent 'double dipping' on storage space, especially when your work requires more than 1TB of space. 
 
-## Data Storage Options
-
-MSI provides several storage options that serve different purposes:
-
-- **Tier 1 project space** is intended for active research data that needs high-performance filesystem access.
-- **Global Scratch** is intended for temporary job data, staging, and intermediate outputs.
-- **Tier 2** is intended for large-scale shared storage, inactive data, and S3-compatible workflows.
-
-For current allocations, paths, quotas, snapshot availability, retention policies, and recommended uses for each storage type, see the [MSI File Storage documentation](https://userdocs.msi.umn.edu/storage/storage.html).
-
-For CDNI-specific Tier 2 and S3 workflows, see our [S3 documentation](s3.md).
-
-!!! warning "ABCD/ABCC Data — Do Not Store on Tier 1"
-    Outputs using ABCD/ABCC data **cannot be stored on Tier 1**. These spaces are not under the UMN ABCD designated user credentials (DUC), which is required to access ABCD data. All ABCD outputs must either be stored on the `cdni-nih-bdc` share, or processed in `tmp` space and synced to S3.
+For Tier 1 use, submit a storage [request form](https://docs.google.com/forms/d/e/1FAIpQLSd1QI_Hmi3khwITVctnaDJYY2M1NegsAWYPR6AXoodUCrrpZw/viewform?usp=sf_link) about what kinds of data you will be putting onto Tier 1 storage and why Tier 1 is needed, specifically.
 
 ## Data Tracking 
 
@@ -55,16 +54,5 @@ For CDNI-specific Tier 2 and S3 workflows, see our [S3 documentation](s3.md).
 * For CDNI data being stored on s3, documentation of the bucket name, dataset description, dataset location, bucket owner, and users who have access to the bucket should be entered in the [Tier 2 tab of our Data Location Google Sheet](https://docs.google.com/spreadsheets/u/0/d/1QpKYJQqhuxoQhErBscAEev9npsd1RgKS8KdCL6FiuEo/edit). It would be helpful to include what pipeline the dataset was processed with and what version in the dataset description.
 
 * For information on backup and versioning procedures, please refer to the [Backup and Versioning PowerPoint Presentation](https://docs.google.com/presentation/d/1UiXIvrsQNqVTgAtFib7Lvk2wOdcRSPTcUfG1zme4fqs/edit#slide=id.g149c53b2342_0_205).
-
-## Transferring Data Between MSI and Local Storage
-
-MSI supports several methods for transferring data between local computers and MSI storage.
-
-For Tier 1, common options include SFTP and Globus. For larger or long-running transfers, Globus is generally preferred because it can manage retries and continue transfers without requiring an active browser session.
-
-For current transfer methods and step-by-step instructions, see [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html).
-
-For Globus-specific setup and sharing guidance, see the [MSI Globus documentation](https://userdocs.msi.umn.edu/storage/globus.html).
-
 
 For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/kweldon1/cdni-brain/issues).
