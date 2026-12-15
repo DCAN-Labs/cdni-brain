@@ -62,6 +62,7 @@ Move data from the scanner to MSI.
 - [Neuroimaging Data Terminology and Basics](data_terms.md)
 - [CMRR Servers](naxos.md) — CMRR VPN, navigating CMRR servers, finding scan data on NAXOS
 - [Data Transfer](transfer.md) — transferring data to Tier 1 and S3
+- [DICOMs: Visualization and Metadata](data_terms.md#dicom) — inspecting DICOM headers, viewing with ITK-SNAP
 
 **Goals:** Transfer DICOM data from NAXOS to Tier 1 and S3, visualize a DICOM file, read DICOM header info.
 
@@ -71,10 +72,11 @@ Convert raw data to the community standard format.
 
 - [BIDS Standard](bids.md) — BIDS specification, validation
 - [DICOM to NIfTI](dcm2bids.md#dcm2niix) — dcm2niix conversion
+- [NIfTIs](data_terms.md#nifti) — visualization, JSON sidecars
 - [dcm2bids](dcm2bids.md#dcm2bids) — usage and config files
-- [BIDS Validation](bids.md) — `cubids-validate`, `cubids-group`, fixing errors, config parameters
+- [BIDS Validation](bids.md) — easy validator, CuBIDS, common errors
 
-**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, inspect a JSON sidecar, validate a BIDS dataset, interpret and fix errors.
+**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, inspect a JSON sidecar, validate a BIDS dataset.
 
 ### Module 7: cdniproc
 
