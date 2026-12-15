@@ -40,7 +40,6 @@ nav:
   - Getting Started:
       - Getting Connected: connect.md
       - Bashrc: bashrc.md
-      - Bashrc Additions: bashrc_additions.md
       - Common Problems: roadblocks.md
   - MSI Resources:
       - High-Performance Computing: hpc.md
