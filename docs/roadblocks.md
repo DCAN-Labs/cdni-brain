@@ -1,10 +1,8 @@
 # MSI Tips and Tricks
 
-This page will detail some tips for working on MSI, common roadblocks encountered on MSI, and how to fix them.
+This page will detail some tips for working on MSI, common roadblocks encountered on MSI, and how to fix them. 
 
-If you are experiencing errors/issues with general usage or Slurm, contact the MSI help desk (help@msi.umn.edu). If you're having issues that aren't detailed here, post a question in the `help-computing` channel on Slack.
-
-For helpful `.bashrc` additions (functions, shortcuts, aliases), see the [.bashrc Additions](bashrc_additions.md) page.
+If you're having issues that aren't detailed here, you can post a question in the `help-computing` channel on Slack or contact the MSI help desk (help@msi.umn.edu). 
 
 ## Disk Quota
 
