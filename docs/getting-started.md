@@ -6,7 +6,7 @@ This guide follows the CDNI MRI Data Handling and Preprocessing Workshop curricu
 
 ---
 
-## Week 1: MSI, Command Line, and Bash Basics
+## MSI, Command Line, and Bash Basics
 
 ### Module 1: Setup and MSI Access
 
@@ -51,9 +51,9 @@ Submit and manage jobs on the cluster.
 
 ---
 
-## Week 2: Transfer, Convert, and Validate MRI Data
+## Transfer, Convert, and Validate MRI Data
 
-### Module 1: Data Transfer and DICOM Handling
+### Module 5: Data Transfer and DICOM Handling
 
 Move data from the scanner to MSI.
 
@@ -62,7 +62,7 @@ Move data from the scanner to MSI.
 
 **Goals:** Transfer DICOM data from NAXOS to Tier 1 and S3, visualize a DICOM file, read DICOM header info.
 
-### Module 2: BIDS Conversion
+### Module 6: BIDS Conversion
 
 Convert raw data to the community standard format.
 
@@ -70,7 +70,7 @@ Convert raw data to the community standard format.
 
 **Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, run a full conversion, recognize common errors.
 
-### Module 3: BIDS Validation
+### Module 7: BIDS Validation
 
 Ensure your dataset conforms to the BIDS specification.
 
@@ -78,7 +78,7 @@ Ensure your dataset conforms to the BIDS specification.
 
 **Goals:** Validate a BIDS dataset, interpret and fix errors, group acquisitions with cuBIDS.
 
-### Module 4: Data Visualization
+### Module 8: Data Visualization
 
 Inspect your converted data.
 
@@ -88,9 +88,9 @@ Inspect your converted data.
 
 ---
 
-## Week 3: Preprocess MRI Data
+## Preprocess MRI Data
 
-### Module 1: Anatomical Data
+### Module 9: Anatomical Data
 
 Surface reconstruction and segmentation.
 
@@ -99,7 +99,7 @@ Surface reconstruction and segmentation.
 
 **Goals:** Submit a `recon-all` job, explore a segmented T1w, recognize common surface reconstruction errors.
 
-### Module 2: Functional Data — NORDIC, IntendedFors, and Organization
+### Module 10: Functional Data — NORDIC, IntendedFors, and Organization
 
 Prepare functional data before running a pipeline.
 
@@ -108,7 +108,7 @@ Prepare functional data before running a pipeline.
 
 **Goals:** Run NORDIC denoising, run IntendedFor scripts, sync data to S3 in the recommended structure.
 
-### Module 3: Preprocessing with fMRIPrep
+### Module 11: Preprocessing with fMRIPrep
 
 Run the main preprocessing pipeline.
 
@@ -126,7 +126,7 @@ Run the main preprocessing pipeline.
 
 **Goals:** Submit an fMRIPrep or NiBabies job, review the output HTML report.
 
-### Module 4: Infant Processing — BIBSnet
+### Module 12: Infant Processing — BIBSnet
 
 Segmentation for infant data.
 
@@ -135,7 +135,7 @@ Segmentation for infant data.
 
 **Goals:** Run a BIBSnet job, identify the correct segmentation file, get a corrected seg back into native space.
 
-### Module 5: XCP-D Post-Processing
+### Module 13: XCP-D Post-Processing
 
 Functional connectivity processing after fMRIPrep.
 
