@@ -18,7 +18,7 @@ Get onto MSI and understand how it's organized.
 
 **Goals:** Enable Duo, connect via VPN, log in to MSI, set your `.bashrc`, load a module.
 
-### Module 2: Command Line Basics
+### Module 2: Tier 1 (Disk) and Command Line Basics
 
 Navigate and manage files from the terminal. New to the command line? Start with [Andy's Brain Book Unix Tutorial](https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html).
 
@@ -39,7 +39,7 @@ Work with MSI's object storage system.
 
 **Goals:** Find your S3 credentials, create a bucket, upload a file, grant access to a collaborator.
 
-### Module 4: SLURM and Computing Environments
+### Module 4: High Performance Computing at UMN
 
 Submit and manage jobs on the cluster.
 
@@ -52,7 +52,7 @@ Submit and manage jobs on the cluster.
 
 ---
 
-## Transfer, Convert, and Validate MRI Data
+## Visualize and Convert DICOMs, Data Transfer
 
 ### Module 5: Data Transfer and DICOM Handling
 
@@ -66,7 +66,7 @@ Move data from the scanner to MSI.
 
 **Goals:** Transfer DICOM data from NAXOS to Tier 1 and S3, visualize a DICOM file, read DICOM header info.
 
-### Module 6: BIDS Conversion
+### Module 6: BIDS Conversion and Validation
 
 Convert raw data to the community standard format.
 
