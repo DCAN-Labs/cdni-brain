@@ -45,8 +45,9 @@ Submit and manage jobs on the cluster.
 - [Slurm Commands](slurm.md) — `sbatch`, `srun`, `squeue`, `scancel`, `scontrol`
 - [Slurm Jobs](slurm-params.md) — job parameters, resource requests
 - [Nodes and Partitions](partitions.md) — choosing the right partition
+- [Resource Optimization](optimizing.md) — fairshare, rightsizing jobs
 
-**Goals:** Submit a batch job, activate a conda environment, grab an interactive session, understand partitions.
+**Goals:** Submit a batch job, grab an interactive session, understand partitions, check fairshare.
 
 ---
 
