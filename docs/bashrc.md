@@ -10,7 +10,7 @@ You will also need to add the path to the s3policy_bin, which you can read more 
 
 Close the file and open a new terminal to apply the changes.
 
-Here is a template for what your `.bashrc` should look like. You can add more as you use MSI more and determine what would be helpful. See [our Tips and Tricks page](roadblocks.md#bashrc-additions) for some potentially helpful `.bashrc` additions.
+Here is a template for what your `.bashrc` should look like. You can add more as you use MSI more and determine what would be helpful. See [.bashrc Additions](bashrc_additions.md) for some potentially helpful additions.
 
 ```bash
 # .bashrc startup script for login shells

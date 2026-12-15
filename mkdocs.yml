@@ -41,6 +41,7 @@ nav:
       - Getting Connected: connect.md
       - Directory Structure: directory-structure.md
       - Bashrc: bashrc.md
+      - Bashrc Additions: bashrc_additions.md
       - Data Storage & Tracking: storage.md
       - Common Problems: roadblocks.md
   - MSI Resources:
