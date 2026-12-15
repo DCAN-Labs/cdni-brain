@@ -92,5 +92,50 @@ To release multiple pending jobs for an account:
 
 ` for job in $(squeue -u <x500> -A <group> --state=PD --Format=JobID --noheader); do scontrol release $job; done `
 
+## Job Submission Tips
+
+1. After submitting jobs, check the first several jobs for immediate failures or unexpected behavior before allowing a large workflow to continue. Review Slurm output/error logs and job status as needed.
+
+2. For large CDNI workflows that approach MSI's current scheduler limits, use the continuous submitter to submit jobs gradually. The CDNI continuous submitter is available at:
+
+    ```text
+    /projects/standard/faird/shared/code/internal/utilities/slurm_pipeline_wrappers/continuous_slurm_array_submitter
+    ```
+
+    Example submitter script:
+
+    ```bash
+    #!/bin/bash -l
+    #SBATCH -J continuous_slurm_submitter
+    #SBATCH --nodes=1
+    #SBATCH --ntasks-per-node=3
+    #SBATCH --cpus-per-task=1
+    #SBATCH --mem=6gb
+    #SBATCH -t 168:00:00
+    #SBATCH --mail-type=ALL
+    #SBATCH --mail-user=<YOURx500>@umn.edu
+    #SBATCH -p max
+    #SBATCH -o continuous_slurm_submitter_%A.out
+    #SBATCH -e continuous_slurm_submitter_%A.err
+    #SBATCH -A ACCOUNT
+
+    source /home/umii/hendr522/SW/miniconda3/etc/profile.d/conda.sh
+
+    python continuous_slurm_submitter.py --partition small,amdsmall --job-name abcd-hcp-pipeline_full --log-dir cont_slurm_submitter_logs --run_folder /path/to/project/folder/abcd-hcp-pipeline_scripts_with_s3_routines_with_ses/run_files.abcd-hcp-pipeline_full/ --n_cpus 8 --time_limit 48:00:00 --total_memory 20 --tmp_storage 100 --array-size 1000 --submission-interval 300 --account-name feczk001
+    ```
+
+3. Use the MSI account associated with the project or data being processed. See the [fairshare and priority section](optimizing.md#fairshare) for CDNI-specific context.
+
+4. If a command or script writes output to a project owned by a different MSI group than your current group context, use `sg` to run the command under the correct group:
+
+    ```bash
+    sg faird -c "singularity run <...>"
+    sg faird -c "sbatch sbatchscript.sh"
+    ```
+
+    More info: https://linux.die.net/man/1/sg
+
+5. After starting a large submission, verify that jobs are not failing immediately. Common causes include permission problems, incorrect job configuration, invalid paths, and data issues. If jobs remain pending, check the reason reported by `squeue`.
+
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
