@@ -47,6 +47,7 @@ Submit and manage jobs on the cluster.
 - [Resource Optimization](optimizing.md) — fairshare, rightsizing jobs
 - [Slurm Commands](slurm.md) — `sbatch`, `squeue`, `scancel`, `scontrol`
 - [Slurm Jobs](slurm-params.md) — job parameters, resource requests
+- [Bash Scripting](bash_scripting.md)
 
 **Goals:** Submit a batch job, grab an interactive session, understand partitions, check fairshare.
 

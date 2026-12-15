@@ -39,20 +39,22 @@ nav:
       - Workshop Guide: getting-started.md
   - Getting Started:
       - Getting Connected: connect.md
-      - Directory Structure: directory-structure.md
       - Bashrc: bashrc.md
       - Bashrc Additions: bashrc_additions.md
-      - Data Storage & Tracking: storage.md
       - Common Problems: roadblocks.md
   - MSI Resources:
       - High-Performance Computing: hpc.md
-      - S3 Storage: s3.md
-      - Buckets: buckets.md
-      - s5cmd: s5cmd.md
+      - Data Storage:
+          - Tier 1: storage.md
+          - Directory Structure: directory-structure.md
+          - S3 (Tier 2): s3.md
+          - Buckets: buckets.md
+          - s5cmd: s5cmd.md
       - Nodes and Partitions: partitions.md
       - Modules: modules.md
       - Slurm Commands: slurm.md
       - Slurm Jobs: slurm-params.md
+      - Bash Scripting: bash_scripting.md
       - Cronjobs: scron.md
       - Resource Optimization: optimizing.md
   - Intro to Neuroimaging Data:
