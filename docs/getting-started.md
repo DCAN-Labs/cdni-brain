@@ -69,9 +69,12 @@ Move data from the scanner to MSI.
 
 Convert raw data to the community standard format.
 
-- [DICOM to BIDS Conversion](dcm2bids.md) — `dcm2niix`, JSON sidecars, `dcm2bids` config files, running `dcm2bids3`
+- [BIDS Standard](bids.md) — BIDS specification, validation
+- [DICOM to NIfTI](dcm2bids.md#dcm2niix) — dcm2niix conversion
+- [dcm2bids](dcm2bids.md#dcm2bids) — usage and config files
+- [cdniproc](cdniproc.md) — automating DICOM to BIDS conversion
 
-**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, run a full conversion, recognize common errors.
+**Goals:** Convert a DICOM to NIfTI, create a `dcm2bids` config file, inspect a JSON sidecar, recognize common errors.
 
 ### Module 7: BIDS Validation
 

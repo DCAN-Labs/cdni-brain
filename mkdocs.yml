@@ -70,6 +70,7 @@ nav:
       - The MRI Data Journey: data_journey.md
       - DICOM to BIDS Conversion: dcm2bids.md
       - BIDS Validation: bids.md
+      - cdniproc: cdniproc.md
   - Preprocessing:
       - NORDIC Denoising: nordic.md
       - Infant Preprocessing QA: infant-preproc.md
