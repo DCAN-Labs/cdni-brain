@@ -86,13 +86,17 @@ Automate DICOM to BIDS conversion using CDNI's in-house tool.
 
 **Goals:** Run cdniproc on a dataset, review outputs.
 
-### Module 8: Data Visualization
+### Module 8: Pipelines (Which Do I Use?)
 
-Inspect your converted data.
+Choose the right pipeline for your data.
 
-- [Neuroimaging Software](workbench.md) — Workbench, FSLeyes, AFNI
+- [Adult](pipelines.md#1-fmriprep) — fMRIPrep for children (≥4 yr) and adults
+- [Infant](pipelines.md#2-infant-fmriprep-aka-nibabies) — NiBabies and DCAN Infant for infants (0–2 yr)
+- [Non-Human Primate](pipelines.md#5-nhp-105t-abcd-bids-synth) — NHP 10.5T ABCD BIDS Synth
+- [Task vs Rest](pipelines.md#8-task-pipeline) — task pipeline vs resting-state processing
+- 3T vs 7T+
 
-**Goals:** Visualize BIDS-converted data, recognize common artifacts, explore file headers.
+**Goals:** Identify the correct pipeline for a given dataset, understand key differences between pipelines.
 
 ---
 
