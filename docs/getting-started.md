@@ -102,58 +102,36 @@ Choose the right pipeline for your data.
 
 ## Preprocess MRI Data
 
-### Module 9: Anatomical Data
+### Module 9: Preprocessing
 
-Surface reconstruction and segmentation.
+Prepare your data and run the main preprocessing pipeline.
 
-- [Processing Pipelines](pipelines.md) — overview of all pipelines and when to use each
-- [Neuroimaging Software](workbench.md) — exploring segmented T1w with Workbench and Freeview
-
-**Goals:** Submit a `recon-all` job, explore a segmented T1w, recognize common surface reconstruction errors.
-
-### Module 10: Functional Data — NORDIC, IntendedFors, and Organization
-
-Prepare functional data before running a pipeline.
-
-- [NORDIC Denoising](nordic.md) — running NORDIC on the command line and via `sbatch`
 - [MRI De-Identification](deidentification.md) — defacing and PHI removal
-
-**Goals:** Run NORDIC denoising, run IntendedFor scripts, sync data to S3 in the recommended structure.
-
-### Module 11: Preprocessing with fMRIPrep
-
-Run the main preprocessing pipeline.
-
-- [Processing Pipelines](pipelines.md) — fMRIPrep, NiBabies, XCP-D flags and resource recommendations
+- [NORDIC Denoising](nordic.md) — running NORDIC on the command line and via `sbatch`
 - [Best Practices](processing-sop.md) — CDNI processing SOPs
 - [S3 Pipeline Wrappers](wrappers.md) — running pipelines against S3-stored data
+- [fMRIPrep](pipelines.md#1-fmriprep) — best practices and flags
 
-**Pipeline selection:**
+**Goals:** Deidentify a dataset, run NORDIC denoising, submit an fMRIPrep or NiBabies job, review the output HTML report.
 
-| Population | Preprocessing | Post-processing |
-|---|---|---|
-| Infants (0–2 yr) | NiBabies (infant-fMRIPrep) | XCP-D |
-| Children (≥4 yr) and adults | fMRIPrep | XCP-D |
-| Legacy data | ABCD-BIDS | XCP-D |
+### Module 10: Post-processing and Analysis
 
-**Goals:** Submit an fMRIPrep or NiBabies job, review the output HTML report.
+Run post-processing and begin analysis.
 
-### Module 12: Infant Processing — BIBSnet
+- [XCP-D](pipelines.md#4-xcp-d) — post-processing, denoising, functional connectivity
+- [Template Matching](template-matching.md) — assigning network labels to parcels
+- [Precision Mapping](precision.md) — precision confidence mapping
 
-Segmentation for infant data.
+**Goals:** Run XCP-D on fMRIPrep outputs, review the executive summary, run template matching.
+
+### Module 11: Infant Processing
+
+Segmentation and preprocessing for infant data.
 
 - [Infant Pipeline](infant-doc.md) — BIBSnet, infant-fMRIPrep, corrected segmentation workflow
 - [Testing BIBSnet](bibsnet-testing.md)
 
 **Goals:** Run a BIBSnet job, identify the correct segmentation file, get a corrected seg back into native space.
-
-### Module 13: XCP-D Post-Processing
-
-Functional connectivity processing after fMRIPrep.
-
-- [Processing Pipelines](pipelines.md#xcp-d) — XCP-D flags, smoothing warning, reviewing the executive summary
-
-**Goals:** Run XCP-D on fMRIPrep outputs, review the executive summary.
 
 ---
 
