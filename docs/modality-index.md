@@ -1,8 +1,8 @@
 # Which Workflow Do I Follow?
 
-Use this page to find the relevant documentation for your data type. The [Workshop Guide](getting-started.md) covers the full resting state fMRI workflow in detail; this page maps other modalities to the same steps.
+Use this page to find the relevant documentation for your data type. The [Workshop Guide](getting-started.md) covers the full functional connectivity workflow in detail; this page maps other modalities to the same steps.
 
-## Resting State fMRI
+## Functional Connectivity
 
 | Step | Resource |
 |---|---|
@@ -17,7 +17,7 @@ Use this page to find the relevant documentation for your data type. The [Worksh
 
 ## Task fMRI
 
-Task fMRI follows the same pipeline as resting state fMRI with a few additional considerations.
+Task fMRI follows the same pipeline as functional connectivity with a few additional considerations.
 
 | Step | Resource |
 |---|---|
