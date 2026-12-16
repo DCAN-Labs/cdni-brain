@@ -42,7 +42,7 @@ nav:
       - Bashrc: bashrc.md
       - Common Problems: roadblocks.md
   - Intro to Neuroimaging Data:
-      - Neuroimaging Data Terminology and Basics: data_terms.md
+      - Neuroimaging Datatypes: data_terms.md
       - The MRI Data Journey: data_journey.md
       - DICOM to BIDS Conversion: dcm2bids.md
       - BIDS Validation: bids.md

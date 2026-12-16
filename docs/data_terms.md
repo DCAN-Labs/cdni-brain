@@ -1,4 +1,4 @@
-# Neuroimaging Data Terminology and Basics
+# Neuroimaging Datatypes
 
 This page covers the core file formats and data structures used in MRI research.
 
@@ -37,36 +37,6 @@ CIFTI (Connectivity Informatics Technology Initiative) is a sort of expanded NIf
 * `.dlabel.nii`/`.plabel.nii` - stores named label maps across vertices/voxels (basically the same as dscalar but with named maps)
 
 You can read more about CIFTI files (and how to work with them in R) in this [ciftiTools paper](https://www.sciencedirect.com/science/article/pii/S1053811922000076) and in the [CIFTI-2 format specification](https://www.nitrc.org/forum/attachment.php?attachid=341&group_id=454&forum_id=1955).
-
-## BIDS
-
-[BIDS](https://bids-specification.readthedocs.io/en/stable/introduction.html) is a standard directory structure and filenaming convention used in MRI research. It stands for Brain Imaging Data Structure. The BIDS standard allows researchers and practitioners to easily navigate and understand the contents of the dataset by providing a consistent organization of the data. When we [convert DICOMs to NIfTIs](dcm2bids.md), we also rename the files to be in the BIDS standard, as this is what most pipelines and tools will expect. When we have converted a subjects raw data to NIfTIs in this format, we will refer to that data as the BIDS data. Processing pipeline outputs are also BIDS valid, although we normally just refer to them as derivatives.
-
-Below is an example BIDS directory structure for a participant in the ABCD study. Your dataset's structure may differ depending on the modalities collected and the naming conventions used during conversion.
-
-```
-|--dataset_description.json
-|--README
-|--CHANGES
-|--participants.tsv
-|--task-(MID|nback|rest|SST)_bold.json
-|--sub-SUBID
-   |--ses-SESID
-      |--anat
-         |--sub-SUBID_ses-SESID(_rec-normalized)_(T1w|T2w).json
-         |--sub-SUBID_ses-SESID(_rec-normalized)_(T1w|T2w).nii.gz
-      |--dwi
-         |--sub-SUBID_ses-SESID_dwi.bval
-         |--sub-SUBID_ses-SESID_dwi.bvec
-         |--sub-SUBID_ses-SESID_dwi.json
-         |--sub-SUBID_ses-SESID_dwi.nii.gz
-      |--fmap
-         |--sub-SUBID_ses-SESID_(acq-dwi_)dir-(AP|PA)_run-0#_epi.json
-         |--sub-SUBID_ses-SESID_(acq-dwi_)dir-(AP|PA)_run-0#_epi.nii.gz
-      |--func
-         |--sub-SUBID_ses-SESID_task-(MID|nback|rest|SST)_run-0#_bold.json
-         |--sub-SUBID_ses-SESID_task-(MID|nback|rest|SST)_run-0#_bold.nii.gz
-```
 
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
