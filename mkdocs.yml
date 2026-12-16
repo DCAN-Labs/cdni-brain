@@ -7,6 +7,8 @@ theme:
     - navigation.expand
     - toc.follow
     - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
     - header.autohide
     - content.code.annotate
     - navigation.top
