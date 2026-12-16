@@ -91,10 +91,10 @@ Automate DICOM to BIDS conversion using CDNI's in-house tool.
 
 Choose the right pipeline for your data.
 
-- [Adult](pipelines.md#1-fmriprep) — fMRIPrep for children (≥4 yr) and adults
-- [Infant](pipelines.md#2-infant-fmriprep-aka-nibabies) — NiBabies and DCAN Infant for infants (0–2 yr)
-- [Non-Human Primate](pipelines.md#5-nhp-105t-abcd-bids-synth) — NHP 10.5T ABCD BIDS Synth
-- [Task vs Rest](pipelines.md#8-task-pipeline) — task pipeline vs resting-state processing
+- [Adult](fmriprep.md) — fMRIPrep for children (≥4 yr) and adults
+- [Infant](nibabies.md) — NiBabies and DCAN Infant for infants (0–2 yr)
+- [Non-Human Primate](nhp-pipeline.md) — NHP 10.5T ABCD BIDS Synth
+- [Task vs Rest](task-pipeline.md) — task pipeline vs resting-state processing
 - 3T vs 7T+
 
 **Goals:** Identify the correct pipeline for a given dataset, understand key differences between pipelines.
@@ -111,7 +111,7 @@ Prepare your data and run the main preprocessing pipeline.
 - [NORDIC Denoising](nordic.md) — running NORDIC on the command line and via `sbatch`
 - [Best Practices](processing-sop.md) — CDNI processing SOPs
 - [S3 Pipeline Wrappers](wrappers.md) — running pipelines against S3-stored data
-- [fMRIPrep](pipelines.md#1-fmriprep) — best practices and flags
+- [fMRIPrep](fmriprep.md) — best practices and flags
 
 **Goals:** Deidentify a dataset, run NORDIC denoising, submit an fMRIPrep or NiBabies job, review the output HTML report.
 
@@ -119,7 +119,7 @@ Prepare your data and run the main preprocessing pipeline.
 
 Run post-processing and begin analysis.
 
-- [XCP-D](pipelines.md#4-xcp-d) — post-processing, denoising, functional connectivity
+- [XCP-D](xcpd.md) — post-processing, denoising, functional connectivity
 - [Template Matching](template-matching.md) — assigning network labels to parcels
 - [Precision Mapping](precision.md) — precision confidence mapping
 
