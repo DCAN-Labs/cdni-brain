@@ -8,9 +8,9 @@ To determine the exact resources needed to run each pipeline, see the [Resource 
 
 | Population | Pipeline | Post-processing |
 |---|---|---|
-| **Infants** | NiBabies (infant-fMRIPrep) | XCP-D |
-| **Children (≥4 yr) and adults** | fMRIPrep | XCP-D |
-| **Legacy data** | ABCD-BIDS (abcd-hcp-pipeline) | XCP-D |
+| **Infants** | [NiBabies](nibabies.md) (infant-fMRIPrep) | [XCP-D](xcpd.md) |
+| **Children (≥4 yr) and adults** | [fMRIPrep](fmriprep.md) | [XCP-D](xcpd.md) |
+| **Legacy data** | [ABCD-BIDS](abcd-bids.md) (abcd-hcp-pipeline) | [XCP-D](xcpd.md) |
 
 Note: the cutoff age for using an adult pipeline depends on the scope of the project.
 
@@ -18,12 +18,12 @@ Note: the cutoff age for using an adult pipeline depends on the scope of the pro
 
 | Pipeline | Time | CPUs | Memory | Tmp |
 |---|---|---|---|---|
-| fMRIPrep | 24 hr | 32 | 240 GB | — |
-| NiBabies (infant-fMRIPrep) | 24 hr | 32 | 240 GB | — |
-| ABCD-BIDS | 48 hr | 8 | 80 GB | 100 GB |
-| XCP-D | 3 hr | 8 | 96 GB | — |
-| NHP 10.5T | 48–96 hr | 8+ | 10 GB/CPU | — |
-| DCAN Infant | 72 hr | 8 | 80 GB | 100 GB |
+| [fMRIPrep](fmriprep.md) | 24 hr | 32 | 240 GB | — |
+| [NiBabies](nibabies.md) (infant-fMRIPrep) | 24 hr | 32 | 240 GB | — |
+| [ABCD-BIDS](abcd-bids.md) | 48 hr | 8 | 80 GB | 100 GB |
+| [XCP-D](xcpd.md) | 3 hr | 8 | 96 GB | — |
+| [NHP 10.5T](nhp-pipeline.md) | 48–96 hr | 8+ | 10 GB/CPU | — |
+| [DCAN Infant](dcan-infant-pipeline.md) | 72 hr | 8 | 80 GB | 100 GB |
 
 !!! note
     NiBabies may need increased resources when JLF segmentation is enabled (`--segmentation-atlases-dir`). NHP walltime should be extended for sessions with more than 1 hour of functional data; max CPUs = 2× the number of functional runs. DCAN Infant consider 20 GB/CPU for functional runs longer than 10 minutes.
