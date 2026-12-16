@@ -2,7 +2,7 @@
  
 This page will explain how to identify the proper band-stop for upper and lower respiration rate settings.
 
-You can find the [recommended cutoff values](https://xcp-d.readthedocs.io/en/latest/workflows.html#id17) for the notch filter on the XCP-D readthedocs. These values are generally sufficient for processing data but you can also perform the analysis explained below to determine a more exact respiratory filter for your specific dataset. 
+You can find the [recommended cutoff values](https://xcp-d.readthedocs.io/en/latest/workflows.html#motion-parameter-filtering-optional) for the notch filter on the XCP-D readthedocs. These values are generally sufficient for processing data but you can also perform the analysis explained below to determine a more exact respiratory filter for your specific dataset. 
 
 Material presented here is derived from the manuscript [Correction of respiratory artifacts in MRI head motion estimates](https://www.sciencedirect.com/science/article/pii/S1053811919309917) and supporting functions made available in this [repo](https://github.com/DCAN-Labs/movement_regressors_power_plots)
 
