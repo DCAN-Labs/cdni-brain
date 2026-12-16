@@ -103,7 +103,7 @@ Choose the right pipeline for your data.
 
 ## Preprocess MRI Data
 
-### Module 9: Preprocessing
+### Module 9: Preprocessing through fMRIPrep
 
 Prepare your data and run the main preprocessing pipeline.
 
