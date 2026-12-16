@@ -37,6 +37,14 @@ nav:
   - Overview:
       - Home: index.md
       - About: about.md
+      - Lab Resources:
+          - Basecamp: basecamp.md
+          - Recorded Presentations: presentations.md
+          - UMN Recommended Courses: courses.md
+          - UMN Computer Installs: installs.md
+          - Zenodo: zenodo.md
+          - PHI Quick Guide: phi-quick-guide.md
+      - Contributors and Papers: contributions.md
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
       - Which Workflow Do I Follow?: modality-index.md
@@ -137,12 +145,3 @@ nav:
       - CLI Training: training-nnunet.md
       - Running Inference: nnunet.md
       - MR Image Translation: mr-image-translation.md
-  - Lab Resources:
-      - Basecamp: basecamp.md
-      - Recorded Presentations: presentations.md
-      - UMN Recommended Courses: courses.md
-      - UMN Computer Installs: installs.md
-      - Zenodo: zenodo.md
-      - PHI Quick Guide: phi-quick-guide.md
-  - Contributions:
-      - Contributors and Papers: contributions.md
