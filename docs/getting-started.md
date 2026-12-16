@@ -131,8 +131,10 @@ Segmentation and preprocessing for infant data.
 
 - [Infant Pipeline](infant-doc.md) — BIBSnet, infant-fMRIPrep, corrected segmentation workflow
 - [Testing BIBSnet](bibsnet-testing.md)
+- [DCAN-Infant Templates & Atlases](dcan-infant-templates.md)
+- [Infant Quality Assessment](infant-qa.md)
 
-**Goals:** Run a BIBSnet job, identify the correct segmentation file, get a corrected seg back into native space.
+**Goals:** Run a BIBSnet job, identify the correct segmentation file, get a corrected seg back into native space, complete infant QA.
 
 ---
 
