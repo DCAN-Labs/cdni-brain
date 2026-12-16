@@ -52,7 +52,7 @@ nav:
       - ANTS: ants.md
       - Infant Preprocessing QA: infant-preproc.md
       - MRI De-Identification: deidentification.md
-      - NHP Preprocessing: preprocessing.md
+      - NHP Preprocessing: nhp.md
       - Respiration Rate Settings: resp-rate.md
   - Processing:
       - Pipelines: pipelines.md
