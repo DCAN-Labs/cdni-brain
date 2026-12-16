@@ -58,14 +58,15 @@ nav:
   - Processing:
       - Pipelines: pipelines.md
       - fMRIPrep: fmriprep.md
-      - NiBabies: nibabies.md
       - ABCD-BIDS: abcd-bids.md
       - XCP-D: xcpd.md
       - NHP 10.5T Pipeline: nhp-pipeline.md
-      - DCAN Infant Pipeline: dcan-infant-pipeline.md
-      - BIBSnet: bibsnet.md
+      - Infant Pipelines:
+          - NiBabies: nibabies.md
+          - DCAN Infant Pipeline: dcan-infant-pipeline.md
+          - BIBSnet: bibsnet.md
+          - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
       - Task Pipeline: task-pipeline.md
-      - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
       - Processing Support:
           - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
           - S3 Pipeline Wrappers: wrappers.md
