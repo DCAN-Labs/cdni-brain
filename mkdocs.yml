@@ -9,7 +9,7 @@ theme:
     - navigation.sections
     - navigation.tabs
     - navigation.tabs.sticky
-    - header.autohide
+
     - content.code.annotate
     - navigation.top
     - search.highlight
