@@ -8,10 +8,9 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 
 | Workflow Step | Resource |
 |---|---|
-| Connect to MSI | [Getting Connected](connect.md) |
-| Data transfer | [Data Transfer](transfer.md), [Naxos/CMRR Servers](naxos.md) |
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
 | Validate BIDS | [BIDS and BIDS Validation](bids.md) |
+| Data transfer | [Data Transfer](transfer.md), [Naxos/CMRR Servers](naxos.md) |
 | Preprocessing | [fMRIPrep](fmriprep.md) (adults/children), [NiBabies](nibabies.md) (infants) |
 | Postprocessing | [XCP-D](xcpd.md) |
 | QC | [BrainSwipes](brainswipes.md), [Processing Status](status.md), [Error Query](error_query.md) |
@@ -22,6 +21,7 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 | Workflow Step | Resource |
 |---|---|
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) — ensure task metadata is correctly captured in sidecar JSONs |
+| Validate BIDS | [BIDS and BIDS Validation](bids.md) |
 | Respiration filtering | [Respiratory Filter Parameters](resp-rate.md) |
 | Preprocessing | [fMRIPrep](fmriprep.md) |
 | Motion QC | [Analyzing Motion Regressors](motion-regressor.md) |
@@ -40,6 +40,8 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 
 | Workflow Step | Resource |
 |---|---|
+| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
+| Validate BIDS | [BIDS and BIDS Validation](bids.md) |
 | Preprocessing QA | [Infant Preprocessing QA](infant-preproc.md) |
 | Preprocessing | [NiBabies](nibabies.md), [ABCD Infant ABCD BIDS Pipeline](abcd-infant-abcd-bids-pipeline.md), [DCAN-Infant Templates & Atlases](dcan-infant-templates.md) |
 | Segmentation | [BIBSnet](bibsnet.md), [Testing BIBSnet](bibsnet-testing.md) |
@@ -49,6 +51,7 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 
 | Workflow Step | Resource |
 |---|---|
+| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
 | Data preparation | [NHP Preprocessing](nhp.md) |
 | Processing | [NHP 10.5T Pipeline](nhp-pipeline.md) |
 
