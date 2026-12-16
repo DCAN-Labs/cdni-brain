@@ -41,7 +41,7 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 | Workflow Step | Tool / Resource |
 |---|---|
 | Preprocessing QA | [Infant Preprocessing QA](infant-preproc.md) |
-| Preprocessing pipeline | [NiBabies / DCAN Infant](infant-doc.md), [DCAN-Infant Templates & Atlases](dcan-infant-templates.md) |
+| Preprocessing pipeline | [NiBabies / DCAN Infant](abcd-infant-abcd-bids-pipeline.md), [DCAN-Infant Templates & Atlases](dcan-infant-templates.md) |
 | Segmentation testing | [Testing BIBSnet](bibsnet-testing.md) |
 | QC | [Infant Quality Assessment](infant-qa.md) |
 

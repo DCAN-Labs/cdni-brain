@@ -129,7 +129,7 @@ Run post-processing and begin analysis.
 
 Segmentation and preprocessing for infant data.
 
-- [Infant Pipeline](infant-doc.md) — BIBSnet, infant-fMRIPrep, corrected segmentation workflow
+- [ABCD Infant ABCD BIDS Pipeline](abcd-infant-abcd-bids-pipeline.md) — BIBSnet, infant-fMRIPrep, corrected segmentation workflow
 - [Testing BIBSnet](bibsnet-testing.md)
 - [DCAN-Infant Templates & Atlases](dcan-infant-templates.md)
 - [Infant Quality Assessment](infant-qa.md)

@@ -2,7 +2,7 @@
 
 [infant-abcd-bids-pipeline GitHub](https://github.com/DCAN-Labs/infant-abcd-bids-pipeline)
 
-This fMRI minimal preprocessing pipeline is based on Washington University's HCP Pipeline. Many changes were made to accommodate the differences in the developing brain of infants. For a more in-depth description of the pipeline, see the [Infant Pipeline page](infant-doc.md).
+This fMRI minimal preprocessing pipeline is based on Washington University's HCP Pipeline. Many changes were made to accommodate the differences in the developing brain of infants. For a more in-depth description of the pipeline, see the [Infant Pipeline page](abcd-infant-abcd-bids-pipeline.md).
 
 Notable differences from the adult pipeline:
 
@@ -21,7 +21,7 @@ Overview: fMRI → anatomical registration (no boundary-based registration; uses
 - `--ncpus` — number of cores for concurrent processing. Warning: causes ANTs and FreeSurfer to produce non-deterministic results.
 - `--stage` — specify a subset of stages to run. Valid stage names: `PreFreeSurfer`, `FreeSurfer`, `PostFreeSurfer`, `FMRIVolume`, `FMRISurface`, `DCANBOLDProcessing`, `ExecutiveSummary`, `CustomClean`.
 
-For further information on DCAN Infant Pipeline flags, see the [Infant Pipeline page](infant-doc.md#pipeline-optional-flags-and-example).
+For further information on DCAN Infant Pipeline flags, see the [Infant Pipeline page](abcd-infant-abcd-bids-pipeline.md#pipeline-optional-flags-and-example).
 
 If an error is encountered, see the [troubleshooting page](troubleshooting.md#infant-abcd-bids-pipeline-dcan-infant-pipeline).
 
