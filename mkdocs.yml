@@ -125,7 +125,7 @@ nav:
           - Bash Scripting: bash_scripting.md
           - Cronjobs: scron.md
           - Resource Optimization: optimizing.md
-  - Development Tools:
+  - Developer Tools:
       - VS Code: vscode.md
       - Miniconda Environments: miniconda.md
       - Software Versioning: versioning.md
