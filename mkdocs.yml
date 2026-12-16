@@ -67,9 +67,10 @@ nav:
       - Task Pipeline: task-pipeline.md
       - CABINET: cabinet.md
       - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
-      - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
-      - S3 Pipeline Wrappers: wrappers.md
-      - Best Practices: processing-sop.md
+      - Processing Support:
+          - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
+          - S3 Pipeline Wrappers: wrappers.md
+          - Best Practices: processing-sop.md
   - Postprocessing and QC:
       - File Mapper: filemapper.md
       - Processing Status: status.md
