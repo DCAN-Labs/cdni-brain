@@ -72,8 +72,8 @@ nav:
           - S3 Pipeline Wrappers: wrappers.md
           - Best Practices: processing-sop.md
           - CABINET: cabinet.md
+          - File Mapper: filemapper.md
   - Postprocessing and QC:
-      - File Mapper: filemapper.md
       - Processing Status: status.md
       - Error Query: error_query.md
       - Infant Quality Assessment: infant-qa.md
