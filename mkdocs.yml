@@ -58,41 +58,42 @@ nav:
           - DICOM to BIDS Conversion: dcm2bids.md
           - BIDS and BIDS Validation: bids.md
           - cdniproc: cdniproc.md
-  - Preprocessing:
-      - NORDIC Denoising: nordic.md
-      - ANTS: ants.md
-      - Infant Preprocessing QA: infant-preproc.md
-      - MRI De-Identification: deidentification.md
-      - NHP Preprocessing: nhp.md
-      - Respiration Rate Settings: resp-rate.md
-  - Processing:
-      - Recommended Pipeline Combinations: pipelines.md
-      - fMRIPrep: fmriprep.md
-      - ABCD-BIDS: abcd-bids.md
-      - XCP-D: xcpd.md
-      - NHP 10.5T Pipeline: nhp-pipeline.md
-      - Infant Pipelines:
-          - NiBabies: nibabies.md
-          - DCAN Infant Pipeline: dcan-infant-pipeline.md
-          - BIBSnet: bibsnet.md
-          - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
-      - Task Pipeline: task-pipeline.md
-      - Processing Support:
-          - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
-          - S3 Pipeline Wrappers: wrappers.md
-          - Best Practices: processing-sop.md
-          - CABINET: cabinet.md
-          - File Mapper: filemapper.md
-  - Postprocessing and QC:
-      - Processing Status: status.md
-      - Error Query: error_query.md
-      - Infant Quality Assessment: infant-qa.md
-      - Analyzing Motion Regressors: motion-regressor.md
-      - BrainSwipes: brainswipes.md
-  - Troubleshooting:
-      - Troubleshooting Pipelines: troubleshooting.md
-      - Testing BIBSnet: bibsnet-testing.md
-      - Requests and Questions: requests.md
+  - Data Processing:
+      - Preprocessing:
+          - NORDIC Denoising: nordic.md
+          - ANTS: ants.md
+          - Infant Preprocessing QA: infant-preproc.md
+          - MRI De-Identification: deidentification.md
+          - NHP Preprocessing: nhp.md
+          - Respiration Rate Settings: resp-rate.md
+      - Processing:
+          - Recommended Pipeline Combinations: pipelines.md
+          - fMRIPrep: fmriprep.md
+          - ABCD-BIDS: abcd-bids.md
+          - XCP-D: xcpd.md
+          - NHP 10.5T Pipeline: nhp-pipeline.md
+          - Infant Pipelines:
+              - NiBabies: nibabies.md
+              - DCAN Infant Pipeline: dcan-infant-pipeline.md
+              - BIBSnet: bibsnet.md
+              - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
+          - Task Pipeline: task-pipeline.md
+          - Processing Support:
+              - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
+              - S3 Pipeline Wrappers: wrappers.md
+              - Best Practices: processing-sop.md
+              - CABINET: cabinet.md
+              - File Mapper: filemapper.md
+      - Postprocessing and QC:
+          - Processing Status: status.md
+          - Error Query: error_query.md
+          - Infant Quality Assessment: infant-qa.md
+          - Analyzing Motion Regressors: motion-regressor.md
+          - BrainSwipes: brainswipes.md
+      - Troubleshooting:
+          - Troubleshooting Pipelines: troubleshooting.md
+          - Testing BIBSnet: bibsnet-testing.md
+          - Requests and Questions: requests.md
   - Analysis and Visualization:
       - Dconn Shrinker: dconn-shrinker.md
       - Cifti Connectivity Matrix: cifti-matrix.md
