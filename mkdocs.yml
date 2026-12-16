@@ -140,8 +140,8 @@ nav:
           - GitHub for Beginners: github-quick-guide.md
           - Git Common Commands: git-commands.md
           - GitHub Tips and Tricks: github-tips.md
-  - Specialized Tools:
-      - GUI Training: automation_training_interface.md
-      - CLI Training: training-nnunet.md
-      - Running Inference: nnunet.md
-      - MR Image Translation: mr-image-translation.md
+      - nnUNet:
+          - GUI Training: automation_training_interface.md
+          - CLI Training: training-nnunet.md
+          - Running Inference: nnunet.md
+          - MR Image Translation: mr-image-translation.md
