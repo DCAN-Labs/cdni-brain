@@ -52,12 +52,12 @@ nav:
       - Getting Connected: connect.md
       - Bashrc: bashrc.md
       - Common Problems: roadblocks.md
-      - Intro to Neuroimaging Data:
-          - Neuroimaging Datatypes: data_terms.md
-          - The MRI Data Journey: data_journey.md
-          - DICOM to BIDS Conversion: dcm2bids.md
-          - BIDS and BIDS Validation: bids.md
-          - cdniproc: cdniproc.md
+  - Intro to Neuroimaging Data:
+      - Neuroimaging Datatypes: data_terms.md
+      - The MRI Data Journey: data_journey.md
+      - DICOM to BIDS Conversion: dcm2bids.md
+      - BIDS and BIDS Validation: bids.md
+      - cdniproc: cdniproc.md
   - Preprocessing:
       - NORDIC Denoising: nordic.md
       - ANTS: ants.md
