@@ -37,6 +37,7 @@ nav:
       - About: about.md
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
+      - Which Workflow Do I Follow?: modality-index.md
   - Getting Started:
       - Getting Connected: connect.md
       - Bashrc: bashrc.md
