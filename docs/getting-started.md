@@ -115,7 +115,7 @@ Prepare your data and run the main preprocessing pipeline.
 
 **Goals:** Deidentify a dataset, run NORDIC denoising, submit an fMRIPrep or NiBabies job, review the output HTML report.
 
-### Module 10: Post-processing and Analysis
+### Module 10: Functional Connectivity
 
 Run post-processing and begin analysis.
 
