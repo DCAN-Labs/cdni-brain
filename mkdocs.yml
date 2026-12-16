@@ -56,7 +56,7 @@ nav:
       - NHP Preprocessing: nhp.md
       - Respiration Rate Settings: resp-rate.md
   - Processing:
-      - Pipelines: pipelines.md
+      - Recommended Pipeline Combinations: pipelines.md
       - fMRIPrep: fmriprep.md
       - ABCD-BIDS: abcd-bids.md
       - XCP-D: xcpd.md
