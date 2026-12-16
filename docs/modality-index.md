@@ -2,55 +2,55 @@
 
 Use this page to find the relevant documentation for your data type. The [Workshop Guide](getting-started.md) covers the full functional connectivity workflow in detail; this page maps other modalities to the same steps.
 
-A **workflow** is the full end-to-end process for a given data type — from raw data to analysis. A **pipeline** refers to a specific processing tool used within that workflow (e.g., fMRIPrep, XCP-D). All workflows begin with converting raw data to [BIDS](bids.md) format.
+A **workflow** is the full end-to-end process for a given data type — from raw data to analysis. A **pipeline** refers to a specific processing tool used within that workflow (e.g., fMRIPrep, XCP-D). For pipeline-specific flags, resource requirements, and example commands, see the [Pipelines](pipelines.md) page. All workflows begin with converting raw data to [BIDS](bids.md) format.
 
 ## Functional Connectivity
 
-| Workflow Step | Tool / Resource |
+| Workflow Step | Resource |
 |---|---|
 | Connect to MSI | [Getting Connected](connect.md) |
 | Data transfer | [Data Transfer](transfer.md), [Naxos/CMRR Servers](naxos.md) |
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
 | Validate BIDS | [BIDS and BIDS Validation](bids.md) |
-| Preprocessing pipeline | [fMRIPrep](pipelines.md#fmriprep) (adults/children), [NiBabies](pipelines.md#nibabies) (infants) |
-| Postprocessing pipeline | [XCP-D](pipelines.md#xcp-d) |
+| Preprocessing | [fMRIPrep](fmriprep.md) (adults/children), [NiBabies](nibabies.md) (infants) |
+| Postprocessing | [XCP-D](xcpd.md) |
 | QC | [BrainSwipes](brainswipes.md), [Processing Status](status.md), [Error Query](error_query.md) |
 | Analysis | [Template Matching](template-matching.md), [Precision Mapping](precision.md), [Connectivity Matrices](matrices.md) |
 
 ## Local Activation (Task)
 
-| Workflow Step | Tool / Resource |
+| Workflow Step | Resource |
 |---|---|
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) — ensure task metadata is correctly captured in sidecar JSONs |
 | Respiration filtering | [Respiratory Filter Parameters](resp-rate.md) |
-| Preprocessing pipeline | [fMRIPrep](pipelines.md#fmriprep) |
+| Preprocessing | [fMRIPrep](fmriprep.md) |
 | Motion QC | [Analyzing Motion Regressors](motion-regressor.md) |
-| Analysis | First level analysis — documentation will be added in a future update |
+| Analysis | [Task Pipeline](task-pipeline.md) — first level analysis |
 
 ## DWI
 
-| Workflow Step | Tool / Resource |
+| Workflow Step | Resource |
 |---|---|
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
 | Validate BIDS | [BIDS and BIDS Validation](bids.md) |
-| Preprocessing pipeline | QSIprep — documentation will be added in a future update |
-| Postprocessing pipeline | QSIRecon — documentation will be added in a future update |
+| Preprocessing | QSIprep — documentation will be added in a future update |
+| Postprocessing | QSIRecon — documentation will be added in a future update |
 
 ## Infant fMRI
 
-| Workflow Step | Tool / Resource |
+| Workflow Step | Resource |
 |---|---|
 | Preprocessing QA | [Infant Preprocessing QA](infant-preproc.md) |
-| Preprocessing pipeline | [NiBabies / DCAN Infant](abcd-infant-abcd-bids-pipeline.md), [DCAN-Infant Templates & Atlases](dcan-infant-templates.md) |
-| Segmentation testing | [Testing BIBSnet](bibsnet-testing.md) |
+| Preprocessing | [NiBabies](nibabies.md), [ABCD Infant ABCD BIDS Pipeline](abcd-infant-abcd-bids-pipeline.md), [DCAN-Infant Templates & Atlases](dcan-infant-templates.md) |
+| Segmentation | [BIBSnet](bibsnet.md), [Testing BIBSnet](bibsnet-testing.md) |
 | QC | [Infant Quality Assessment](infant-qa.md) |
 
 ## Non-Human Primate (NHP)
 
-| Workflow Step | Tool / Resource |
+| Workflow Step | Resource |
 |---|---|
 | Data preparation | [NHP Preprocessing](nhp.md) |
-| Processing pipeline | [Pipelines](pipelines.md) — NHP 10.5T section |
+| Processing | [NHP 10.5T Pipeline](nhp-pipeline.md) |
 
 ## MRS
 
