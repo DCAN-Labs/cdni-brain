@@ -51,5 +51,9 @@ DWI-specific documentation is currently limited. For general BIDS conversion and
 
 MRS-specific documentation is currently limited. Pipeline-specific guidance will be added in a future update.
 
+## 7T+
+
+7T-specific documentation is currently limited. Pipeline-specific guidance will be added in a future update.
+
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
