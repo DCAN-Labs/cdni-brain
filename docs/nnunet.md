@@ -136,14 +136,14 @@ Example:
 flirt -applyxfm -in ./segmented/sub-XXX_ses-XXX_resampled.nii.gz -ref ./raw/sub-XXX_ses-XXX_reoriented_0000.nii.gz  -out ./segmented/sub-XXX_ses-XXX_uncropped.nii.gz -init ./cropped/roi2full.mat -interp nearestneighbour
 ```
 
-**Step 7: Create Derivatives Folder for Nibabies and Create Brain Mask**
+**Step 7: Create Derivatives Folder for NiBabies and Create Brain Mask**
 
 Now everything is back in the original space, we can create a brain mask for the data.
 This mask is needed in addition to the segmentation as input for the processing pipeline.
 
 Create input folder with the final segmentation file in [right naming convention.](https://nibabies.readthedocs.io/en/latest/faqs.html?highlight=derivatives#leveraging-precomputed-results)
 
-Make folder in derivatives/precomputed, copy final segmentation (`uncropped`) there and rename it to fit nibabies naming scheme. 
+Make folder in derivatives/precomputed, copy final segmentation (`uncropped`) there and rename it to fit NiBabies naming scheme. 
 
 Create brain mask:
 
@@ -172,7 +172,7 @@ Invert T2’s instead of synthetic T1’s:
 - apply mask (previously calculated after segmentation step - in precomputed outputs)
     - `fslmaths sub-XXX_ses-XXX_T2w_add.nii.gz -mas ../derivatives/precomputed/sub-XXX/ses-XXX/anat/sub-XXX_ses-XXX_space-orig_desc-brain_mask.nii.gz sub-XXX_ses-XXX_T2w_mas.nii.gz`
 
-Running Nibabies: 
+Running NiBabies: 
 - Copy inverted T1 to anat folder and name it as T1w
 - Copy .json of T2 and rename it to fit T1
 - Check if T2 is reoriented2standard
