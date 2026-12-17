@@ -3,8 +3,6 @@
 - [fMRIPrep ReadTheDocs](https://fmriprep.org/en/stable/)
 - [fMRIPrep GitHub](https://github.com/nipreps/fmriprep)
 
-For general usage, see the [fMRIPrep usage page](https://fmriprep.org/en/stable/usage.html).
-
 ## CDNI-recommended flags
 
 - `--cifti-output 91k` — CDNI standard output resolution

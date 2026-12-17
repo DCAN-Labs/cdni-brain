@@ -3,7 +3,7 @@
 - [XCP-D ReadTheDocs](https://xcp-d.readthedocs.io/en/stable/)
 - [XCP-D GitHub](https://github.com/PennLINC/xcp_d)
 
-XCP-D post-processes fMRIPrep, NiBabies, DCAN, and HCP outputs into denoised BOLD images, parcellated time series, and functional connectivity matrices. For general usage, see the [XCP-D usage page](https://xcp-d.readthedocs.io/en/latest/usage.html).
+XCP-D post-processes fMRIPrep, NiBabies, DCAN, and HCP outputs into denoised BOLD images, parcellated time series, and functional connectivity matrices.
 
 !!! warning "Do not use XCP-D smoothed outputs for analysis"
     XCP-D applies 6mm smoothing by default and outputs both smoothed and unsmoothed data. Use the **unsmoothed** outputs (`desc-denoised`) for all subsequent analyses.
