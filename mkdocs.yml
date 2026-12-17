@@ -107,6 +107,10 @@ nav:
       - Visualization:
           - Figure Maker: figure-maker.md
           - Skinny Plot: skinny-plot.md
+          - Data Visualization Tools:
+              - Connectome Workbench: workbench.md
+              - NIfTI Viewers: nifti_viewers.md
+              - DICOM Viewers: dicom_viewers.md
   - Data Transfer:
       - Data Transfer: transfer.md
       - Globus: globus.md
@@ -133,10 +137,6 @@ nav:
       - Software Versioning: versioning.md
       - Containers: containers.md
       - Virtual Machine: vm.md
-      - Data Visualization Tools:
-          - Connectome Workbench: workbench.md
-          - NIfTI Viewers: nifti_viewers.md
-          - DICOM Viewers: dicom_viewers.md
       - Coding Standards: coding-practices.md
       - Git & GitHub:
           - GitHub for Beginners: github-quick-guide.md
