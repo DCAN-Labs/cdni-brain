@@ -5,6 +5,7 @@
     text-transform: uppercase !important;
     letter-spacing: 0.06em !important;
     color: var(--md-primary-fg-color) !important;
+    text-decoration: underline !important;
 }
 
 /* Also cover expandable nested sections */
@@ -15,6 +16,7 @@
     text-transform: uppercase !important;
     letter-spacing: 0.06em !important;
     color: var(--md-primary-fg-color) !important;
+    text-decoration: underline !important;
 }
 
 /* Render text in code blocks as black while keeping comments gray */
