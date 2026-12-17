@@ -1,9 +1,9 @@
-/* TEST: sidebar section header selector probe */
+/* Sidebar section headers: bold, underlined, slightly larger */
 .md-nav__item--section > label.md-nav__link {
-    background: red !important;
-    color: white !important;
     font-weight: 700 !important;
+    font-size: 0.8rem !important;
     text-decoration: underline !important;
+    color: var(--md-default-fg-color) !important;
 }
 
 /* Render text in code blocks as black while keeping comments gray */
