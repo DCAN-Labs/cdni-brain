@@ -43,6 +43,7 @@ nav:
       - About: about.md
       - Lab Tools:
           - Basecamp: basecamp.md
+          - Slack: slack.md
           - Recorded Presentations: presentations.md
       - Recommended Resources:
           - UMN Recommended Courses: courses.md
