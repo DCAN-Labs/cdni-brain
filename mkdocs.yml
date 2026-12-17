@@ -41,9 +41,10 @@ nav:
   - Overview:
       - Home: index.md
       - About: about.md
-      - Lab Resources:
+      - Lab Tools:
           - Basecamp: basecamp.md
           - Recorded Presentations: presentations.md
+      - Recommended Resources:
           - UMN Recommended Courses: courses.md
           - UMN Computer Installs: installs.md
           - Zenodo: zenodo.md
