@@ -47,8 +47,8 @@ nav:
           - Recorded Presentations: presentations.md
       - CDNI Website: lab-websites.md
       - Recommended Resources:
+          - Recommended Software: software.md
           - Recommended UMN Courses: courses.md
-
           - Zenodo: zenodo.md
           - PHI Quick Guide: phi-quick-guide.md
       - Contributors: contributions.md
