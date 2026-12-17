@@ -94,17 +94,20 @@ nav:
           - Troubleshooting Pipelines: troubleshooting.md
           - Testing BIBSnet: bibsnet-testing.md
   - Analysis and Visualization:
-      - Dconn Shrinker: dconn-shrinker.md
-      - Cifti Connectivity Matrix: cifti-matrix.md
-      - Seed Map Parcellation: seed-map.md
-      - Template Matching: template-matching.md
-      - Precision Mapping: precision.md
-      - F Conn Regression: f-conn.md
-      - BWAS: bwas.md
-      - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
-      - Figure Maker: figure-maker.md
-      - Connectivity Matrices: matrices.md
-      - Skinny Plot: skinny-plot.md
+      - Connectivity:
+          - Dconn Shrinker: dconn-shrinker.md
+          - Cifti Connectivity Matrix: cifti-matrix.md
+          - Connectivity Matrices: matrices.md
+          - Seed Map Parcellation: seed-map.md
+          - F Conn Regression: f-conn.md
+      - Analysis:
+          - Template Matching: template-matching.md
+          - Precision Mapping: precision.md
+          - BWAS: bwas.md
+          - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
+      - Visualization:
+          - Figure Maker: figure-maker.md
+          - Skinny Plot: skinny-plot.md
   - Data Transfer:
       - Data Transfer: transfer.md
       - Globus: globus.md
