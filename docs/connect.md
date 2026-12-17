@@ -28,25 +28,11 @@ If you are looking for access to an s3 bucket, you will need to have logged into
 
 ## Getting on MSI
 
-**Remote Desktop**
+MSI can be accessed in several ways. For details on each method, see the [High-Performance Computing](hpc.md) page.
 
-[Open OnDemand Dashboard](https://ondemand.msi.umn.edu/pun/sys/dashboard)
-
-MSI's Open OnDemand service provides browser-based access to interactive desktops, files, terminal sessions, jobs, and applications running on MSI resources. See the [MSI Open OnDemand documentation](https://userdocs.msi.umn.edu/compute/open-ondemand-support.html).
-
-For information about interactive compute sessions and when to use Open OnDemand versus the command line, see [Interactive HPC](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
-
-**Local Terminal**
-
-MSI can also be accessed through SSH from a terminal on your local computer. 
-
-Follow the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.html) to configure SSH access.
-
-**VS Code**
-
-MSI supports connecting to compute resources through Visual Studio Code using SSH. See [MSI's Connecting to Compute documentation](https://userdocs.msi.umn.edu/connect/connect_compute.html#connect-from-visual-studio-code-vscode) for more.
-
-For CDNI-specific VS Code configuration and workflows, see our [VS Code page](vscode.md).
+- **Open OnDemand** — browser-based access to desktops, terminals, files, and applications at [ondemand.msi.umn.edu](https://ondemand.msi.umn.edu/)
+- **SSH** — command-line access from a local terminal; configure with the [MSI SSH Keys guide](https://userdocs.msi.umn.edu/connect/ssh_keys.html)
+- **VS Code** — remote development over SSH; see our [VS Code page](vscode.md) for CDNI-specific setup
 
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
