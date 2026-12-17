@@ -4,6 +4,8 @@ theme:
   name: material
   logo: img/logo.png
   favicon: img/logo.png
+  palette:
+    primary: custom
   features:
     - toc.integrate
     - navigation.expand

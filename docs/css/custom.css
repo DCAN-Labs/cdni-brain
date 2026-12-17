@@ -1,3 +1,12 @@
+/* CDNI brand navy — applied to header bar, tabs, and links */
+[data-md-color-primary="custom"] {
+    --md-primary-fg-color:        #1E2D6B;
+    --md-primary-fg-color--light: #2D3E8C;
+    --md-primary-fg-color--dark:  #131D4A;
+    --md-primary-bg-color:        #ffffff;
+    --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+}
+
 /* Sidebar section headers: bold, underlined, slightly larger */
 .md-nav__item--section > label.md-nav__link {
     font-weight: 700 !important;
