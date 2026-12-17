@@ -85,7 +85,7 @@ nav:
           - Processing Support:
               - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
               - S3 Pipeline Wrappers: wrappers.md
-              - Best Practices: processing-sop.md
+    
               - CABINET: cabinet.md
               - File Mapper: filemapper.md
               - Dconn Shrinker: dconn-shrinker.md
