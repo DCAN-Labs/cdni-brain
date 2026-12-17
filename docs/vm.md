@@ -28,7 +28,7 @@ DCAN Labs has access to a Virtual Machine (VM) for the purpose of building Docke
 
 ## How to Use the VM
 
-Log into a mesabi node and log into the MIDB virtual machine with your credentials 
+Log into an Agate node and log into the MIDB virtual machine with your credentials 
 
 - Run `ssh -Y <x500>@umii-midbig-dev-docker.oit.umn.edu`
 
