@@ -123,7 +123,7 @@ nav:
       - SLURM Scheduler:
           - Nodes and Partitions: partitions.md
           - Slurm Commands: slurm.md
-          - Slurm Jobs: slurm-params.md
+          - Slurm Job Submission: slurm-params.md
           - Bash Scripting: bash_scripting.md
           - Cronjobs: scron.md
           - Resource Optimization: optimizing.md
