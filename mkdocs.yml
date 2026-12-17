@@ -84,6 +84,8 @@ nav:
               - Best Practices: processing-sop.md
               - CABINET: cabinet.md
               - File Mapper: filemapper.md
+              - Dconn Shrinker: dconn-shrinker.md
+              - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
       - Postprocessing and QC:
           - Processing Status: status.md
           - Error Query: error_query.md
@@ -95,7 +97,6 @@ nav:
           - Testing BIBSnet: bibsnet-testing.md
   - Analysis and Visualization:
       - Connectivity:
-          - Dconn Shrinker: dconn-shrinker.md
           - Cifti Connectivity Matrix: cifti-matrix.md
           - Connectivity Matrices: matrices.md
           - Seed Map Parcellation: seed-map.md
@@ -104,7 +105,6 @@ nav:
           - Template Matching: template-matching.md
           - Precision Mapping: precision.md
           - BWAS: bwas.md
-          - Rest Minutes Calculation: rest_minutes_motion_correction_calculation.md
       - Visualization:
           - Figure Maker: figure-maker.md
           - Skinny Plot: skinny-plot.md
