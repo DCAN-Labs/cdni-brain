@@ -102,7 +102,6 @@ nav:
   - Analysis and Visualization:
       - Functional Connectivity Analysis:
           - Cifti Connectivity Matrix: cifti-matrix.md
-          - Connectivity Matrices: matrices.md
           - Seed Map Parcellation: seed-map.md
           - F Conn Regression: f-conn.md
           - Template Matching: template-matching.md
@@ -111,6 +110,7 @@ nav:
       - Visualization:
           - Figure Maker: figure-maker.md
           - Skinny Plot: skinny-plot.md
+          - Visualizing Connectivity Matrices: matrices.md
           - Data Visualization Tools:
               - Connectome Workbench: workbench.md
               - NIfTI Viewers: nifti_viewers.md
