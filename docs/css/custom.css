@@ -1,4 +1,14 @@
-/* Render text in code blocks as black while keeping comments gray */ 
+/* Sidebar section headers: bold + accent color to distinguish from page links */
+.md-nav--primary .md-nav__item--nested > label.md-nav__link,
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+    font-weight: 700;
+    color: var(--md-primary-fg-color);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Render text in code blocks as black while keeping comments gray */
 span.hljs-string {
     color: #000;
 }
