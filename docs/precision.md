@@ -1,5 +1,5 @@
 # Precision Mapping Wrapper
-Read:_ [Rapid Precision Functional Mapping of Individuals Using Multi-Echo fMRI ](https://pubmed.ncbi.nlm.nih.gov/33357444/)_(Lynch et al. 2020)
+Read: [*Rapid Precision Functional Mapping of Individuals Using Multi-Echo fMRI*](https://pubmed.ncbi.nlm.nih.gov/33357444/) (Lynch et al. 2020)
 
 **Parcellated functional connectivity (FC)**
 
