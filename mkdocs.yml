@@ -146,7 +146,9 @@ nav:
       - VS Code: vscode.md
       - Miniconda Environments: miniconda.md
       - Software Versioning: versioning.md
-      - Containers: containers.md
+      - Containers:
+          - Pulling Containers: containers.md
+          - Building Containers: container-builds.md
       - Virtual Machine: vm.md
       - Coding Standards: coding-practices.md
       - Git & GitHub:

@@ -37,7 +37,7 @@ Before building, check that there is room:
 - Run `sudo docker images` to check for images already made — there should only be 2 built at once
 - Run `sudo du -sh /home/*` and `sudo du -sh /tmp/*` to check space per user — there is 128 GB of shared space
 
-For the full container build workflow (building, pushing, converting to Singularity, and troubleshooting), see the [Containers](containers.md) page.
+For the full container build workflow (building, pushing, converting to Singularity, and troubleshooting), see the [Building Containers](container-builds.md) page.
 
 
 !!! question "Questions or feedback?"
