@@ -45,6 +45,7 @@ nav:
           - Basecamp: basecamp.md
           - Slack: slack.md
           - Recorded Presentations: presentations.md
+      - Lab Websites: lab-websites.md
       - Recommended Resources:
           - UMN Recommended Courses: courses.md
           - UMN Computer Installs: installs.md
