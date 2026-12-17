@@ -96,7 +96,7 @@ nav:
           - Troubleshooting Pipelines: troubleshooting.md
           - Testing BIBSnet: bibsnet-testing.md
   - Analysis and Visualization:
-      - Analysis:
+      - Functional Connectivity Analysis:
           - Cifti Connectivity Matrix: cifti-matrix.md
           - Connectivity Matrices: matrices.md
           - Seed Map Parcellation: seed-map.md
