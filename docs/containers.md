@@ -36,9 +36,6 @@ To leave the shell, run `exit`
 
 For pulling Docker images, see [this document](https://docs.google.com/document/u/0/d/1w1g0kLSchPKvEI9pZIBmhavFd2Mq2-r82ozVaBuL9EI/edit).
 
-*Note: make sure MIDB’s Virtual Machine is accessible for you before pulling Docker images. [See here to go through the process](vm.md).*
-
-For building Docker containers and converting them to Singularity images, see the [Building Containers](container-builds.md) page.
 
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
