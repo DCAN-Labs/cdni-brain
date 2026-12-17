@@ -48,7 +48,8 @@ nav:
           - UMN Computer Installs: installs.md
           - Zenodo: zenodo.md
           - PHI Quick Guide: phi-quick-guide.md
-      - Contributors and Papers: contributions.md
+      - Contributors: contributions.md
+      - References: references.md
   - A-Z Data Processing Guide:
       - Workshop Guide: getting-started.md
   - Getting Started:
