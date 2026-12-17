@@ -8,6 +8,7 @@ The following software is recommended for CDNI lab members. UMN provides free or
 | [Box](https://it.umn.edu/services-technologies/box-secure-storage) | Secure cloud file storage | UMN IT |
 | [Microsoft Office](https://it.umn.edu/services-technologies/resources/office) | Word, Excel, PowerPoint, and more | UMN IT |
 | [Slack](https://slack.com) | Team messaging | slack.com |
+| [VPN](https://it.umn.edu/services-technologies/virtual-private-network-vpn) | Secure remote network access | UMN IT |
 | [Zoom](https://it.umn.edu/services-technologies/zoom) | Video conferencing | UMN IT |
 
 !!! question "Questions or feedback?"
