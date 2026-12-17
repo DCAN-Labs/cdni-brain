@@ -93,7 +93,6 @@ nav:
       - Troubleshooting:
           - Troubleshooting Pipelines: troubleshooting.md
           - Testing BIBSnet: bibsnet-testing.md
-          - Requests and Questions: requests.md
   - Analysis and Visualization:
       - Dconn Shrinker: dconn-shrinker.md
       - Cifti Connectivity Matrix: cifti-matrix.md
