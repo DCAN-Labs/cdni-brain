@@ -32,6 +32,9 @@ markdown_extensions:
 extra_css:
   - css/custom.css
 
+extra_javascript:
+  - js/external-links.js
+
 plugins:
   - search
 
