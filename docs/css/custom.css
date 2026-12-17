@@ -2,7 +2,7 @@
 .md-nav__item--section > label.md-nav__link {
     font-weight: 700 !important;
     font-size: 0.8rem !important;
-    text-decoration: underline !important;
+
     color: var(--md-default-fg-color) !important;
 }
 
