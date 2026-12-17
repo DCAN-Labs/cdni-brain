@@ -35,6 +35,77 @@ One of the first steps to almost every processing pipeline is to check if the da
 
 Some pipelines will also require a `participants.tsv` to pull out demographic information about the subject for processing (i.e. age). 
 
+## NiBabies and fMRIPrep
+
+Below are some fairly common NiBabies and fMRIPrep errors.
+
+**FreeSurfer or MCRIBS Errors**
+
+* For FreeSurfer errors, you can find the log file at `/sourcedata/freesurfer/sub-ID_ses-ID/scripts/recon-all.log`
+
+* For MCRIBS errors, the logs are at `/sourcedata/mcribs/sub-ID_ses-ID/logs/`
+
+* Errors in these parts of the pipeline are often caused by bad input anatomical data
+
+
+`RuntimeError: Multi-echo images found with mismatching shapes`
+
+* This can happen when a scan was interrupted or there was an issue exporting the DICOMs
+
+* To fix this, you can use fsl to trim the frames to the shortest length: `fslroi <input> <output> <tmin> <tsize>`
+
+`OSError: [Errno 30] Read-only file system: '/path/to/run/folder/.proc-210522_time-1736377472.9998343_freq-1.00'`
+
+* This is due to the resource monitor trying to output logs to your run folder instead of your home folder (which was the old default)
+
+* To fix this, remove the `--resource-monitor` flag
+
+* This is an fMRIPrep and XCP-D issue
+
+If you find a bug, you can post a [NiBabies bug report](https://github.com/nipreps/nibabies/issues) or a [fMRIprep bug report](https://github.com/nipreps/fmriprep/issues). 
+
+## XCP-D
+
+To dig into an XCP-D failure, it might be helpful to save out the working directory. This will allow you to look at the intermediate outputs. 
+
+You can find the logs for an XCP-D run in the top level subject directory: `sub-ID/logs/`
+
+If you find a bug, you can post a [XCP-D bug report on Github](https://github.com/PennLINC/xcp_d/issues).
+
+## S3 Wrappers
+
+**If there are run files:**
+
+Errors are common when running preliminary tests on s3 wrappers. In order to troubleshoot these errors, the first step is to grab an [interactive session](slurm-params.md#srun-immediately-run-a-command-using-the-specified-compute-resources). Next, run the content of one run file by copying and pasting the contents into the terminal step-by-step in order to see the outputs of each command in real time, which will uncover the step in which the error is occurring. Once the error is reproduced, incorporate the fix, then rerun `make_run_files.sh` and submit a test subject.
+
+Note: it is helpful to check the `tmp/` directory and the s3 bucket to validate file and directory paths in the template/run files themselves.
+
+
+**If there are not run files:**
+
+The issue should be regarding the paths to the files in `make_run_files.sh.` With `make_run_files.sh` opened, copy and paste the contents of the file into the terminal in order to see if the conditional statements match the necessary paths of the files that need to be included. 
+
+## Template Matching
+
+These are common errors with the [MATLAB template matching](template-matching.md#matlab-version) version.
+
+```
+Error using read_gifti_file_standalone (line 20)
+[GIFTI] Loading of XML file /path/to/temp/file/tp84ce762a_7f00_4020_9723_18daf76a12c2.gii failed.
+```
+
+* This is due to either a permissions error on one of your input files or an incorrect path.
+
+
+```
+Error using fprintf
+Invalid file identifier. Use fopen to generate a valid file identifier.
+```
+
+* This is due to the output directory not existing. Make sure you create the output directory before running template matching. 
+
+
+
 ## DCAN Infant Pipeline (infant-abcd-bids-pipeline)
 
 ### Inspecting Slurm and pipeline logs for errors
@@ -107,7 +178,7 @@ Which subcortical was missing may not matter to you. The message means the run c
 
 From the message you can find:
 
-* The working directory. Since the job was probably run using Docker, the path to the working directory cannot be used “as is”. Your data will have been mounted to `/output`, so you would substitute the appropriate path for `/output`. Hint: the working directory will always be `files/MNINonLinear/ROIs/<frminame>`. 
+* The working directory. Since the job was probably run using Docker, the path to the working directory cannot be used "as is". Your data will have been mounted to `/output`, so you would substitute the appropriate path for `/output`. Hint: the working directory will always be `files/MNINonLinear/ROIs/<frminame>`. 
 * The first ROI for which no data was found. In our example, ROI0008. Since the ROI files are made using `wb_command -volume-all-labels-to-rois`, the ROI numbering starts at 0. That is, ROI0000 is the name used for the 1st ROI. So ROI0008 represents the 9th ROI. 
 
 Go to the working directory (it will not have been removed since there were errors), andl find a file named `labelfile.txt`. The file has 2 lines per ROI, so, for the 9th ROI, you want to look at lines 17 and 18:
@@ -117,7 +188,7 @@ Go to the working directory (it will not have been removed since there were erro
     18: 26 255 165 0 255
 ```
 
-The first missing ROI was the left accumbens. Its FreeSurfer label was 26 (that is, if you viewed the file with fslview, its “intensity” would be 26). If you have a way to correct the aseg, that is the ROI you need to add.
+The first missing ROI was the left accumbens. Its FreeSurfer label was 26 (that is, if you viewed the file with fslview, its "intensity" would be 26). If you have a way to correct the aseg, that is the ROI you need to add.
 
 There might be more missing ROIs; the command died at the first one.
 
@@ -168,7 +239,7 @@ In the Infant section above, some points can be generalized for ABCD-BIDS troubl
     
     * For the *Gordon.networks* file, click the wrench icon under *Settings* and in the *Labels/Drawing Type* section, select *Outline Label Color*, then select *Close*.
 
-        From here, select points on the brain images to see if the more yellow colors in the _dyconn_ file correspond to the areas outlined by the _Gordon.networks_ file. Focus on distinct networks like the Visual, Motor, and Default Mode. If the seed maps (_dyconn _file) don’t correspond well with the networks, there may be an issue with the data acquisition or the pipeline. For a more in-depth look at this process, see [here](https://umn.app.box.com/file/980329914631). 
+        From here, select points on the brain images to see if the more yellow colors in the _dyconn_ file correspond to the areas outlined by the _Gordon.networks_ file. Focus on distinct networks like the Visual, Motor, and Default Mode. If the seed maps (_dyconn _file) don't correspond well with the networks, there may be an issue with the data acquisition or the pipeline. For a more in-depth look at this process, see [here](https://umn.app.box.com/file/980329914631). 
 
 2. For data processed with the abcd-hcp-pipeline, the final outputs will always be in the `MNINonLinear/fsaverage_LR32k` folder, i.e. atlas transformed outputs.
 
@@ -177,78 +248,6 @@ In the Infant section above, some points can be generalized for ABCD-BIDS troubl
 ![Example of wb_view](img/wb-view.png)
 ![Example of wb_view](img/wb-view2.png)
 ![Example of wb_view](img/wb-view3.png)
-
-
-## NiBabies and fMRIPrep
-
-Below are some fairly common NiBabies and fMRIPrep errors.
-
-**FreeSurfer or MCRIBS Errors**
-
-* For FreeSurfer errors, you can find the log file at `/sourcedata/freesurfer/sub-ID_ses-ID/scripts/recon-all.log`
-
-* For MCRIBS errors, the logs are at `/sourcedata/mcribs/sub-ID_ses-ID/logs/`
-
-* Errors in these parts of the pipeline are often caused by bad input anatomical data
-
-
-`RuntimeError: Multi-echo images found with mismatching shapes`
-
-* This can happen when a scan was interrupted or there was an issue exporting the DICOMs
-
-* To fix this, you can use fsl to trim the frames to the shortest length: `fslroi <input> <output> <tmin> <tsize>`
-
-`OSError: [Errno 30] Read-only file system: '/path/to/run/folder/.proc-210522_time-1736377472.9998343_freq-1.00'`
-
-* This is due to the resource monitor trying to output logs to your run folder instead of your home folder (which was the old default)
-
-* To fix this, remove the `--resource-monitor` flag
-
-* This is an fMRIPrep and XCP-D issue
-
-If you find a bug, you can post a [NiBabies bug report](https://github.com/nipreps/nibabies/issues) or a [fMRIprep bug report](https://github.com/nipreps/fmriprep/issues). 
-
-## XCP-D
-
-To dig into an XCP-D failure, it might be helpful to save out the working directory. This will allow you to look at the intermediate outputs. 
-
-You can find the logs for an XCP-D run in the top level subject directory: `sub-ID/logs/`
-
-If you find a bug, you can post a [XCP-D bug report on Github](https://github.com/PennLINC/xcp_d/issues).
-
-## S3 Wrappers
-
-**If there are run files:**
-
-Errors are common when running preliminary tests on s3 wrappers. In order to troubleshoot these errors, the first step is to grab an [interactive session](slurm-params.md#srun-immediately-run-a-command-using-the-specified-compute-resources). Next, run the content of one run file by copying and pasting the contents into the terminal step-by-step in order to see the outputs of each command in real time, which will uncover the step in which the error is occurring. Once the error is reproduced, incorporate the fix, then rerun `make_run_files.sh` and submit a test subject.
-
-Note: it is helpful to check the `tmp/` directory and the s3 bucket to validate file and directory paths in the template/run files themselves.
-
-
-**If there are not run files:**
-
-The issue should be regarding the paths to the files in `make_run_files.sh.` With `make_run_files.sh` opened, copy and paste the contents of the file into the terminal in order to see if the conditional statements match the necessary paths of the files that need to be included. 
-
-## Template Matching
-
-These are common errors with the [MATLAB template matching](template-matching.md#matlab-version) version.
-
-```
-Error using read_gifti_file_standalone (line 20)
-[GIFTI] Loading of XML file /path/to/temp/file/tp84ce762a_7f00_4020_9723_18daf76a12c2.gii failed.
-```
-
-* This is due to either a permissions error on one of your input files or an incorrect path.
-
-
-```
-Error using fprintf
-Invalid file identifier. Use fopen to generate a valid file identifier.
-```
-
-* This is due to the output directory not existing. Make sure you create the output directory before running template matching. 
-
-
 
 !!! question "Questions or feedback?"
     For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
