@@ -96,12 +96,11 @@ nav:
           - Troubleshooting Pipelines: troubleshooting.md
           - Testing BIBSnet: bibsnet-testing.md
   - Analysis and Visualization:
-      - Connectivity:
+      - Analysis:
           - Cifti Connectivity Matrix: cifti-matrix.md
           - Connectivity Matrices: matrices.md
           - Seed Map Parcellation: seed-map.md
           - F Conn Regression: f-conn.md
-      - Analysis:
           - Template Matching: template-matching.md
           - Precision Mapping: precision.md
           - BWAS: bwas.md
