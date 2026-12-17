@@ -2,6 +2,8 @@
 
 The pages here focus on CDNI-specific practices only. Refer to MSI's official [MSI User Documentation](https://userdocs.msi.umn.edu/) for more detailed general information. 
 
+If you need admin access on your UMN computer to install software, see the [Make Me Admin guide](https://it.umn.edu/services-technologies/how-tos/make-me-admin-use-admin-rights) from UMN IT.
+
 ## Duo 2-Factor Authentication
 
 You must set up Duo 2 Factor Authentication in order to access any internal UMN resource like MSI. 

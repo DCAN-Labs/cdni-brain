@@ -48,7 +48,7 @@ nav:
       - CDNI Website: lab-websites.md
       - Recommended Resources:
           - Recommended UMN Courses: courses.md
-          - UMN Computer Installs: installs.md
+
           - Zenodo: zenodo.md
           - PHI Quick Guide: phi-quick-guide.md
       - Contributors: contributions.md
