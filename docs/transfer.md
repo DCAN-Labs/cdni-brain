@@ -1,5 +1,7 @@
 # Data Uploads and Transfer
 
+Read: [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html)
+
 **DCAN Data Transfer Request**
 
 If you require assistance or advice from the DCAN computing team on your data transfer (within and outside of MSI), please fill out the [data transfer request form](https://docs.google.com/forms/d/e/1FAIpQLSd84tpEaXS4C9afAneGUGnW6dUtMhS1J9zunWgn5VFQjgRhYA/viewform)
