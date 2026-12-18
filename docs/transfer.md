@@ -8,6 +8,8 @@ MSI supports several methods for transferring data between local computers and M
 
 For Tier 1, common options include SFTP and Globus. For larger or long-running transfers, Globus is generally preferred because it can manage retries and continue transfers without requiring an active browser session.
 
+For small transfers or sharing data with external collaborators, [Box](https://it.umn.edu/services-technologies/self-help-guides/box-secure-storage-work-files-folders) is a HIPAA-compliant option available across many institutions. Box is not recommended for large datasets.
+
 For current transfer methods and step-by-step instructions, see [Transferring Data To and From MSI](https://userdocs.msi.umn.edu/storage/transferring_data.html).
 
 For Globus-specific setup and sharing guidance, see the [MSI Globus documentation](https://userdocs.msi.umn.edu/storage/globus.html).
