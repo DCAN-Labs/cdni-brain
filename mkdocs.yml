@@ -1,21 +1,39 @@
 site_name: CDNI's Brain
 
-theme: 
-  name: readthedocs
+theme:
+  name: material
+  logo: img/logo.png
+  favicon: img/logo.png
+  palette:
+    primary: custom
   features:
     - toc.integrate
     - navigation.expand
     - toc.follow
     - navigation.sections
-    - header.autohide
+    - navigation.tabs
+    - navigation.tabs.sticky
+
     - content.code.annotate
+    - navigation.top
+    - search.highlight
 
 markdown_extensions:
   - toc:
-      permalink: '🔗'
+      permalink: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - tables
 
 extra_css:
   - css/custom.css
+
+extra_javascript:
+  - js/external-links.js
 
 plugins:
   - search
@@ -23,92 +41,119 @@ plugins:
 docs_dir: docs
 
 nav:
-  - Overview: 
-      - Table of Contents: index.md
+  - Overview:
+      - Home: index.md
       - About: about.md
-  - MSI: 
-      - Getting Started: msi-login.md
-      - Tier 1 (High-Performance Computing): hpc.md
-      - Tier 2 (S3): s3.md
-      - Nodes and Partitions: partitions.md
+      - Lab Tools:
+          - Basecamp: basecamp.md
+          - Slack: slack.md
+          - Recorded Presentations: presentations.md
+      - CDNI Website: lab-websites.md
+      - Recommended Resources:
+          - Recommended Software: software.md
+          - Recommended UMN Courses: courses.md
+          - Zenodo: zenodo.md
+          - PHI Quick Guide: phi-quick-guide.md
+      - Contributors: contributions.md
+      - References: references.md
+  - A-Z Data Processing Guide:
+      - Workshop Guide: getting-started.md
+  - Getting Started:
+      - Getting Connected: connect.md
+      - Bashrc: bashrc.md
+      - Common Problems: roadblocks.md
+      - Intro to Neuroimaging Data:
+          - Neuroimaging Datatypes: data_terms.md
+          - The MRI Data Journey: data_journey.md
+          - DICOM to BIDS Conversion: dcm2bids.md
+          - BIDS and BIDS Validation: bids.md
+          - cdniproc: cdniproc.md
+  - Data Processing:
+      - Which Workflow Do I Follow?: modality-index.md
+      - Preprocessing:
+          - NORDIC Denoising: nordic.md
+          - ANTS: ants.md
+          - Infant Preprocessing QA: infant-preproc.md
+          - MRI De-Identification: deidentification.md
+          - NHP Preprocessing: nhp.md
+          - Respiration Rate Settings: resp-rate.md
+      - Processing:
+          - Recommended Pipeline Combinations: pipelines.md
+          - fMRIPrep: fmriprep.md
+          - ABCD-BIDS: abcd-bids.md
+          - XCP-D: xcpd.md
+          - NHP 10.5T Pipeline: nhp-pipeline.md
+          - Infant Pipelines:
+              - NiBabies: nibabies.md
+              - DCAN Infant Pipeline: dcan-infant-pipeline.md
+              - BIBSnet: bibsnet.md
+              - ABCD Infant ABCD BIDS Pipeline: abcd-infant-abcd-bids-pipeline.md
+          - Task Pipeline: task-pipeline.md
+          - Processing Support:
+              - DCAN-Infant Templates & Atlases: dcan-infant-templates.md
+              - S3 Pipeline Wrappers: wrappers.md
+    
+              - CABINET: cabinet.md
+              - File Mapper: filemapper.md
+              - Dconn Shrinker: dconn-shrinker.md
+              - Rest Minutes Calculation: rest-minutes.md
+      - Postprocessing and QC:
+          - Processing Status: status.md
+          - Error Query: error_query.md
+          - Infant Quality Assessment: infant-qa.md
+          - Analyzing Motion Regressors: motion-regressor.md
+          - BrainSwipes: brainswipes.md
+      - Troubleshooting:
+          - Troubleshooting Pipelines: troubleshooting.md
+          - Testing BIBSnet: bibsnet-testing.md
+  - Analysis and Visualization:
+      - Functional Connectivity Analysis:
+          - Cifti Connectivity Matrix: cifti-matrix.md
+          - Seed Map Parcellation: seed-map.md
+          - F Conn Regression: f-conn.md
+          - Template Matching: template-matching.md
+          - Precision Mapping: precision.md
+          - BWAS: bwas.md
+      - Visualization:
+          - Figure Maker: figure-maker.md
+          - Skinny Plot: skinny-plot.md
+          - Visualizing Connectivity Matrices: matrices.md
+          - Data Visualization Tools:
+              - Connectome Workbench: workbench.md
+              - NIfTI Viewers: nifti_viewers.md
+              - DICOM Viewers: dicom_viewers.md
+  - Data Transfer:
+      - Data Transfer: transfer.md
+      - Globus: globus.md
+      - Naxos: naxos.md
+  - MSI Resources:
+      - High-Performance Computing: hpc.md
+      - Data Storage:
+          - Tier 1: storage.md
+          - Directory Structure: directory-structure.md
+          - S3 (Tier 2): s3.md
+          - Buckets: buckets.md
+          - s5cmd: s5cmd.md
       - Modules: modules.md
-      - CDNI Data Storage & Tracking Policy: storage.md
-      - Tips & Tricks: roadblocks.md
-  - SLURM:
-      - Slurm Commands: slurm.md
-      - Slurm Jobs: slurm-params.md
-      - Cronjobs: scron.md
-      - Resource Optimization: optimizing.md
-  - Software:
-      - VS Code: vscode.md 
+      - SLURM Scheduler:
+          - Nodes and Partitions: partitions.md
+          - Slurm Commands: slurm.md
+          - Slurm Job Submission: slurm-params.md
+          - Bash Scripting: bash_scripting.md
+          - Cronjobs: scron.md
+          - Resource Optimization: optimizing.md
+  - Developer Tools:
+      - VS Code: vscode.md
       - Miniconda Environments: miniconda.md
       - Software Versioning: versioning.md
       - Containers: containers.md
-      - Virtual Machine: vm.md
-      - Neuroimaging Software: workbench.md
       - Coding Standards: coding-practices.md
-  - GitHub:
-      - Beginner's Guide: github-quick-guide.md
-      - Common Git Commands: git-commands.md
-      - Tips and Tricks: github-tips.md
-      - History Scrub: github-scrub.md
-  - Neuroimaging Data:
-      - Datatypes: datatypes.md
-      - DICOM to BIDS conversion: dcm2bids.md
-      - BIDS Validation: bids.md
-  - Before processing:
-      - NORDIC Denoising: nordic.md
-      - Infant Preprocessing QA: infant-preproc.md
-      - MRI Image De-Identification: deidentification.md
-      - Preparing for NHP Processing: preprocessing.md
-      - Respiration Rate Settings: resp-rate.md
-  - Processing:
-      - Pipelines: pipelines.md
-      - S3 Pipeline Wrappers: wrappers.md
-      - Infant Pipeline Documentation: infant-doc.md
-      - DCAN-infant Templates/Atlases: dcan-infant-templates.md
-      - Best Practices: processing-sop.md
-  - After processing:
-      - file-mapper: filemapper.md    
-      - ABCD-BIDS Processing Status: status.md
-      - Error Query: error_query.md
-      - Infant Quality Assessment: infant-qa.md
-      - Analyzing Motion Regressors: motion-regressor.md
-  - Troubleshooting:
-      - Troubleshooting Pipelines: troubleshooting.md
-      - Testing BIBSnet: bibsnet-testing.md
-      - Requests and Questions: requests.md
-  - Quality Control:
-      - BrainSwipes: brainswipes.md
-  - Analysis Tools:
-      - Dconn Shrinker: dconn-shrinker.md
-      - Cifti Conn Matrix: cifti-matrix.md
-      - Seed Map Parcellation Wrapper: seed-map.md
-      - Template Matching: template-matching.md
-      - Precision Mapping: precision.md
-      - F Conn Regression: f-conn.md
-      - BWAS: bwas.md
-      - Calculating Rest Minutes Pre- and Post-Motion Correction: rest_minutes_motion_correction_calculation.md
-  - Data Uploads and Transfer:
-      - Data Transfer: uploads.md
-  - Plotting Tools:
-      - Figure Maker: figure-maker.md
-      - Connectivity Matrices: matrices.md
-      - Skinny Plot: skinny-plot.md
-  - Segmentation Model:
-      - Seg-Model-Creation-GUI: automation_training_interface.md
-      - Model Training Outside of the GUI: training-nnunet.md
-      - Running Inference Only: nnunet.md
-  - MR Image:
-      - MR-Image-Translation: mr-image-translation.md
-  - Lab Resources:
-      - Basecamp: basecamp.md
-      - Recorded Presentations: presentations.md
-      - UMN Recommended Courses: courses.md
-      - UMN Computer Installs: installs.md
-      - ZENODO: zenodo.md
-      - A Quick Guide on Protected Health Information (PHI): phi-quick-guide.md
-  - Contributions:
-      - Contributors and Papers: contributions.md
-  - THANK YOU FOR USING THE BRAIN:
-      - _____: blank.md
+      - Git & GitHub:
+          - GitHub for Beginners: github-quick-guide.md
+          - Git Common Commands: git-commands.md
+          - GitHub Tips and Tricks: github-tips.md
+      - nnUNet:
+          - GUI Training: automation_training_interface.md
+          - CLI Training: training-nnunet.md
+          - Running Inference: nnunet.md
+          - MR Image Translation: mr-image-translation.md

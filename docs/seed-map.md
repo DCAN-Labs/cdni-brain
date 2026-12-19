@@ -7,4 +7,5 @@ This code can be found on MSI at `/projects/standard/faird/shared/code/internal/
 Version-controlled code and documentation can be found on [Gitlab.](https://gitlab.com/Fair_lab/Cifti_conn_matrix_to_corr_dt_pt)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

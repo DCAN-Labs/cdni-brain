@@ -10,7 +10,7 @@ For this pipeline, the data first needs to be converted and properly orientated 
     - Use the [Dcm2bids3 NORDIC wrapper](nordic.md) -- needs a pair of 10.5T-specific config files to run, and use `--keep-non-nordic` when calling `nordicsbatch.sh` in the post-op command
     - Confirm the number of noise volumes per run-- for the Z-Lab 10.5T data, this is usually 5 
 
-1. Correct the orientation of the images. **NOTE**: These steps should be correct for data aquired **mid-2021 onward**, older data may be orientated differently. Please check with Thomas (tmadison@umn.edu) if you encounter data that does not match the descriptions below after performing the orientation correction. 
+1. Correct the orientation of the images. **NOTE**: These steps should be correct for data aquired **mid-2021 onward**, older data may be orientated differently. Please ask in `#help-processing` if you encounter data that does not match the descriptions below after performing the orientation correction. 
 
     To correct the fmap and func files:
     - Naviagate into the proper directory: `cd /projects/standard/faird/shared/code/internal/utilities/zlab_10p5T_nhp_processing/orientation_fix`
@@ -72,4 +72,5 @@ For this pipeline, the data first needs to be converted and properly orientated 
 1. Now you are ready to run the pipeline (see [pipelines](pipelines.md) for the command)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

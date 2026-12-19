@@ -37,4 +37,5 @@ Are you having any issues with any of our pipelines?
     * [NHP ABCD BIDS Pipeline](https://github.com/DCAN-Labs/nhp-abcd-bids-pipeline/issues/new)
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

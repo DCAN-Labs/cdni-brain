@@ -41,11 +41,12 @@ If one wishes to use the age-specific templates instead, use the following flag 
 **Other** \
 The template folders also contain `standard_mesh_atlases` and `91282_Greyordinates` subfolders
 
-Some templates are referenced from &lt;stage>/scripts, using HCPPIPEDIR_Templates, rather than being passed in from the &lt;stage> top-level script. Notes about how these templates are referenced:
+Some templates are referenced from <stage>/scripts, using HCPPIPEDIR_Templates, rather than being passed in from the <stage> top-level script. Notes about how these templates are referenced:
 
 * means_RB_all*: used in FreeSurfer/scripts. Don’t move or rename without changing hypernormalize.sh.
 * InfMNI_2AdultMNI_Step2.mat: used in fMRISurface/scripts. Don’t move or rename without changing SubcorticalAlign*.sh
 Note: INFANT_MNI_T1_2mm_brain_mask_dil.nii.gz does not exist for 00-02. Don’t worry, since the file is referenced by pipelines.py and sent to PreFreeSurfer, but is never actually used.
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

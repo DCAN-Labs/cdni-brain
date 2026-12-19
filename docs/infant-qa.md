@@ -188,4 +188,5 @@ The QA spreadsheet you will fill out is organized a bit differently than the fil
 - Some subjects have wonky file names so the REST# columns are used to list file names that shouhld be opened to QA functional to structural registrations for those subjects
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

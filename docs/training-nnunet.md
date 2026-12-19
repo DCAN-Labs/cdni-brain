@@ -163,4 +163,5 @@ export PYTHONPATH=${PYTHONPATH}:${stable_code_path}/SynthSeg
 python evaluate_results.py /scratch.global/some_general_name/nnUNet_raw_data_base/nnUNet_raw_data/Task###/labelsTs/ /scratch.global/some_general_name/predict_test/ /scratch.global/some_general_name/predict_results/
 ```
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

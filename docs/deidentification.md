@@ -1,3 +1,5 @@
+# MRI De-Identification
+
 ## De-Identification of MRI Image Data 
 
 *Please note that de-identification policies can vary between studies and institutions. Be sure to check the specific IRB requirements for your study to ensure your data is thoroughly de-identified according to those standards.*
@@ -59,7 +61,7 @@ singularity run \
 You can also use the `--no-csf` flag for tighter skull-stripping. See the usage for more details.
 
 ## Removing identifying information from filenames and metadata
-In addition to defacing, you may also need to strip PHI from MRI filenames and metadata. If you have recommendations for additional tools or other helpful information you would like to add to this section, please post an issue to the [CDNI Brain GitHub](https://github.com/DCAN-Labs/cdni-brain/issues)!  
+In addition to defacing, you may also need to strip PHI from MRI filenames and metadata. If you have recommendations for additional tools or other helpful information you would like to add to this section, please post an issue to the [CDNI Brain GitHub](https://github.com/kweldon1/cdni-brain/issues)!  
 
 ### DICAT (DICOM Anonymization Tool)
 For DICOM anonymization, we’ve found [DICAT](https://github.com/aces/DICAT) to be effective and well-documented. Please read the GitHub documentation, but for a quick start:

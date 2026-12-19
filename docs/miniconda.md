@@ -7,7 +7,7 @@ For general MSI guidance on creating and managing Conda environments, installing
 The sections below describe CDNI-specific shared environments and conventions.
 
 
-**IMPORTANT**:  Environments and installed packages within the lab-wide environment **must** have group read and write permissions open to ensure access for all group users! Visit the [directory and file permissions section](msi-login.md#directory-and-file-permissions) for info on using a umask to set your default permissions to be group-accessible. If you need to fix the permissions of an existing environment and/or package in the lab-wide environment, those can be found at `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/envs/` and `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/pkgs/`.
+**IMPORTANT**:  Environments and installed packages within the lab-wide environment **must** have group read and write permissions open to ensure access for all group users! Visit the [directory and file permissions section](connect.md#directory-and-file-permissions) for info on using a umask to set your default permissions to be group-accessible. If you need to fix the permissions of an existing environment and/or package in the lab-wide environment, those can be found at `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/envs/` and `/projects/standard/faird/shared/code/external/envs/miniconda3/mini3/pkgs/`.
 
 ## Conda Usage 
 
@@ -44,4 +44,9 @@ The shared base environment may include commonly used Python packages, but its c
 
 Before relying on a package being present, activate the environment and check the installed packages directly. If a workflow requires stable or reproducible package versions, use a dedicated Conda environment rather than depending on the shared base environment.
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+## NiBabel
+
+[NiBabel](https://nipy.org/nibabel/) is a Python package used for working with neuroimaging data in Python. It is one of the packages installed in the lab-wide miniconda environment and within several conda environments. It supports reading and writing a wide range of neuroimaging file formats including NIfTI, GIFTI, and CIFTI.
+
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

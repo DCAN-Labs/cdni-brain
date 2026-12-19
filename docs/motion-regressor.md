@@ -2,7 +2,7 @@
 
 Motion regression is performed on neuroimaging data to reduce motion-related artifacts in the signal. This method focuses on using MATLAB scripts to process the regressor files and identify motion artifacts related to respiration. More information about the scripts can be found on the [GitHub repo.](https://github.com/DCAN-Labs/movement_regressors_power_plots)
 
-**NOTE:** If you are trying to use this analysis on fmriprep/nibabies outputs, you will need to save your working directory to find the movement regressor files. 
+**NOTE:** If you are trying to use this analysis on fMRIPrep/NiBabies outputs, you will need to save your working directory to find the movement regressor files. 
 
 ## Step 1: Cloning the Repository
 
@@ -38,7 +38,7 @@ If you used the ABCD-HCP pipeline, the regressor files would be located at:
 processed/abcd-hcp-pipeline/sub-ID/ses-{SESSION}/files/
 ```
 
-If you used fmriprep or nibabies, they are located at:
+If you used fMRIPrep or NiBabies, they are located at:
 
 ```
 work-dir/{pipeline}/sub-ID/ses-SESSION/{pipeline}_wf/single_subject_{ID}_wf/func_preproc_ses_{SESSION _task_rest_acq_noNORDIC_run_1_echo_1_wf/bold_hmc_wf/normalize_motion/motion_params.txt
@@ -164,4 +164,5 @@ env -i ${singularity} run \
 ```
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

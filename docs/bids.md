@@ -1,6 +1,49 @@
-# BIDS Validation
+# BIDS
 
+[BIDS](https://bids-specification.readthedocs.io/en/stable/introduction.html) is a standard directory structure and filenaming convention used in MRI research. It stands for Brain Imaging Data Structure. The BIDS standard allows researchers and practitioners to easily navigate and understand the contents of the dataset by providing a consistent organization of the data. When we [convert DICOMs to NIfTIs](dcm2bids.md), we also rename the files to be in the BIDS standard, as this is what most pipelines and tools will expect. When we have converted a subjects raw data to NIfTIs in this format, we will refer to that data as the BIDS data. Processing pipeline outputs are also BIDS valid, although we normally just refer to them as derivatives.
 
+We encourage all CDNI users to implement BIDS standard in their neuroimaging data. Read more about the BIDS standard [here](https://bids.neuroimaging.io/getting_started/index.html).
+
+Below is an example BIDS directory structure for a participant in the ABCD study. Your dataset's structure may differ depending on the modalities collected and the naming conventions used during conversion.
+
+```
+|--dataset_description.json
+|--README
+|--CHANGES
+|--participants.tsv
+|--task-(MID|nback|rest|SST)_bold.json
+|--sub-SUBID
+   |--ses-SESID
+      |--anat
+         |--sub-SUBID_ses-SESID(_rec-normalized)_(T1w|T2w).json
+         |--sub-SUBID_ses-SESID(_rec-normalized)_(T1w|T2w).nii.gz
+      |--dwi
+         |--sub-SUBID_ses-SESID_dwi.bval
+         |--sub-SUBID_ses-SESID_dwi.bvec
+         |--sub-SUBID_ses-SESID_dwi.json
+         |--sub-SUBID_ses-SESID_dwi.nii.gz
+      |--fmap
+         |--sub-SUBID_ses-SESID_(acq-dwi_)dir-(AP|PA)_run-0#_epi.json
+         |--sub-SUBID_ses-SESID_(acq-dwi_)dir-(AP|PA)_run-0#_epi.nii.gz
+      |--func
+         |--sub-SUBID_ses-SESID_task-(MID|nback|rest|SST)_run-0#_bold.json
+         |--sub-SUBID_ses-SESID_task-(MID|nback|rest|SST)_run-0#_bold.nii.gz
+```
+
+## BIDS Validation 
+
+Use this [BIDS Validator](https://bids-standard.github.io/bids-validator/) to quickly check a dataset. 
+
+## Common reasons why BIDS validation fails
+
+        - `IntendedFor` sidecar JSON fields missing
+
+        - BIDS flags out of order in the file names
+
+        - Missing parameters in sidecar jsons
+
+        - Subject session directories have a different naming scheme than the files
+        
 ## CuBIDS (Curation of BIDS)
 
 [CuBIDS](https://cubids.readthedocs.io/) is "a workflow and software package designed to facilitate reproducible curation of neuroimaging [BIDS](https://bids-specification.readthedocs.io/) datasets." 
@@ -11,7 +54,7 @@ CuBIDS is used to check BIDS validity and inspect whether acquisition parameters
 
 For larger datasets or other compute-intensive CuBIDS workflows, run the commands on an MSI compute node rather than directly on a login node. For current guidance on interactive jobs and batch jobs, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html) and [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-14. Here's how to load the CuBIDS environment: 
+1. Here's how to load the CuBIDS environment: 
 
     - Load lab-wide miniconda3 environment: 
 
@@ -25,7 +68,7 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
 
     - If this method did not work, see CuBIDS documentation [here](https://cubids.readthedocs.io/en/latest/installation.html).
 
-1. Run CuBIDS on your dataset:
+2. Run CuBIDS on your dataset:
 
     - Validation: `cubids-validate --sequential /bids/directory/path/ /output/path/with-prefix-at-the-end`
 
@@ -51,34 +94,5 @@ For larger datasets or other compute-intensive CuBIDS workflows, run the command
 
     - For more information on CuBIDs and running it, see the documentation [here](https://cubids.readthedocs.io/en/latest/index.html).
 
-## Additional BIDS Validation 
-
-1. Process a subject with the chosen pipeline to see if it fails right away. 
-
-    - This will tell you if there are any “flaws” in your data that would cause the specific pipeline you are trying to run to fail. Examples:
-
-        - A field is missing in your sidecar JSONs
-
-        - The pipeline you are running requires something specific
-
-2. Use bash or python commands to modify the data if it ends up not being BIDS compatible and/or the pipeline you are running is unable to run successfully.
-
-    - Examples: `rename`, `cp`, `mv`
-
-        - For how to use, `insert_command --help` or `man insert_command` 
-
-    - CuBIDS output and pipeline `.err` / `.out` files can help identify data issues that need to be corrected. A dataset may pass general BIDS validation but still fail a specific pipeline if that pipeline has additional input requirements.
-
-    - Common errors: 
-
-        - `IntendedFor` sidecar JSON fields missing
-
-        - BIDS flags out of order in the file names
-
-        - Missing parameters in sidecar jsons
-
-        - Subject session directories have a different naming scheme than the files
-        
-    - For more information on the BIDS specification, see this [link](https://github.com/PennLINC/CuBIDS)
-
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

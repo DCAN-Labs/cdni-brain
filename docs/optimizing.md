@@ -4,7 +4,7 @@ Correctly sizing Slurm jobs can help them start sooner, use shared resources mor
 
 For current MSI guidance on estimating CPU, memory, GPU, node, and walltime requirements, see the [MSI Job Sizing and Efficiency documentation](https://userdocs.msi.umn.edu/compute/job_sizing.html).
 
-For CDNI workflows, it is helpful to run a small number of representative subjects before launching a full dataset. These test jobs can be used to estimate the resources required for the larger submission. See our [pipeline-specific resource guidelines](processing.md) when available.
+For CDNI workflows, it is helpful to run a small number of representative subjects before launching a full dataset. These test jobs can be used to estimate the resources required for the larger submission. See our [pipeline-specific resource guidelines](pipelines.md) when available.
 
 ## Checking resource utilization with seff
 
@@ -63,4 +63,5 @@ For current job-count limits and partition restrictions, see the [MSI Shared Par
 
 If jobs remain pending, check the reason shown in `squeue` before changing their configuration. Common causes include unavailable resources, requests exceeding partition limits, user or group limits, fairshare, or MSI maintenance.
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

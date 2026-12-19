@@ -17,8 +17,9 @@ Getting set up on BrainSwipes only takes a few steps:
 
 If you are a member of the CDNI Slack, we have a channel called swipes-visual-qc, which is a channel for posting questions about swiping. If you see an image and aren't sure how to rate it or are unsure if something is a concern, you can screenshot the image and post it there to get more feedback. 
 
-We also have weekly office hours, hosted on Zoom and in person at MIDB, where people can come to swipe together and get feedback. If you would like to be added to that invite, contact rae McCollum (mccol199@umn.edu).
+We also have weekly office hours, hosted on Zoom and in person at MIDB, where people can come to swipe together and get feedback. Post in the `#swipes-visual-qc` Slack channel to be added to the invite.
 
 For information regarding BrainSwipes development/maintenance please visit the [BrainSwipes readthedocs](https://brainswipes.readthedocs.io/).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

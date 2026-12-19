@@ -1,10 +1,10 @@
 # Precision Mapping Wrapper
-Read:_ [Rapid Precision Functional Mapping of Individuals Using Multi-Echo fMRI ](https://pubmed.ncbi.nlm.nih.gov/33357444/)_(Lynch et al. 2020)
+Read: [*Rapid Precision Functional Mapping of Individuals Using Multi-Echo fMRI*](https://pubmed.ncbi.nlm.nih.gov/33357444/) (Lynch et al. 2020)
 
 **Parcellated functional connectivity (FC)**
 
 
-**_Time x FC reliability curve._** The script at  &lt;location> generates a reliability curve from parcellated BOLD timeseries files (`.ptseries.nii`) in an XCP-D derivatives directory. It is a Slurm sbatch script which requires a list of positional arguments to run. 
+**_Time x FC reliability curve._** The script at  <location> generates a reliability curve from parcellated BOLD timeseries files (`.ptseries.nii`) in an XCP-D derivatives directory. It is a Slurm sbatch script which requires a list of positional arguments to run. 
 
 
 The general form of the run command is 
@@ -51,4 +51,5 @@ _Notes:_
 **(TBA - FC reliability matrix, dense FC curve, dense FC matrix)**
 
 
-For questions, suggestions, or to note any errors, post an issue on our [Github](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

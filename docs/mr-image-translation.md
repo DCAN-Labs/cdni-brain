@@ -12,10 +12,8 @@ However, if someone does wish to use this utility on MSI, this documentation wil
 
 ## Environment and System Setup
 Required python package versions are saved in requirements.txt and should be installed within a virtual environment (see [README](https://github.com/perronea/MR-Image-Translation/blob/main/CycleGAN/README.md#system-setup)).
-The MR-Image-Translation code will run on Python 3.6.  It may run on other versions as well.  
-If you simply wish to run it and not do any development work, then you should simply use Python 3.6.  
-
-If you are doing development work, then you should consider using the latest stable version of Python.  You may have to make some changes because APIs have changed, but it will make things easier for future developers.
+!!! warning "Python 3.6 is end-of-life"
+    The original code targets Python 3.6, which reached end-of-life in December 2021 and is no longer receiving security updates. For running inference only, using Python 3.6 in an isolated virtual environment is functional but not recommended for new setups. For development work, use the latest stable Python version and expect to update some APIs.
 The latest version of this project is [v1.0.1.](https://github.com/DCAN-Labs/MR-Image-Translation/releases/tag/v1.0.1)
 
 If you clone this project from GitHub and then change your directory to the new cloned directory, the commands below will give you a working Python environment.
@@ -26,7 +24,7 @@ python3 -m venv env
 source env/bin/activate
 pip install -r requirements.txt
 ```
-If you run into problems or have questions, please contact [Paul Reiners](reine097@umn.deu).
+If you run into problems or have questions, [post a GitHub issue](https://github.com/DCAN-Labs/MR-Image-Translation/issues).
 
 
 ## Image preprocessing
@@ -83,4 +81,5 @@ python CycleGAN_3D.py
 ```
 
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).

@@ -16,7 +16,7 @@ For the current list of shared partitions, resource limits, and guidance on choo
 
 MSI's current primary HPC system is Agate. Check the [MSI Status page](https://status.msi.umn.edu/) for current system availability and maintenance notices.
 
-Note: Now that MSI has retired the old Mesabi cluster and collapsed the Mangi nodes onto the Agate cluster, all partitions should be available to you when requesting resources.
+MSI has retired the old Mesabi cluster and consolidated onto Agate; all partitions should be available to you when requesting resources.
 
 When submitting jobs to Slurm, it is important to choose a partition that matches the resources required by your job. [Our resource optimization section](slurm-params.md#resource-optimization) provides CDNI-specific guidance for estimating appropriate resource requests.
 
@@ -41,20 +41,23 @@ Common Slurm resource options include:
 
 For current Slurm job-script examples and submission guidance, see the [MSI Slurm Job Submission and Scheduling documentation](https://userdocs.msi.umn.edu/compute/slurm_job_submission.html).
 
-**"Partition name"** (`-p=name`) specifies the string for the partition. You can list multiple partitions. 
+For full definitions of each partition resource column (cores per node, memory, walltime, local scratch, GPU types, node sharing), see the [MSI Shared Partitions documentation](https://userdocs.msi.umn.edu/compute/shared_partitions.html).
 
-**“Node sharing?”** specifies whether a partition allows for multiple jobs to be allocated on the same node across resources. The `--exclusive` flag will prevent the node from being shared with other jobs/users. 
+For CDNI-specific guidance on choosing resource values, see [Resource Optimization](slurm-params.md#resource-optimization).
 
-**“Cores per node”** (`--ntasks=N`) specifies the range of core processors that may be allocated for one job per node. 
+## Interactive Sessions
 
-**“Walltime limit”** (`--time=hrs:min:sec`) specifies the maximum amount of time that is allocated for a job to use resources. 
+Interactive sessions allow you to work directly on a compute node in real time. This is useful for testing commands, debugging scripts, or running short tasks that need more resources than the login node allows.
 
-**“Total node memory”** (`--mem=NG`) is the range of memory allocated for each node (in GB). 
+Use `srun` to request an interactive session:
 
-**“Advised memory per core”** (`--mem-per-cpu=NG`) is effectively the amount of [RAM (Random Access Memory)](https://www.howtogeek.com/697659/what-is-ram-everything-you-need-to-know/) allocated to a given [CPU (Central Processing Unit)](https://www.freecodecamp.org/news/what-is-cpu-meaning-definition-and-what-cpu-stands-for/). 
+```bash
+srun -N 1 --ntasks-per-node=4 --mem=16gb -t 2:00:00 -p interactive --pty bash
+```
 
-**“Local scratch per node”** (`--tmp`) is the total amount of temporary storage that you can specify for that partition. 
+Adjust `--ntasks-per-node`, `--mem`, and `-t` to match your needs. Use the `interactive` partition for short sessions; for longer or heavier work, choose an appropriate partition from the [MSI Shared Partitions documentation](https://userdocs.msi.umn.edu/compute/shared_partitions.html).
 
-**“Maximum nodes per job”** (`--nodes=N`) is the highest number of nodes one may be allocated for each job.
+For full guidance on interactive compute, see the [MSI Interactive HPC documentation](https://userdocs.msi.umn.edu/compute/interactive_compute.html).
 
-For questions, suggestions, or to note any errors, [post a Github issue](https://github.com/DCAN-Labs/cdni-brain/issues).
+!!! question "Questions or feedback?"
+    For questions, suggestions, or errors, [post a GitHub issue](https://github.com/kweldon1/cdni-brain/issues).
